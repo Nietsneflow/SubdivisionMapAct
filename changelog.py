@@ -29,8 +29,14 @@ def comparable(text):
 
 
 def num_key(num):
-    m = re.match(r"[\d.]+", num)
-    return (float(m.group().rstrip(".")) if m else 1e12, num)
+    """Statutory order. Section numbers are decimals (65852.15 comes before
+    65852.2), but one can be inserted under another with a second decimal:
+    65913.4 < 65913.4.5 < 65913.5."""
+    m = re.match(r"(\d+(?:\.\d+)?)((?:\.\d+)*)", num)
+    if not m:
+        return (1e12, (), num)
+    inserted = tuple(float("0." + p) for p in m.group(2).split(".")[1:])
+    return (float(m.group(1)), inserted, num)
 
 
 def first_words(sec, n=14):

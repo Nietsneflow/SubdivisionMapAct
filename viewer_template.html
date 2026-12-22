@@ -1396,7 +1396,7 @@ qEl.addEventListener("input", () => {
     }
     curTokens = parseQuery(q);
     goneNum = null;
-    if (/^\d{5}(\.\d+)?$/.test(q)) {
+    if (/^\d{5}(\.\d+)*$/.test(q)) {
       if ($("sec-" + q)) {
         closeSearch();
         jumpToSection(q, false);

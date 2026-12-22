@@ -1,11 +1,13 @@
 # Tests for scrape.py's parsing: indent inference from subdivision labels,
-# CAML-to-text rendering, the .dat reader, and the Range-backed zip reader.
+# CAML-to-text rendering, the .dat reader, and the Range-backed zip reader;
+# plus changelog.py's section ordering.
 #   python -m unittest -v test_scrape
 import io
 import re
 import unittest
 import zipfile
 
+import changelog
 import scrape
 
 
@@ -241,6 +243,19 @@ class RemoteZip(unittest.TestCase):
         self.server.etag = '"v2"'
         with self.assertRaises(scrape.ExportChanged):
             z.read("BIG.bin")
+
+
+class SectionOrder(unittest.TestCase):
+    def test_statutory_order(self):
+        # 65913.4.5 is not a valid float; its first amendment since the
+        # change log began (December 2026) stopped the refresh
+        order = ["65852", "65852.15", "65852.2", "65913.16", "65913.4",
+                 "65913.4.5", "65913.5", "66499.58"]
+        self.assertEqual(sorted(reversed(order), key=changelog.num_key), order)
+
+    def test_unnumbered_sorts_last(self):
+        self.assertEqual(sorted(["x", "65000"], key=changelog.num_key),
+                         ["65000", "x"])
 
 
 if __name__ == "__main__":

@@ -74,7 +74,7 @@ rebuild).
 | File | Purpose |
 | --- | --- |
 | `scrape.py` | Builds `title7.json` from the Legislature's bulk data export |
-| `test_scrape.py` | Tests for the parser: indent inference, text rendering, the data reader |
+| `test_scrape.py` | Tests for the parser (indent inference, text rendering, the data reader) and change-log ordering |
 | `title7.json` | Extracted text (all sections, with history notes) |
 | `viewer_template.html` | The viewer app (search UI, TOC, reader) |
 | `build.py` | Embeds the JSON into the template, producing `index.html` |
