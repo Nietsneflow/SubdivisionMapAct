@@ -2,9 +2,22 @@
 import json
 
 import export
+import scrape
+import status
 
 with open("title7.json", encoding="utf-8") as f:
     data = json.load(f)
+
+# What the viewer needs beyond the text itself: each line's citation path and
+# the dates that decide whether the section is in force.
+for sec in (s for d in data["divisions"] for c in d["chapters"]
+            for a in c["articles"] for s in a["sections"]):
+    pins = scrape.pinpoints(sec["text"])
+    if any(pins):
+        sec["pins"] = pins
+    st = status.status(sec["history"], data["scraped"])
+    if st:
+        sec["st"] = st
 
 payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
 payload = payload.replace("</", "<\\/")  # keep the embedded JSON script-safe
@@ -23,11 +36,26 @@ for e in log["statute"]:
 gone_payload = json.dumps(gone, ensure_ascii=False,
                           separators=(",", ":")).replace("</", "<\\/")
 
+# Before-and-after text of amended sections, by date logged. The viewer only
+# links to the newest one for each section; changes.html shows them.
+try:
+    with open("redlines.json", encoding="utf-8") as f:
+        redlines = json.load(f)
+except FileNotFoundError:
+    redlines = {}
+changed = {}
+for date in sorted(redlines):
+    for num, versions in redlines[date].items():
+        if versions:
+            changed[num] = date
+
 with open("viewer_template.html", encoding="utf-8") as f:
     template = f.read()
 
 out = (template.replace("__DATA_JSON__", payload)
-               .replace("__GONE_JSON__", gone_payload))
+               .replace("__GONE_JSON__", gone_payload)
+               .replace("__CHANGED_JSON__",
+                        json.dumps(changed, separators=(",", ":"))))
 
 # Wrap in a full document (the template's <title>/<style> belong in <head>).
 head_end = out.index("</style>") + len("</style>")
@@ -56,7 +84,10 @@ log_payload = log_payload.replace("</", "<\\/")
 
 with open("changes_template.html", encoding="utf-8") as f:
     changes = f.read()
+redline_payload = json.dumps(redlines, ensure_ascii=False,
+                             separators=(",", ":")).replace("</", "<\\/")
 changes = (changes.replace("__CHANGELOG_JSON__", log_payload)
+                  .replace("__REDLINES_JSON__", redline_payload)
                   .replace("__SCRAPED__", data["scraped"]))
 with open("changes.html", "w", encoding="utf-8") as f:
     f.write(changes)

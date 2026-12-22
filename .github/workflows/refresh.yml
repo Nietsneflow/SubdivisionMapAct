@@ -30,8 +30,8 @@ jobs:
       - name: Install PDF builder (used by export.py for title7.pdf)
         run: pip install "fpdf2>=2.8,<3"
 
-      - name: Test the parser
-        run: python -m unittest -q test_scrape
+      - name: Test the parser and change-log code
+        run: python -m unittest -q
 
       - name: Fetch current text from the Legislature's data export
         run: python scrape.py

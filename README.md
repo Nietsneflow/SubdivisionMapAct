@@ -25,8 +25,16 @@ lookup work that the official site makes painful.
   losing your place.
 - The browser's Back button works after every jump — cross-references, TOC
   clicks, and search results all push history entries.
-- Automatic staleness banner once a January 1 passes after the retrieval date
-  (California amendments generally take effect Jan 1).
+- Labels beside a section number when its text is not in force yet, is set to
+  expire, has expired, or depends on a condition. They follow the reader's own
+  date, so they change on the right day without a rebuild.
+- Every labeled paragraph has its own link (`#sec-66452.6-a-1`): the `#` in the
+  margin copies it, and typing a citation such as `66452.6(a)(1)` in the search
+  box goes there. Selecting text offers "Copy with citation".
+- Search results can be narrowed to one division.
+- The change log shows the before-and-after text of each amended section.
+- Automatic staleness banner once a January 1 passes whose amendments the text
+  doesn't include yet (California amendments generally take effect Jan 1).
 - Light/dark theme, mobile layout, print-friendly.
 - Clean exports, rebuilt at every refresh: `print.html` (statute text only —
   print it or save as PDF), `title7.pdf` (bookmark outline of every
@@ -56,9 +64,9 @@ manually anyway:
 
 ```
 pip install fpdf2    # one-time; build.py needs it for title7.pdf
-python -m unittest test_scrape   # parser tests (the Action runs them too)
+python -m unittest   # all tests (the Action runs them too)
 python scrape.py     # reads Title 7 from the weekly export -> title7.json
-python changelog.py  # diffs against the last committed data -> changelog.json
+python changelog.py  # diffs against the last committed data -> changelog.json, redlines.json
 python build.py      # builds index.html, changes.html, and the exports
 ```
 
@@ -75,6 +83,10 @@ rebuild).
 | --- | --- |
 | `scrape.py` | Builds `title7.json` from the Legislature's bulk data export |
 | `test_scrape.py` | Tests for the parser (indent inference, text rendering, the data reader) and change-log ordering |
+| `redline.py` | Before-and-after text of amended sections, called by `changelog.py` |
+| `redlines.json` | Its results by date and section (written by `changelog.py`, never by hand) |
+| `status.py` | Reads the dates in a history note that decide whether a section is in force |
+| `test_redline.py` | Tests for the comparisons, in-force dates, and citation paths |
 | `title7.json` | Extracted text (all sections, with history notes) |
 | `viewer_template.html` | The viewer app (search UI, TOC, reader) |
 | `build.py` | Embeds the JSON into the template, producing `index.html` |

@@ -114,7 +114,7 @@ class LabelDepths(unittest.TestCase):
             [0, 0, 0, 0, 0])
         self.assertEqual(scrape.leading_labels("(Signature) x"), [])
         self.assertEqual(scrape.leading_labels("(b) (1.5) (A) x"),
-                         ["b", "1", "A"])
+                         [("b", "b"), ("1", "1.5"), ("A", "A")])
 
 
 class SectionText(unittest.TestCase):

@@ -85,7 +85,7 @@ faint *Cited by § …* line; lists longer than ten start collapsed behind a
 longer exists (e.g. 65852.2) shows where the law went, fed by the change
 log's moved/repealed records.
 
-### 9. Smarter copy
+### 9. Smarter copy ✅ *(shipped: links and citations to the exact subdivision)*
 Today "Copy text" copies the whole section. Add, in the same hover row:
 - **Copy citation** — `Cal. Gov. Code § 66452.6(a)(1)` alone
 - **Copy link** — permalink to `#sec-…`
@@ -94,7 +94,7 @@ Today "Copy text" copies the whole section. Add, in the same hover row:
 
 Cost: reuses the existing hover tools; the selection button is transient.
 
-### 10. Search scoping
+### 10. Search scoping ✅ *(shipped)*
 A small segmented control — *All / Planning & Zoning / Map Act / Official Maps* —
 that appears **only inside the results rail**, which is already conditional on
 searching. Searching "map" across all of Title 7 is noisy when you only care
@@ -143,7 +143,7 @@ governing section. This is the highest-differentiation idea on the list and the
 one most certain to wreck the reader if inlined — build it as a separate view
 or a `?` -opened panel.
 
-### 16. Amendment awareness
+### 16. Amendment awareness *(partly shipped: in-force and expiration labels, `status.py`)*
 `sec.history` is already in the data. Parse it to:
 - badge sections amended recently ("2024")
 - filter the TOC to "amended since 2022"
@@ -155,8 +155,8 @@ in the sidebar's existing tools row.
 A daily GitHub Action (`.github/workflows/refresh.yml`) rescrapes leginfo;
 `changelog.py` diffs against the last committed data and classifies each
 difference (amended / added / repealed / renumbered, with the enacting bill),
-and `changes.html` renders the feed patch-notes style. Remaining idea from
-this item: per-section inline text diffs on the change page.
+and `changes.html` renders the feed patch-notes style, with the before-and-after
+text of each amended section (`redline.py`).
 
 ### 18. Private notes per section
 A note icon in the hover tools; notes render as a small margin block.

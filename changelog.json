@@ -2,8 +2,13 @@
  "statute": [
   {
    "date": "2026-12-22",
-   "title": "Legislative update: 46 amended, 28 added, 1 repealed",
+   "title": "Legislative update: 47 amended, 28 added, 1 repealed",
    "amended": [
+    {
+     "num": "65040.12",
+     "words": "(a) The office shall be the coordinating agency in state government for environmental justice…",
+     "bill": "Stats. 2026, Ch. 28 (SB 170)"
+    },
     {
      "num": "65072.2",
      "words": "(a) The department shall address in the California Transportation Plan how the state will…",
@@ -421,6 +426,27 @@
   }
  ],
  "app": [
+  {
+   "date": "2026-12-22",
+   "title": "In-force labels, before-and-after text, and exact citations",
+   "notes": [
+    "Sections now carry a label when their text is not in force yet, is set to expire, has already expired, or depends on a condition, for example \"Takes effect Jan 1, 2027\". The labels also appear in search results and previews.",
+    "The statute changes below now show what changed inside each amended section, with removed text struck through and added text underlined. A section links straight to its own comparison.",
+    "Link to an exact subdivision: point at a paragraph and click the # in the margin to copy its link. Typing a citation like 66452.6(a)(1) in the search box goes there too.",
+    "Select any passage for a \"Copy with citation\" button. If the text is not in force yet, the citation says so.",
+    "Search results can be narrowed to one division.",
+    "Fixed: for the six section numbers that currently have more than one version, Copy text always copied the first version and a print packet held only the last. Copy text now copies the version you are looking at, and a packet includes every version.",
+    "Fixed: the December 22 statute entry had missed section 65040.12, where the Legislature dropped a version that had expired."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "No false out-of-date warning on January 1",
+   "notes": [
+    "Fixed: on January 1 the page would have warned that the 2027 amendments were missing, although it already has them. The warning now checks the statute text itself and appears only when a new year's amendments really are missing.",
+    "Typing a section number with two decimals, like 65913.4.5, now jumps straight to it."
+   ]
+  },
   {
    "date": "2026-10-07",
    "title": "New data source after leginfo blocked automated access",

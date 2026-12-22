@@ -396,13 +396,13 @@
     padding: 1.05rem 0 0.2rem;
     scroll-margin-top: 5rem;
   }
-  .sec.flash { animation: flash 1.6s ease-out 1; }
+  .sec.flash, .sec-body p.flash { animation: flash 1.6s ease-out 1; }
   @keyframes flash {
     0%, 40% { background: var(--accent-soft); }
     100% { background: transparent; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .sec.flash { animation: none; }
+    .sec.flash, .sec-body p.flash { animation: none; }
     * { scroll-behavior: auto !important; }
   }
   .sec-head {
@@ -419,6 +419,23 @@
   }
   .sec-num a { text-decoration: none; color: inherit; }
   .sec-num a:hover { text-decoration: underline; }
+  /* In-force labels: only on sections whose dates or conditions matter */
+  .chip {
+    font: 600 0.7rem/1.5 system-ui, "Segoe UI", sans-serif;
+    color: var(--muted);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 0 0.55rem;
+    white-space: nowrap;
+  }
+  .chip.warn {
+    color: var(--warn-ink);
+    background: var(--warn-bg);
+    border-color: var(--warn-line);
+  }
+  .sec-diff { font-size: 0.74rem; color: var(--accent); text-decoration: none; }
+  .sec-diff:hover { text-decoration: underline; }
+  .sec-hist .sec-diff { font-size: inherit; font-style: normal; margin-left: 0.35rem; }
   .sec-tools {
     margin-left: auto;
     display: flex;
@@ -444,7 +461,48 @@
     margin-top: 0.35rem;
     overflow-wrap: break-word;
   }
-  .sec-body p { margin: 0 0 0.55rem; }
+  .sec-body p { margin: 0 0 0.55rem; position: relative; scroll-margin-top: 5rem; }
+  /* Link to one subdivision: in the margin, on hover only. The mark is
+     generated content, so it never lands in copied or searched text. */
+  .pin {
+    position: absolute;
+    left: -1.15em;
+    width: 1.15em;
+    color: var(--faint);
+    text-decoration: none;
+    opacity: 0;
+  }
+  .pin::before { content: "#"; }
+  .sec-body p:hover > .pin { opacity: 1; }
+  .pin:hover { color: var(--accent); }
+  @media (hover: none) { .pin { display: none; } }
+  @media print { .pin, .sec-diff { display: none !important; } }
+
+  /* Appears under selected statute text */
+  #selbar {
+    display: none;
+    position: absolute;
+    z-index: 30;
+    gap: 0.3rem;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    box-shadow: var(--shadow);
+    padding: 0.25rem 0.3rem;
+  }
+  #selbar.on { display: flex; }
+  #selbar button {
+    border: 0;
+    background: none;
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 0.2rem 0.7rem;
+    font: 0.8rem/1.5 system-ui, "Segoe UI", sans-serif;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  #selbar button:hover { background: var(--accent-soft); color: var(--accent); }
+  @media print { #selbar { display: none !important; } }
   /* Statute tables (e.g. density-bonus percentages). Wide ones scroll
      inside their own wrapper instead of widening the page. */
   .tblwrap { overflow-x: auto; margin: 0.3rem 0 0.8rem; }
@@ -563,6 +621,27 @@
   }
   body.searching #results { display: block; }
   .res-meta { color: var(--muted); font-size: 0.85rem; margin: 0.2rem 0 1.2rem; }
+  .res-scope { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.2rem 0 0.8rem; }
+  .res-scope button {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--muted);
+    border-radius: 999px;
+    padding: 0.15rem 0.65rem;
+    font: inherit;
+    font-size: 0.78rem;
+    font-variant-numeric: tabular-nums;
+    cursor: pointer;
+  }
+  .res-scope button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+  .res-scope button[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .res-scope button:disabled { opacity: 0.5; cursor: default; }
+  .res .chip { display: inline-block; margin-top: 0.25rem; }
   .res-chap {
     font-size: 0.72rem;
     letter-spacing: 0.09em;
@@ -813,7 +892,7 @@
     <div id="topbar">
       <button id="menu-btn" aria-label="Open table of contents">&#9776; Contents</button>
       <button id="theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"></button>
-      <span class="hint">Press <b>/</b> to search &middot; quotes for exact phrase &middot; a section number jumps to it</span>
+      <span class="hint">Press <b>/</b> to search &middot; quotes for exact phrase &middot; a section number or citation jumps to it</span>
       <div class="searchwrap">
         <input id="q" type="search" autocomplete="off" spellcheck="false"
                placeholder='Search Title 7 &mdash; e.g. "lot line adjustment"' />
@@ -850,6 +929,10 @@
 <button id="top-btn" aria-label="Back to top" title="Back to top">&#8593;</button>
 <div id="peek" role="tooltip" aria-hidden="true"></div>
 <div id="toast" role="status"></div>
+<div id="selbar" role="toolbar" aria-label="Selected text">
+  <button id="sel-cite">Copy with citation</button>
+  <button id="sel-link">Copy link</button>
+</div>
 <div id="packetbar" role="region" aria-label="Print packet">
   <span id="pk-count"></span>
   <button id="pk-print" title="Open the packet in a new tab; print or save as PDF from there">Open / print</button>
@@ -864,6 +947,9 @@ const DATA = __DATA_JSON__;
 /* Sections that no longer exist (renumbered or repealed), from the change
    log: searching an old number explains where the law went. */
 const GONE = __GONE_JSON__;
+/* Section number -> date its latest amendment was logged; the change log
+   shows the before-and-after text. */
+const CHANGED = __CHANGED_JSON__;
 
 /* ---------- Build flat section list & render ---------- */
 const SECS = [];
@@ -871,6 +957,64 @@ const SECS = [];
    for whole-division/chapter/article print-packet selection. */
 const GRP_SECS = {};
 const escHtml = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+/* ---------- Is this text in force? ----------
+   build.py reads each history note into dated events: "eff"/"op" (starts),
+   "inop"/"rep" (ends) and "cond" (depends on a condition). They are compared
+   with today's date here, so a label changes on the right day by itself. */
+const isoDay = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") +
+  "-" + String(d.getDate()).padStart(2, "0");
+const TODAY = isoDay(new Date());
+const fmtDay = (iso, month) => new Date(iso + "T00:00:00").toLocaleDateString("en-US",
+  { year: "numeric", month: month || "short", day: "numeric" });
+
+/* -> { chips: [{ text, tip, warn }], pending: bool, cite: "" | "effective …" } */
+function inForce(st) {
+  const out = { chips: [], pending: false, cite: "" };
+  if (!st) return out;
+  let start = null, end = null;
+  for (const e of st) {
+    if (e[0] === "cond") continue;
+    if (e[0] === "eff" || e[0] === "op") { if (!start || e[1] > start[1]) start = e; }
+    else if (!end || e[1] < end[1]) end = e;
+  }
+  if (start && end && end[1] <= start[1]) {
+    out.chips.push({ warn: true, text: "Not in force",
+      tip: "Set to start " + fmtDay(start[1]) + " but ends " + fmtDay(end[1]) +
+           ", so this version never operates. See the history note below it." });
+    out.cite = "not in force";
+    return out;
+  }
+  if (start && start[1] > TODAY) {
+    const eff = start[0] === "eff";
+    out.pending = true;
+    out.cite = (eff ? "effective " : "operative ") + fmtDay(start[1], "long");
+    out.chips.push({ warn: true,
+      text: (eff ? "Takes effect " : "Becomes operative ") + fmtDay(start[1]),
+      tip: "This text is not the law until " + fmtDay(start[1], "long") + "." });
+  }
+  if (end) {
+    const over = end[1] <= TODAY, inop = end[0] === "inop";
+    if (over) out.cite = (inop ? "inoperative since " : "expired ") + fmtDay(end[1], "long");
+    out.chips.push({ warn: over,
+      text: (inop ? (over ? "Inoperative since " : "Becomes inoperative ")
+                  : (over ? "Expired " : "Expires ")) + fmtDay(end[1]),
+      tip: over ? "No longer in force, though still on the books."
+                : "Unless the Legislature extends it. See the history note below it." });
+  }
+  if (st.some(e => e[0] === "cond")) {
+    out.chips.push({ text: "Conditional",
+      tip: "Whether this section is in force depends on a condition. See the history note below it." });
+  }
+  return out;
+}
+const chipsHtml = chips => chips.map(c => '<span class="chip' + (c.warn ? " warn" : "") +
+  '" title="' + c.tip + '">' + c.text + "</span>").join("");
+
+/* ---------- Subdivision addresses ----------
+   "(a)(1)(A)" in section "66452.6" <-> element id "sec-66452.6-a-1-A". */
+const pinId = (key, path) => "sec-" + key + path.replace(/\)\(/g, "-").replace("(", "-").replace(")", "");
+
 const officialUrl = n =>
   "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=" + n + ".";
 
@@ -1019,27 +1163,37 @@ function linkifyRefs(html) {
 
 /* Statute text -> paragraph/table HTML. Shared by the reader (with
    cross-reference links) and the print packet (clean text, no links). */
-function parasHtml(text, linkify) {
+function parasHtml(text, linkify, key, pins) {
   const lines = text.split("\n");
   const isRow = ln => /^\| .* \|$/.test(ln);
   let paras = "";
   for (let li = 0; li < lines.length; li++) {
     if (isRow(lines[li])) {
       let rows = "";
+      const at = pins && pins[li] ? ' data-pin="' + pins[li] + '"' : "";
       for (; li < lines.length && isRow(lines[li]); li++) {
         rows += "<tr>" + lines[li].slice(1, -1).split(" | ")
           .map(c => "<td>" + escHtml(c.trim()) + "</td>").join("") + "</tr>";
       }
       li--;
-      paras += '<div class="tblwrap"><table>' + rows + "</table></div>";
+      paras += '<div class="tblwrap"' + at + "><table>" + rows + "</table></div>";
       continue;
     }
     const depth = /^\t*/.exec(lines[li])[0].length;
     let t = escHtml(lines[li].replace(/^\t+/, ""));
     if (linkify) t = linkifyRefs(t);
-    paras += depth
-      ? '<p style="margin-left:calc(' + depth + '*var(--ind))">' + t + "</p>"
-      : "<p>" + t + "</p>";
+    let attrs = depth ? ' style="margin-left:calc(' + depth + '*var(--ind))"' : "";
+    const pin = pins && pins[li];
+    if (pin) {
+      attrs += ' data-pin="' + pin + '"';
+      if (pin.charAt(0) !== "~") { /* "~(a)": unlabeled text inside (a) */
+        const id = pinId(key, pin);
+        attrs += ' id="' + id + '"';
+        t = '<a class="pin" tabindex="-1" href="#' + id + '" title="Copy a link to ' +
+            pin + '" aria-label="Copy a link to ' + pin + '"></a>' + t;
+      }
+    }
+    paras += "<p" + attrs + ">" + t + "</p>";
   }
   return paras;
 }
@@ -1053,7 +1207,9 @@ function parasHtml(text, linkify) {
     '<a href="print.html">Print &amp; downloads</a>.';
 
   let toc = "", body = "";
-  const idSeen = new Map();
+  const idSeen = new Map(), shared = new Map();
+  DATA.divisions.forEach(dv => dv.chapters.forEach(ch => ch.articles.forEach(art =>
+    art.sections.forEach(s => shared.set(s.num, (shared.get(s.num) || 0) + 1)))));
   const pkBox = (attr, val, label) =>
     '<input type="checkbox" class="pk-box" ' + attr + '="' + val +
     '" aria-label="' + label + ' for print packet"/>';
@@ -1089,28 +1245,43 @@ function parasHtml(text, linkify) {
           /* A few sections appear twice with the same number (leginfo prints
              both versions when a conditional amendment makes one operative
              later); suffix repeat ids so every anchor stays unique. */
-          let id = "sec-" + sec.num;
+          let key = sec.num;
           const dup = idSeen.get(sec.num) || 0;
-          if (dup > 0) id += "--v" + (dup + 1);
+          if (dup > 0) key += "--v" + (dup + 1);
+          const id = "sec-" + key;
           idSeen.set(sec.num, dup + 1);
+          const force = inForce(sec.st);
+          const of = shared.get(sec.num) > 1 ? (dup + 1) + " of " + shared.get(sec.num) : "";
+          const chips = (of ? '<span class="chip" title="The Legislature lists ' +
+              shared.get(sec.num) + ' versions under this number">Version ' + of + "</span>" : "") +
+            chipsHtml(force.chips);
+          const diff = CHANGED[sec.num]
+            ? '<a class="sec-diff" href="changes.html#c-' + CHANGED[sec.num] + "-" + sec.num +
+              '">See what changed</a>' : "";
           toc += '<a class="toc-sec" href="#' + id + '">' +
                  pkBox("data-sec", sec.num, "Select section") +
                  '<span class="n">' + sec.num +
-                 '</span><span class="t">' + escHtml(firstWords(sec.text, 60)) + "</span></a>";
-          const paras = parasHtml(sec.text, true);
+                 '</span><span class="t">' + (of ? "(" + of + ") " : "") +
+                 escHtml(firstWords(sec.text, 60)) + "</span></a>";
+          const paras = parasHtml(sec.text, true, key, sec.pins);
           body +=
             '<article class="sec" id="' + id + '">' +
             '<div class="sec-head"><h4 class="sec-num"><a href="#' + id + '">&sect; ' + sec.num + "</a></h4>" +
+            chips + (force.pending ? diff : "") +
             '<div class="sec-tools">' +
             '<button data-pk="' + sec.num + '">+ Packet</button>' +
-            '<button data-copy="' + sec.num + '">Copy text</button>' +
+            '<button data-copy="' + key + '">Copy text</button>' +
             '<a href="' + officialUrl(sec.num) + '" target="_blank" rel="noopener">Official text &#8599;</a>' +
             "</div></div>" +
             '<div class="sec-body">' + paras + "</div>" +
-            '<p class="sec-hist">(' + escHtml(sec.history) + ")</p>" +
+            '<p class="sec-hist">(' + escHtml(sec.history) + ")" + (force.pending ? "" : diff) + "</p>" +
             "</article>";
           SECS.push({
+            key,           /* num, or num--v2 for a later same-numbered one */
             num: sec.num,
+            dv: di,
+            force,
+            chips,
             text: sec.text,
             hist: sec.history,
             lower: (sec.num + " " + sec.text).toLowerCase(),
@@ -1229,6 +1400,21 @@ const $ = id => document.getElementById(id);
 const readerEl = $("reader"), resultsEl = $("results"),
       matchbar = $("matchbar"), qEl = $("q");
 let curTokens = [], marks = [], curMark = -1, goneNum = null;
+let scope = null; /* division index the results are narrowed to, or null */
+
+/* "DIVISION 1. PLANNING AND ZONING [65000 - 66345.4]" -> "Planning and Zoning" */
+const DIV_NAMES = DATA.divisions.map(d => d.heading
+  .replace(/^DIVISION\s+[\d.]+\s*/, "").replace(/\s*\[.*$/, "").toLowerCase()
+  .replace(/\b(?!and\b|of\b|the\b)[a-z]/g, c => c.toUpperCase()));
+
+function scopeBar(all) {
+  const n = DIV_NAMES.map((_, i) => all.filter(s => s.dv === i).length);
+  const btn = (val, label, count) =>
+    '<button data-scope="' + val + '" aria-pressed="' + (String(scope ?? "") === String(val)) +
+    '"' + (count === 0 && val !== scope ? " disabled" : "") + ">" + label + " " + count + "</button>";
+  return '<div class="res-scope" role="group" aria-label="Narrow to a division">' +
+    btn("", "All", all.length) + DIV_NAMES.map((d, i) => btn(i, escHtml(d), n[i])).join("") + "</div>";
+}
 
 function goneNote() {
   if (!goneNum) return "";
@@ -1244,15 +1430,21 @@ function goneNote() {
 function showResults(tokens) {
   clearMarks();
   matchbar.classList.remove("on");
-  const hits = search(tokens);
+  const all = search(tokens);
+  const hits = scope === null ? all : all.filter(s => s.dv === scope);
   let html = "";
-  if (hits.length === 0) {
+  if (hits.length === 0 && all.length > 0) {
+    html = scopeBar(all) + '<div class="noresults">No matches in ' + escHtml(DIV_NAMES[scope]) +
+      ", but " + all.length + " elsewhere in Title 7. Choose <b>All</b> above to see " +
+      (all.length === 1 ? "it" : "them") + ".</div>";
+  } else if (hits.length === 0) {
     html = '<div class="noresults">No sections match ' +
       tokens.map(t => "<b>" + escHtml(t) + "</b>").join(" + ") +
       ".<br/>Try fewer or shorter words &mdash; the search finds sections containing <i>all</i> terms.</div>";
   } else {
-    html = '<p class="res-meta">' + hits.length + " of " + SECS.length +
-           " sections contain " + tokens.map(t => "<b>" + escHtml(t) + "</b>").join(" + ") +
+    html = scopeBar(all) + '<p class="res-meta">' + hits.length + " of " +
+           (scope === null ? SECS.length : SECS.filter(s => s.dv === scope).length) +
+           " sections" + (scope === null ? "" : " in " + escHtml(DIV_NAMES[scope])) + " contain " + tokens.map(t => "<b>" + escHtml(t) + "</b>").join(" + ") +
            " &middot; in statute order</p>";
     const divShort = h => {
       const m = /DIVISION\s+([\d.]+)/.exec(h || "");
@@ -1266,10 +1458,11 @@ function showResults(tokens) {
         lastGroup = group;
         html += '<div class="res-chap">' + group + "</div>";
       }
-      html += '<button class="res" data-num="' + s.num + '"><span class="rn">&sect; ' + s.num +
+      html += '<button class="res" data-key="' + s.key + '"><span class="rn">&sect; ' + s.num +
               '</span><span class="rc">' + countHits(s, tokens) + " match" +
               (countHits(s, tokens) === 1 ? "" : "es") +
               (s.art ? " &middot; " + escHtml(s.art.replace(/\s*\[.*\]$/, "")) : "") + "</span>" +
+              (s.chips ? "<div>" + s.chips.replace(/<\/span></g, "</span> <") + "</div>" : "") +
               snippets(s, tokens, 2).map(x => '<div class="snip">' + x + "</div>").join("") +
               "</button>";
     }
@@ -1281,6 +1474,7 @@ function showResults(tokens) {
 function closeSearch() {
   document.body.classList.remove("searching", "results-open");
   resultsEl.innerHTML = "";
+  scope = null; /* a filter left on out of sight would hide matches */
 }
 
 /* ---------- In-document highlighting ---------- */
@@ -1298,9 +1492,13 @@ function clearMarks() {
 function highlightDoc(tokens) {
   clearMarks();
   const re = tokensRegex(tokens);
-  const walker = document.createTreeWalker($("doc-body"), NodeFilter.SHOW_TEXT);
+  const roots = scope === null ? [$("doc-body")]
+    : SECS.filter(s => s.dv === scope).map(s => $("sec-" + s.key));
   const nodes = [];
-  while (walker.nextNode()) nodes.push(walker.currentNode);
+  for (const root of roots) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+  }
   for (const node of nodes) {
     const text = node.nodeValue;
     re.lastIndex = 0;
@@ -1360,20 +1558,49 @@ function pushHash(id) {
   history.pushState(null, "", "#" + id);
 }
 
-function jumpToSection(num, withHighlights) {
+/* The element for a subdivision path such as "(b)(1)": the paragraph itself,
+   else the first one inside it ("(b)" often opens as "(b) (1) …"), else the
+   nearest level above that exists, else the section. */
+function findPin(key, path) {
+  const secEl = $("sec-" + key);
+  if (!secEl) return { el: null, exact: false };
+  for (let p = path, exact = true; p; p = p.replace(/\([^()]*\)$/, ""), exact = false) {
+    let el = $(pinId(key, p));
+    if (!el) {
+      el = [...secEl.querySelectorAll("[data-pin]")]
+        .find(e => e.dataset.pin.indexOf(p) === 0) || null;
+    }
+    if (el) return { el, exact };
+  }
+  return { el: secEl, exact: !path };
+}
+/* "#sec-66452.6-a-1" -> { key, path, el }; the element may be an ancestor if
+   an amendment has since removed that subdivision. */
+function parseHash(hash) {
+  const m = /^#sec-([\d.]+(?:--v\d+)?)((?:-[\w.]+)*)$/.exec(hash);
+  if (!m) return { el: null };
+  const path = m[2] ? "(" + m[2].slice(1).split("-").join(")(") + ")" : "";
+  return { key: m[1], path, el: findPin(m[1], path).el };
+}
+function flash(el) {
+  el.classList.remove("flash");
+  requestAnimationFrame(() => el.classList.add("flash"));
+}
+
+function jumpToSection(num, withHighlights, path) {
   document.body.classList.remove("results-open");
   syncToc(num);
   const prev = resultsEl.querySelector(".res.active");
   if (prev) prev.classList.remove("active");
-  const cur = resultsEl.querySelector('.res[data-num="' + num + '"]');
+  const cur = resultsEl.querySelector('.res[data-key="' + num + '"]');
   if (cur) cur.classList.add("active");
   if (withHighlights && curTokens.length > 0) highlightDoc(curTokens);
-  const el = $("sec-" + num);
+  const { el, exact } = findPin(num, path || "");
   if (!el) return;
-  pushHash("sec-" + num);
+  pushHash(el.id || "sec-" + num);
   el.scrollIntoView({ block: "start" });
-  el.classList.remove("flash");
-  requestAnimationFrame(() => el.classList.add("flash"));
+  flash(el);
+  if (!exact) toast("§ " + num + " has no " + path + "; showing the closest match");
   if (marks.length > 0) {
     const idx = marks.findIndex(m => el.contains(m));
     if (idx !== -1) gotoMark(idx);
@@ -1396,13 +1623,16 @@ qEl.addEventListener("input", () => {
     }
     curTokens = parseQuery(q);
     goneNum = null;
-    if (/^\d{5}(\.\d+)*$/.test(q)) {
-      if ($("sec-" + q)) {
+    /* A section number or a full citation: 66452.6, § 66452.6(a)(1),
+       66452.6, subd. (a). A label still being typed is ignored until closed. */
+    const cite = /^(?:§\s*)?(\d{5}(?:\.\d+)*)\.?(?:\s*,?\s*(?:subds?\.|subdivisions?))?\s*((?:\([\w.]+\)\s*)*)(?:\([\w.]*)?$/i.exec(q);
+    if (cite) {
+      if ($("sec-" + cite[1])) {
         closeSearch();
-        jumpToSection(q, false);
+        jumpToSection(cite[1], false, cite[2].replace(/\s+/g, ""));
         return;
       }
-      if (GONE[q]) goneNum = q;
+      if (GONE[cite[1]]) goneNum = cite[1];
     }
     showResults(curTokens);
   }, 160);
@@ -1582,8 +1812,16 @@ resultsEl.addEventListener("click", e => {
     jumpToSection(a.getAttribute("href").slice(5), false);
     return;
   }
+  const sc = e.target.closest("[data-scope]");
+  if (sc) {
+    scope = sc.dataset.scope === "" ? null : +sc.dataset.scope;
+    showResults(curTokens);
+    resultsEl.scrollTop = 0;
+    resultsEl.querySelector('[data-scope="' + sc.dataset.scope + '"]').focus();
+    return;
+  }
   const btn = e.target.closest(".res");
-  if (btn) jumpToSection(btn.dataset.num, true);
+  if (btn) jumpToSection(btn.dataset.key, true);
 });
 $("m-next").addEventListener("click", () => gotoMark(curMark + 1));
 $("m-prev").addEventListener("click", () => gotoMark(curMark - 1));
@@ -1600,6 +1838,16 @@ $("m-clear").addEventListener("click", () => {
    Clicking an in-page cross-reference jumps to that section, pushing a
    history entry so the browser's Back button returns to the citing text. */
 $("doc-body").addEventListener("click", e => {
+  const pin = e.target.closest("a.pin");
+  if (pin) {
+    e.preventDefault();
+    const id = pin.getAttribute("href").slice(1), at = parseHash("#" + id);
+    pushHash(id);
+    syncToc(at.key);
+    flash(pin.parentElement);
+    copyText(pageLink(id), "Copied a link to § " + at.key.replace(/--.*/, "") + at.path);
+    return;
+  }
   const x = e.target.closest("a.xref");
   if (x && x.getAttribute("href").charAt(0) === "#") {
     e.preventDefault();
@@ -1628,7 +1876,8 @@ $("doc-body").addEventListener("click", e => {
 /* Back/Forward across cross-reference jumps: the browser restores the scroll
    position itself; we just keep the TOC highlight in step. */
 addEventListener("popstate", () => {
-  if (location.hash.indexOf("#sec-") === 0) syncToc(location.hash.slice(5));
+  const at = parseHash(location.hash);
+  if (at.el) syncToc(at.key);
 });
 
 /* ---------- Hover peek ----------
@@ -1636,7 +1885,13 @@ addEventListener("popstate", () => {
    small read-only preview of the target section, so "do I need to go there?"
    is answered without losing your place. Hover-capable devices only. */
 const peekEl = $("peek");
-const SEC_BY_NUM = new Map(SECS.map(s => [s.num, s]));
+const SEC_BY_KEY = new Map(SECS.map(s => [s.key, s]));
+/* Section number -> every version listed under it (nearly always one) */
+const SEC_VERSIONS = new Map();
+for (const s of SECS) {
+  if (!SEC_VERSIONS.has(s.num)) SEC_VERSIONS.set(s.num, []);
+  SEC_VERSIONS.get(s.num).push(s);
+}
 let peekAnchor = null, peekTimer = null;
 
 function peekExcerpt(s, max) {
@@ -1647,13 +1902,13 @@ function peekExcerpt(s, max) {
 }
 
 function showPeek(a) {
-  const num = a.getAttribute("href").slice(5);
-  const s = SEC_BY_NUM.get(num);
+  const s = SEC_BY_KEY.get(a.getAttribute("href").slice(5));
   if (!s) return;
   const ctx = [dvS(s.div), chS(s.chap), arS(s.art)].filter(Boolean).join(" · ");
   peekEl.innerHTML =
-    '<div class="pk-h"><span class="pk-n">&sect; ' + num + "</span><span>" +
+    '<div class="pk-h"><span class="pk-n">&sect; ' + s.num + "</span><span>" +
     escHtml(ctx) + "</span></div>" +
+    (s.chips ? '<div class="pk-h">' + s.chips + "</div>" : "") +
     '<div class="pk-t">' + escHtml(peekExcerpt(s, 300)) + "</div>";
   const r = a.getBoundingClientRect();
   peekEl.classList.add("on");
@@ -1689,14 +1944,115 @@ if (matchMedia("(hover: hover)").matches) {
 document.addEventListener("click", e => {
   const btn = e.target.closest("[data-copy]");
   if (!btn) return;
-  const sec = SECS.find(s => s.num === btn.dataset.copy);
+  const sec = SEC_BY_KEY.get(btn.dataset.copy);
   if (!sec) return;
-  navigator.clipboard.writeText("Cal. Gov. Code § " + sec.num + ".\n\n" + sec.text).then(() => {
-    const t = $("toast");
-    t.textContent = "Copied § " + sec.num + " to clipboard";
-    t.classList.add("on");
-    setTimeout(() => t.classList.remove("on"), 1600);
-  });
+  copyText("Cal. Gov. Code § " + sec.num + (sec.force.cite ? " (" + sec.force.cite + ")" : "") +
+           ".\n\n" + sec.text, "Copied § " + sec.num + " to clipboard");
+});
+
+let toastTimer = null;
+function toast(msg) {
+  const t = $("toast");
+  t.textContent = msg;
+  t.classList.add("on");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("on"), Math.max(1600, msg.length * 45));
+}
+function copyText(text, msg) {
+  navigator.clipboard.writeText(text).then(() => toast(msg),
+    () => toast("The browser blocked copying; use Ctrl+C instead"));
+}
+const pageLink = id => location.href.replace(/#.*$/, "") + "#" + id;
+
+/* ---------- Copy with citation ----------
+   Selecting statute text brings up a small bar that copies the passage with
+   its exact citation. A passage not in force on the day says so, since a
+   quote travels without this page's labels. */
+const selBar = $("selbar");
+
+/* Paragraphs the selection really touches, clipped to it:
+   [{ sec, pin, text }], or [] when it isn't statute text. */
+function selectedParts() {
+  const sel = getSelection();
+  if (!sel.rangeCount || sel.isCollapsed) return [];
+  const r = sel.getRangeAt(0);
+  const from = r.startContainer.nodeType === 1 ? r.startContainer : r.startContainer.parentElement;
+  const first = from && from.closest("#doc-body .sec");
+  if (!first) return [];
+  const out = [];
+  let i = SECS.findIndex(s => "sec-" + s.key === first.id);
+  for (let n = 0; i < SECS.length; i++, n++) {
+    const el = $("sec-" + SECS[i].key);
+    if (!r.intersectsNode(el)) break;
+    if (n === 40) return []; /* "select all", not a quotation */
+    for (const b of el.querySelector(".sec-body").children) {
+      if (!r.intersectsNode(b)) continue;
+      const c = document.createRange();
+      c.selectNodeContents(b);
+      if (r.compareBoundaryPoints(Range.START_TO_START, c) > 0) c.setStart(r.startContainer, r.startOffset);
+      if (r.compareBoundaryPoints(Range.END_TO_END, c) < 0) c.setEnd(r.endContainer, r.endOffset);
+      if (!c.toString().trim()) continue;
+      const text = b.classList.contains("tblwrap")
+        ? [...b.querySelectorAll("tr")].filter(tr => c.intersectsNode(tr))
+            .map(tr => [...tr.cells].map(td => td.textContent).join(" | ")).join("\n")
+        : c.toString().trim();
+      out.push({ sec: SECS[i], pin: (b.dataset.pin || "").replace("~", ""), text });
+    }
+  }
+  return out;
+}
+
+/* Two subdivision paths in one section -> the citation covering both:
+   (a)(1) + (a)(3) -> (a)(1)–(3); (a) + (a)(2) -> (a); (a)(2) + (b) -> (a)(2)–(b) */
+function pinSpan(a, b) {
+  if (a === b || b.indexOf(a) === 0) return a;
+  if (a.indexOf(b) === 0) return b;
+  const split = p => p.match(/\([^()]*\)/g), x = split(a), y = split(b);
+  const sameParent = x.length === y.length && x.slice(0, -1).join("") === y.slice(0, -1).join("");
+  return a + "–" + (sameParent ? y[y.length - 1] : b);
+}
+
+function citeParts(parts) {
+  const a = parts[0], b = parts[parts.length - 1];
+  const secs = [...new Set(parts.map(p => p.sec))];
+  const notes = [...new Set(secs.map(s => s.force.cite))];
+  const note = notes.length === 1 ? notes[0] : "not all in force";
+  return "Cal. Gov. Code " + (a.sec === b.sec
+    ? "§ " + a.sec.num + pinSpan(a.pin, b.pin)
+    : "§§ " + a.sec.num + a.pin + "–" + b.sec.num + b.pin) + (note ? ", " + note : "");
+}
+
+let selTimer = null;
+function placeSelBar() {
+  const parts = selectedParts();
+  selBar.classList.toggle("on", parts.length > 0);
+  if (!parts.length) return;
+  const rects = getSelection().getRangeAt(0).getClientRects();
+  const r = rects[rects.length - 1];
+  if (!r) return;
+  $("sel-cite").title = citeParts(parts);
+  const x = Math.min(Math.max(8, r.right - selBar.offsetWidth), innerWidth - selBar.offsetWidth - 8);
+  selBar.style.left = x + window.scrollX + "px";
+  selBar.style.top = r.bottom + window.scrollY + 8 + "px";
+}
+document.addEventListener("selectionchange", () => {
+  clearTimeout(selTimer);
+  if (getSelection().isCollapsed) selBar.classList.remove("on");
+  else selTimer = setTimeout(placeSelBar, 180);
+});
+selBar.addEventListener("mousedown", e => e.preventDefault()); /* keep the selection */
+$("sel-cite").addEventListener("click", () => {
+  const parts = selectedParts();
+  if (!parts.length) return;
+  const cite = citeParts(parts);
+  copyText(parts.map(p => p.text).join("\n") + (parts.length > 1 ? "\n" : " ") +
+           "(" + cite + ")", "Copied with " + cite.replace("Cal. Gov. Code ", ""));
+});
+$("sel-link").addEventListener("click", () => {
+  const p = selectedParts()[0];
+  if (!p) return;
+  const at = findPin(p.sec.key, p.pin).el;
+  copyText(pageLink(at.id || "sec-" + p.sec.key), "Copied a link to § " + p.sec.num + p.pin);
 });
 
 /* ---------- Print packet ----------
@@ -1708,7 +2064,7 @@ const SEC_ORDER = new Map(SECS.map((s, i) => [s.num, i]));
 let packet = [];
 try {
   packet = JSON.parse(localStorage.getItem("packet") || "[]")
-    .filter(n => SEC_BY_NUM.has(n));
+    .filter(n => SEC_VERSIONS.has(n));
 } catch (e) { packet = []; }
 
 function paintPacket() {
@@ -1824,12 +2180,11 @@ function parseLines(text) {
 }
 
 /* Walk the packet in statute order, telling the caller when the division /
-   chapter / article context changes and for each section. */
+   chapter / article context changes and for each section. A number shared by
+   several versions brings all of them; each history note says when it applies. */
 function walkPacket(onCtx, onSec) {
   let lastDiv, lastChap, lastArt;
-  for (const n of packet) {
-    const s = SEC_BY_NUM.get(n);
-    if (!s) continue;
+  for (const s of packet.flatMap(n => SEC_VERSIONS.get(n) || [])) {
     if (s.div !== lastDiv) {
       lastDiv = s.div; lastChap = lastArt = undefined;
       onCtx(0, s.div);
@@ -1842,7 +2197,7 @@ function walkPacket(onCtx, onSec) {
       lastArt = s.art;
       onCtx(2, s.art);
     }
-    onSec(n, s);
+    onSec(s.num, s);
   }
 }
 
@@ -2375,11 +2730,20 @@ sidebar.addEventListener("click", e => {
 });
 
 /* Staleness notice: California statute amendments take effect January 1
-   (rare urgency bills aside), so warn once a Jan 1 has passed since retrieval. */
+   (rare urgency bills aside), so warn once a Jan 1 passes whose amendments
+   this copy lacks. The Legislature publishes them ahead of time, around
+   mid-December, so a copy retrieved before Jan 1 may already have them: some
+   history note then gives that day as its first "Effective" date. (Later
+   dates in a note can come from older bills and prove nothing.) */
 (function () {
   const scraped = new Date(DATA.scraped + "T00:00:00");
   if (isNaN(scraped)) return;
-  const cutoff = new Date(scraped.getFullYear() + 1, 0, 1);
+  let covered = scraped.getFullYear();
+  for (const s of SECS) {
+    const m = /Effective (\w+ \d+), (\d{4})/.exec(s.hist);
+    if (m && m[1] === "January 1") covered = Math.max(covered, +m[2]);
+  }
+  const cutoff = new Date(covered + 1, 0, 1);
   if (new Date() < cutoff) return;
   const b = $("stale-banner");
   b.innerHTML = "&#9888; This copy of Title 7 was retrieved <b>" + DATA.scraped +
@@ -2393,10 +2757,13 @@ sidebar.addEventListener("click", e => {
 
 /* Deep link on load */
 if (location.hash.startsWith("#sec-")) {
-  const el = $(location.hash.slice(1));
+  const { el, key, path } = parseHash(location.hash);
   if (el) {
-    syncToc(location.hash.slice(5));
-    requestAnimationFrame(() => el.scrollIntoView({ block: "start" }));
+    syncToc(key);
+    requestAnimationFrame(() => {
+      el.scrollIntoView({ block: "start" });
+      if (path) flash(el);
+    });
   }
 }
 </script>

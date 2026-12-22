@@ -1,6 +1,7 @@
 # Compares the previous committed title7.json against a freshly fetched one
 # and prepends any statute differences to changelog.json (rendered by
-# build.py as the changes.html "patch notes" page).
+# build.py as the changes.html "patch notes" page). The before-and-after text
+# of each amended section goes to redlines.json (see redline.py).
 #
 # Run after scrape.py and before build.py:
 #   python changelog.py                 # old = HEAD:title7.json, new = title7.json
@@ -12,20 +13,19 @@ import re
 import subprocess
 import sys
 
-
-def flatten(data):
-    return {s["num"]: s
-            for dv in data["divisions"]
-            for c in dv["chapters"]
-            for a in c["articles"]
-            for s in a["sections"]}
+import redline
 
 
-def comparable(text):
-    # Whitespace is presentation, not statute text: indent tabs are inferred
-    # from subdivision labels, and spacing follows how the source's typeset
-    # spaces are rendered. A change there alone is not an amendment.
-    return "".join(text.split())
+def versions(data):
+    """{section number: [section, ...]}. A few numbers carry several versions
+    at once, operative on different dates."""
+    out = {}
+    for dv in data["divisions"]:
+        for c in dv["chapters"]:
+            for a in c["articles"]:
+                for s in a["sections"]:
+                    out.setdefault(s["num"], []).append(s)
+    return out
 
 
 def num_key(num):
@@ -71,16 +71,18 @@ def main():
         new_path = "title7.json"
     new = json.load(open(new_path, encoding="utf-8"))
 
-    o, n = flatten(old), flatten(new)
+    o, n = versions(old), versions(new)
     if len(n) < 0.9 * len(o):
         sys.exit(f"Refusing to log: new scrape has {len(n)} sections vs "
                  f"{len(o)} before - probable scrape failure, not repeals.")
 
     added = sorted((k for k in n if k not in o), key=num_key)
     removed = sorted((k for k in o if k not in n), key=num_key)
-    amended = sorted((k for k in n if k in o and
-                      (comparable(n[k]["text"]) != comparable(o[k]["text"]) or
-                       n[k]["history"] != o[k]["history"])), key=num_key)
+    # Whitespace is presentation, not statute text: indent tabs are inferred
+    # from subdivision labels, and spacing follows how the source's typeset
+    # spaces are rendered. compare() ignores a change there alone.
+    redlines = {k: c for k in n if k in o and (c := redline.compare(o[k], n[k]))}
+    amended = sorted(redlines, key=num_key)
 
     # Pair removals with additions whose text matches closely: those are
     # renumberings/recodifications (e.g. ADU law 65852.2 -> 66310), not
@@ -90,12 +92,13 @@ def main():
         best, best_ratio = None, 0.0
         for a_num in added:
             ratio = difflib.SequenceMatcher(
-                None, o[r_num]["text"], n[a_num]["text"]).quick_ratio()
+                None, o[r_num][-1]["text"], n[a_num][-1]["text"]).quick_ratio()
             if ratio > best_ratio:
                 best_ratio, best = ratio, a_num
         if best and best_ratio > 0.85 and difflib.SequenceMatcher(
-                None, o[r_num]["text"], n[best]["text"]).ratio() > 0.85:
+                None, o[r_num][-1]["text"], n[best][-1]["text"]).ratio() > 0.85:
             moved.append((r_num, best))
+            redlines[best] = redline.compare(o[r_num], n[best])
             removed.remove(r_num)
             added.remove(best)
 
@@ -109,12 +112,12 @@ def main():
     entry = {
         "date": datetime.date.today().isoformat(),
         "title": "Legislative update: " + ", ".join(parts),
-        "amended": [{"num": k, "words": first_words(n[k]),
-                     "bill": bill(n[k]["history"])} for k in amended],
-        "added": [{"num": k, "words": first_words(n[k]),
-                   "bill": bill(n[k]["history"])} for k in added],
-        "repealed": [{"num": k, "words": first_words(o[k])} for k in removed],
-        "moved": [{"from": f, "to": t, "words": first_words(n[t])}
+        "amended": [{"num": k, "words": first_words(n[k][-1]),
+                     "bill": bill(n[k][-1]["history"])} for k in amended],
+        "added": [{"num": k, "words": first_words(n[k][-1]),
+                   "bill": bill(n[k][-1]["history"])} for k in added],
+        "repealed": [{"num": k, "words": first_words(o[k][-1])} for k in removed],
+        "moved": [{"from": f, "to": t, "words": first_words(n[t][-1])}
                   for f, t in moved],
     }
 
@@ -132,6 +135,17 @@ def main():
     log["statute"].insert(0, entry)
     with open("changelog.json", "w", encoding="utf-8") as f:
         json.dump(log, f, ensure_ascii=False, indent=1)
+
+    try:
+        with open("redlines.json", encoding="utf-8") as f:
+            all_redlines = json.load(f)
+    except FileNotFoundError:
+        all_redlines = {}
+    all_redlines[entry["date"]] = {k: redlines[k]
+                                   for k in sorted(redlines, key=num_key)}
+    with open("redlines.json", "w", encoding="utf-8") as f:
+        # One section per line: readable diffs without the bulk of indenting.
+        f.write(redline.dumps(all_redlines))
     print("Logged:", entry["title"])
 
 

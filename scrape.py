@@ -261,9 +261,11 @@ DEPTH = [0, 0, 1, 2, 3, 4, 5]
 
 
 def leading_labels(line):
+    """(label, label as printed) pairs that open a line: "(a) (1.5) x" gives
+    [("a", "a"), ("1", "1.5")]."""
     found, rest = [], line
     while (m := LABEL.match(rest)):
-        found.append(m.group(1))
+        found.append((m.group(1), m.group()[1:-1]))
         rest = rest[m.end():].lstrip()
     return found
 
@@ -298,26 +300,67 @@ def roman_next(last):
     return ROMAN[k] if k < len(ROMAN) else None
 
 
-def label_depths(lines):
-    """Indent depth for each paragraph, from its leading label:
-    (a)/(1) -> 0, (A) -> 1, (i) -> 2, (I) -> 3, (ia) -> 4, (Ia) -> 5.
+def label_tiers(lines):
+    """The leading labels of each paragraph as (label as printed, tier)
+    pairs; an unlabeled paragraph gets an empty list.
 
     CAML doesn't record nesting, so each tier keeps its running sequence
     (reset whenever an enclosing tier moves on) and a label is read as
     whichever sequence it continues. (i), (v), (x) and their capitals can
     continue both a letter and a roman sequence; roman_by_lookahead()
     settles those from the labels that follow."""
-    flat = [(k, j, lab) for k, line in enumerate(lines)
-            for j, lab in enumerate(leading_labels(line))]
+    flat = [(k, lab, printed) for k, line in enumerate(lines)
+            for lab, printed in leading_labels(line)]
     last = [None] * len(DEPTH)
-    depths = [0] * len(lines)
-    for pos, (k, j, lab) in enumerate(flat):
-        tier = classify(lab, last, [f[2] for f in flat[pos + 1:]])
+    tiers = [[] for _ in lines]
+    for pos, (k, lab, printed) in enumerate(flat):
+        tier = classify(lab, last, [f[1] for f in flat[pos + 1:]])
         last[tier] = lab.lower()
         last[tier + 1:] = [None] * (len(DEPTH) - tier - 1)
-        if j == 0:
-            depths[k] = DEPTH[tier]
-    return depths
+        tiers[k].append((printed, tier))
+    return tiers
+
+
+def label_depths(lines):
+    """Indent depth for each paragraph, from its first label:
+    (a)/(1) -> 0, (A) -> 1, (i) -> 2, (I) -> 3, (ia) -> 4, (Ia) -> 5."""
+    return [DEPTH[t[0][1]] if t else 0 for t in label_tiers(lines)]
+
+
+def pinpoints(text):
+    """The citation path of each line of a section's text: "(a)(1)(A)".
+
+    Unlabeled lines (lead-ins, flush text, table rows) can only be cited to
+    what certainly contains them: "~(a)" when a later subdivision shows (a)
+    is still open there, otherwise "", the section as a whole. So is a list
+    inside a quoted notice that restarts at (a): those are not subdivisions."""
+    lines = [ln.lstrip("\t") for ln in text.split("\n")]
+    tiers = label_tiers(lines)
+    seen, open_quotes, quoted = set(), 0, False
+    for k, (line, ts) in enumerate(zip(lines, tiers)):
+        if ts and ts[0][1] == SUBDIV:
+            quoted = open_quotes > 0 and (quoted or ts[0][0] in seen)
+            seen.add(ts[0][0])
+        if quoted:
+            tiers[k] = []
+        # A quoted passage opens each of its paragraphs with a quote mark but
+        # closes only once, at its end.
+        if line.startswith("“"):
+            open_quotes = 0
+        open_quotes = max(0, open_quotes + line.count("“") - line.count("”"))
+        quoted = quoted and open_quotes > 0
+    last_subdiv = max((k for k, ts in enumerate(tiers)
+                       if any(t == SUBDIV for _, t in ts)), default=-1)
+    path, out = [None] * len(DEPTH), []
+    for k, ts in enumerate(tiers):
+        for printed, tier in ts:
+            path[tier:] = [printed] + [None] * (len(DEPTH) - tier - 1)
+        if ts:
+            out.append("".join(f"({p})" for p in path if p))
+        else:
+            out.append(f"~({path[SUBDIV]})"
+                       if path[SUBDIV] and k < last_subdiv else "")
+    return out
 
 
 def classify(lab, last, after):
