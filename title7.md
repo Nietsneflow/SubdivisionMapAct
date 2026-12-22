@@ -2,9 +2,9 @@
 
 California Government Code, Title 7, Divisions 1-3 (Sections 65000-66499.58)
 
-California Government Code, Title 7: the Planning and Zoning Law (Division 1), the Subdivision Map Act (Division 2), and Official Maps (Division 3). Text retrieved from the official California Legislative Information site on 2026-11-30.
+California Government Code, Title 7: the Planning and Zoning Law (Division 1), the Subdivision Map Act (Division 2), and Official Maps (Division 3). Text retrieved from the official California Legislative Information site on 2026-12-22.
 
-## DIVISION 1. PLANNING AND ZONING [65000 - 66345.4]
+## DIVISION 1. PLANNING AND ZONING [65000 - 66350.6]
 
 ### CHAPTER 1. General Provisions [65000 - 65010]
 
@@ -428,7 +428,7 @@ Commencing on July 1, 2024, each of the following shall occur:
 
 *(Added by Stats. 2024, Ch. 41, Sec. 49.   (SB 164)   Effective June 29, 2024.)*
 
-#### ARTICLE 4. Powers and Duties [65040 - 65040.17]
+#### ARTICLE 4. Powers and Duties [65040 - 65040.18]
 
 ##### § 65040.
 
@@ -700,58 +700,6 @@ The “State Clearinghouse” shall submit such information acquired by it pursu
 
 (C) The Secretary of Transportation.
 
-(D) The Secretary of Business, Consumer Services, and Housing.
-
-(E) The Working Group on Environmental Justice established pursuant to Section 71113 of the Public Resources Code.
-
-(F) Any other appropriate state agencies and all other interested members of the public and private sectors in this state.
-
-(2) Coordinate the office’s efforts and share information regarding environmental justice programs with the Council on Environmental Quality, the United States Environmental Protection Agency, the General Accounting Office, the Office of Management and Budget, and other federal agencies.
-
-(3) Review and evaluate any information from federal agencies that is obtained as a result of their respective regulatory activities under federal Executive Order 12898, and from the Working Group on Environmental Justice established pursuant to Section 71113 of the Public Resources Code.
-
-(c) When it adopts its next edition of the general plan guidelines pursuant to Section 65040.2, but in no case later than July 1, 2003, the office shall include guidelines for addressing environmental justice matters in city and county general plans. The office shall hold at least one public hearing before the release of any draft guidelines, and at least one public hearing after the release of the draft guidelines. The hearings may be held at the regular meetings of the Planning Advisory and Assistance Council.
-
-(d) The guidelines developed by the office pursuant to subdivision (c) shall recommend provisions for general plans to do all of the following:
-
-(1) Propose methods for planning for the equitable distribution of new public facilities and services that increase and enhance community quality of life throughout the community, given the fiscal and legal constraints that restrict the siting of these facilities.
-
-(2) Propose methods for providing for the location, if any, of industrial facilities and uses that, even with the best available technology, will contain or produce material that, because of its quantity, concentration, or physical or chemical characteristics, poses a significant hazard to human health and safety, in a manner that seeks to avoid overconcentrating these uses in proximity to schools or residential dwellings.
-
-(3) Propose methods for providing for the location of new schools and residential dwellings in a manner that seeks to avoid locating these uses in proximity to industrial facilities and uses that will contain or produce material that because of its quantity, concentration, or physical or chemical characteristics, poses a significant hazard to human health and safety.
-
-(4) Propose methods for promoting more livable communities by expanding opportunities for transit-oriented development so that residents minimize traffic and pollution impacts from traveling for purposes of work, shopping, schools, and recreation.
-
-(e) (1) For purposes of this section, “environmental justice” means the fair treatment and meaningful involvement of people of all races, cultures, incomes, and national origins, with respect to the development, adoption, implementation, and enforcement of environmental laws, regulations, and policies.
-
-(2) “Environmental justice” includes, but is not limited to, all of the following:
-
-(A) The availability of a healthy environment for all people.
-
-(B) The deterrence, reduction, and elimination of pollution burdens for populations and communities experiencing the adverse effects of that pollution, so that the effects of the pollution are not disproportionately borne by those populations and communities.
-
-(C) Governmental entities engaging and providing technical assistance to populations and communities most impacted by pollution to promote their meaningful participation in all phases of the environmental and land use decisionmaking process.
-
-(D) At a minimum, the meaningful consideration of recommendations from populations and communities most impacted by pollution into environmental and land use decisions.
-
-(f) This section shall become inoperative on July 1, 2026, and, as of January 1, 2027, is repealed.
-
-*(Amended by Stats. 2026, Ch. 28, Sec. 53.   (SB 170)   Effective June 29, 2026.   Inoperative July 1, 2026, by its own provisions.   Repealed as of January 1, 2027, by its own provisions.   See later operative version added by Sec. 54 of Stats. 2026, Ch. 28.)*
-
-##### § 65040.12.
-
-(a) The office shall be the coordinating agency in state government for environmental justice programs.
-
-(b) The director shall do all of the following:
-
-(1) Consult with all of the following:
-
-(A) The Secretary for Environmental Protection.
-
-(B) The Secretary of the Natural Resources Agency.
-
-(C) The Secretary of Transportation.
-
 (D) The Secretary of California Housing and Homelessness.
 
 (E) The Working Group on Environmental Justice established pursuant to Section 71113 of the Public Resources Code.
@@ -827,6 +775,46 @@ On or before January 1, 2021, the Office of Planning and Research shall complete
 (5) Any other information the California Complete Count - Census 2020 Office determines is necessary or convenient to encourage participation in the census.
 
 *(Added by Stats. 2019, Ch. 560, Sec. 1.   (AB 1666)   Effective October 8, 2019.)*
+
+##### § 65040.18.
+
+(a) For purposes of this section, the following terms have the following meanings:
+
+(1) “Consolidated online platform” means a publicly accessible online portal maintained or designated by the office that provides access to standardized spatial planning datasets as a decision support tool.
+
+(2) “Standardized spatial planning dataset” means geospatial data layers that have been compiled, standardized, and published by the office pursuant to this section.
+
+(b) On or before July 1, 2028, the office shall compile, standardize, maintain, and make publicly available through a consolidated online platform a core set of statewide standardized spatial planning datasets.
+
+(c) The standardized spatial planning datasets shall include the following categories of information:
+
+(1) Hazard data, including, but not limited to, all of the following:
+
+(A) State and local responsibility area high and very high fire hazard severity zones as determined by the Department of Forestry and Fire Protection.
+
+(B) One-hundred-year and 500-year flood plains as designated by relevant state and federal agencies.
+
+(C) Coastal and inland areas subject to sea level rise inundation as identified by the Ocean Protection Council.
+
+(2) Natural resource sensitivity data, including, but not limited to, all of the following:
+
+(A) Wetlands and riparian areas as mapped by relevant state and federal agencies.
+
+(B) Biological resource areas that contain, support, or are necessary to sustain important biological or ecological resources, including species biodiversity, significant habitats and wildlife corridors as determined by the Department of Fish and Wildlife and the Natural Resources Agency.
+
+(C) Legally protected lands and lands under a conservation easement.
+
+(3) Agricultural value data, including, but not limited to, both of the following:
+
+(A) Prime and unique farmlands and farmland of statewide and local importance as classified by the Department of Conservation.
+
+(B) Lands subject to Williamson Act contracts pursuant to Chapter 7 (commencing with Section 51200) of Part 1 of Division 1 of Title 5.
+
+(d) On or before January 1, 2029, the office shall develop and provide guidance for agencies to inform them on how to use and integrate standardized spatial planning datasets in regional planning processes and products.
+
+(e) The office shall update the standardized spatial planning datasets as new or revised data becomes available from the originating state or federal source agencies.
+
+*(Added by Stats. 2026, Ch. 1039, Sec. 2.   (SB 1423)   Effective January 1, 2027.)*
 
 #### ARTICLE 5. Statewide Environmental Goals and Policy Report [65041 - 65051]
 
@@ -1424,25 +1412,19 @@ The California Transportation Plan shall consider all of the following subject a
 
 ##### § 65072.2.
 
-(a) The department shall address in the California Transportation Plan how the state will achieve maximum feasible emissions reductions in order to attain a statewide reduction of greenhouse gas emissions to 1990 levels by 2020 and 40 percent below 1990 levels by December 31, 2030, as required by the California Global Warming Solutions Act of 2006 (Division 25.5 (commencing with Section 38500) of the Health and Safety Code), and how the plan is consistent with, and supports attaining, all state ambient air quality standards, as set forth in Section 70200 of Title 17 of the California Code of Regulations, and national ambient air quality standards, as established pursuant to Section 7409 of Title 42 of the United States Code, in all areas of the state, as described in California’s state implementation plans required by the federal Clean Air Act (42 U.S.C. Sec. 7401 et seq.), taking into consideration the use of alternative fuels, new vehicle technology, tailpipe emissions reductions, ride sharing, vehicle pooling, and expansion of public transit, commuter rail, intercity rail, bicycling, and walking. The plan shall identify the statewide integrated multimodal transportation system needed to achieve these results.
+(a) The department shall address in the California Transportation Plan how the state will achieve maximum feasible emissions reductions in order to attain a statewide reduction of greenhouse gas emissions to 1990 levels by 2020 and 40 percent below 1990 levels by December 31, 2030, as required by the California Global Warming Solutions Act of 2006 (Division 25.5 (commencing with Section 38500) of the Health and Safety Code), and how the plan is consistent with, and supports attaining, all state ambient air quality standards, as set forth in Section 70200 of Title 17 of the California Code of Regulations, and national ambient air quality standards, as established pursuant to Section 7409 of Title 42 of the United States Code, in all areas of the state, as described in California’s state implementation plans required by the federal Clean Air Act (42 U.S.C. Sec. 7401 et seq.), taking into consideration the use of alternative fuels, new vehicle technology, tailpipe emissions reductions, ride sharing, vehicle pooling, and expansion of public transit, commuter rail, intercity rail, bicycling, and walking. The plan shall identify the statewide integrated multimodal transportation system needed to achieve the greenhouse gas emission reduction targets and air quality standards and the department shall incorporate performance measures into planning that informs delivery of transportation capital projects to help achieve the goals of the plan, including the greenhouse gas emission reduction targets and air quality standards, and to support implementation of applicable sustainable communities strategies adopted pursuant to Section 65080.
 
-(b) Commencing with the third update to the California Transportation Plan, the department shall include the following information in the plan:
+(b) Commencing with the third update to the California Transportation Plan, the department shall include all of the following information in the plan:
 
 (1) A forecast of the impacts of advanced and emerging technologies over a 20-year horizon on infrastructure, access, and transportation systems. For purposes of this paragraph, “advanced and emerging technologies” includes, but is not limited to, shared, autonomous, connected, and electric transportation options.
 
-(2) A review of the progress made implementing past California Transportation Plans including, but not limited to, a review of actions taken in each region of the state to achieve the goals and policies outlined in the plan.
+(2) Actions taken by the department within each district of the department to implement the adopted California Transportation Plan and that advance the goals and policies outlined in the plan.
 
-(c) (1) The Strategic Growth Council shall complete a report by January 31, 2022, and shall submit this report to the relevant policy and fiscal committees of the Legislature. The report shall contain all of the following:
+(3) Relevant performance measures within each district of the department and how the performance measures informed corridor, modal, district, and transportation capital project planning and delivery for all projects anticipated to be completed by 2035 and 2045.
 
-(A) An overview of the California Transportation Plan and all sustainable communities strategies and alternative planning strategies prepared pursuant to paragraph (2) of subdivision (b) of Section 65080, and an assessment of how implementation of the California Transportation Plan, sustainable communities strategies, and alternative planning strategies will influence the configuration of the statewide integrated multimodal transportation system.
+(4) Priority actions and areas of focus within each district of the department for the next planning period and what will be accomplished by 2035 and 2045, including, but not limited to, quantifiable actions intended to address any significant gaps in progress toward the goals and objectives of the California Transportation Plan.
 
-(B) A review of the potential impacts and opportunities for coordination of the following funding programs: the Affordable Housing and Sustainable Communities Program, the Transit and Intercity Rail Capital Program, the Low Carbon Transit Operations Program, the Transformative Climate Communities Program, and the Sustainable Transportation Planning Grant Program. The review shall be conducted in consultation with the agencies that administer these programs. The review shall include recommendations for the improvement of these programs or other relevant transportation funding programs to better align the programs to meet long-term common goals, including the goals outlined in the California Transportation Plan.
-
-(2) The requirement for submitting a report imposed under paragraph (1) is inoperative on January 31, 2026, pursuant to Section 10231.5 of the Government Code.
-
-(3) A report to be submitted pursuant to paragraph (1) shall be submitted in compliance with Section 9795 of the Government Code.
-
-*(Amended by Stats. 2019, Ch. 605, Sec. 5.   (AB 285)   Effective January 1, 2020.)*
+*(Amended by Stats. 2026, Ch. 1005, Sec. 1.   (SB 1087)   Effective January 1, 2027.)*
 
 ##### § 65072.5.
 
@@ -1510,7 +1492,7 @@ The California Transportation Commission shall review recommendations in the upd
 
 (B) Measures of road and bridge maintenance and rehabilitation needs, including, but not limited to, roadway pavement and bridge conditions.
 
-(C) Measures of means of travel, including, but not limited to, percentage share of all trips (work and nonwork) made by all of the following:
+(C) Measures of means of travel, including, but not limited to, percentage share of all trips, work and nonwork, made by all of the following:
 
 (i) Single-occupant vehicle.
 
@@ -1528,45 +1510,79 @@ The California Transportation Commission shall review recommendations in the upd
 
 (F) The requirements of this section may be met using existing sources of information. No additional traffic counts, household surveys, or other sources of data shall be required.
 
-(2) A sustainable communities strategy prepared by each metropolitan planning organization as follows:
+(2) (A) (i) (I) If prepared by a metropolitan planning organization, an eight-year sustainable communities strategy beginning with either its first or second regional transportation plan adopted on or after January 1, 2028.
 
-(A) No later than September 30, 2010, the State Air Resources Board shall provide each affected region with greenhouse gas emission reduction targets for the automobile and light truck sector for 2020 and 2035, respectively.
+(II) On or before July 1, 2027, each metropolitan planning organization shall notify the state board whether it selected its first or second regional transportation plan and when that plan is scheduled to be adopted.
 
-(i) No later than January 31, 2009, the State Air Resources Board shall appoint a Regional Targets Advisory Committee to recommend factors to be considered and methodologies to be used for setting greenhouse gas emission reduction targets for the affected regions. The committee shall be composed of representatives of the metropolitan planning organizations, affected air districts, the League of California Cities, the California State Association of Counties, local transportation agencies, and members of the public, including homebuilders, environmental organizations, planning organizations, environmental justice organizations, affordable housing organizations, and others. The advisory committee shall transmit a report with its recommendations to the State Air Resources Board no later than September 30, 2009. In recommending factors to be considered and methodologies to be used, the advisory committee may consider any relevant issues, including, but not limited to, data needs, modeling techniques, growth forecasts, the impacts of regional jobs-housing balance on interregional travel and greenhouse gas emissions, economic and demographic trends, the magnitude of greenhouse gas reduction benefits from a variety of land use and transportation strategies, and appropriate methods to describe regional targets and to monitor performance in attaining those targets. The State Air Resources Board shall consider the report before setting the targets.
+(III) A metropolitan planning organization may begin with its first eligible regional transportation plan only if the state board adopts the applicable greenhouse gas emission reduction target and the guidelines required by subparagraph (P) at least 12 months before the plan’s scheduled adoption. If the state board has not adopted the applicable greenhouse gas emission reduction target and the guidelines required by subparagraph (P) at least 12 months before the scheduled adoption of the first eligible regional transportation plan, the metropolitan planning agency shall begin with its second eligible regional transportation plan.
 
-(ii) Before setting the targets for a region, the State Air Resources Board shall exchange technical information with the metropolitan planning organization and the affected air district. The metropolitan planning organization may recommend a target for the region. The metropolitan planning organization shall hold at least one public workshop within the region after receipt of the report from the advisory committee. The State Air Resources Board shall release draft targets for each region no later than June 30, 2010.
+(IV) Until a metropolitan planning organization begins preparing an eight-year sustainable communities strategy, the existing regional targets shall remain in effect and the metropolitan planning organization shall continue preparing a sustainable communities strategy every four years.
 
-(iii) In establishing these targets, the State Air Resources Board shall take into account greenhouse gas emission reductions that will be achieved by improved vehicle emission standards, changes in fuel composition, and other measures it has approved that will reduce the emissions of greenhouse gases in the affected regions, and prospective measures the State Air Resources Board plans to adopt to reduce the emissions of greenhouse gases from other greenhouse gas emission sources as defined in subdivision (i) of Section 38505 of the Health and Safety Code and consistent with the regulations adopted pursuant to the California Global Warming Solutions Act of 2006 (Division 25.5 (commencing with Section 38500) of the Health and Safety Code), including Section 38566 of the Health and Safety Code.
+(B) (i) A sustainable communities strategy shall be prepared as follows:
 
-(iv) The State Air Resources Board shall update the regional greenhouse gas emission reduction targets every eight years consistent with each metropolitan planning organization’s timeframe for updating its regional transportation plan under federal law until 2050. The State Air Resources Board may revise the targets every four years based on changes in the factors considered under clause (iii). The State Air Resources Board shall exchange technical information with the Department of Transportation, metropolitan planning organizations, local governments, and affected air districts and engage in a consultative process with public and private stakeholders, before updating these targets.
+(I) On or before December 31, 2028, the state board shall provide each region with greenhouse gas emission reduction targets for the automobile and light truck sector for 2035 and 2045.
 
-(v) The greenhouse gas emission reduction targets may be expressed in gross tons, tons per capita, tons per household, or in any other metric deemed appropriate by the State Air Resources Board.
+(II) On or before December 1, 2028, the state board shall convene at least two technical workshops and present the findings at the joint meeting held pursuant to Section 14516. The state board shall invite metropolitan planning organizations, affected air districts, the Department of Transportation, the California Transportation Commission, the Department of Housing and Community Development, local governments, and other practitioners and technical experts to participate in the technical workshops and the joint meeting. A workshop conducted pursuant to subparagraph (P) may satisfy the requirements of this subclause if it includes a distinct opportunity for technical feedback on the proposed target-setting factors and methodologies. The state board shall solicit feedback on both of the following:
 
-(B) Each metropolitan planning organization shall prepare a sustainable communities strategy, subject to the requirements of Part 450 of Title 23 of, and Part 93 of Title 40 of, the Code of Federal Regulations, including the requirement to use the most recent planning assumptions considering local general plans and other factors. The sustainable communities strategy shall do all of the following:
+(ia) Factors and methodologies for setting greenhouse gas emission reduction targets for the affected regions.
 
-(i) Identify the general location of uses, residential densities, and building intensities within the region.
+(ib) How state fair housing, affordability, resilience, transportation, economic vibrancy, and land conservation laws and goals should be balanced in setting greenhouse gas emission reduction targets for the affected regions.
 
-(ii) Identify areas within the region sufficient to house all the population of the region, including all economic segments of the population, over the course of the planning period of the regional transportation plan taking into account net migration into the region, population growth, changes in enrollment levels at institutions of public higher education, as described in subdivision (a) of Section 66010 of the Education Code, household formation, and employment growth.
+(III) (ia) Before setting the targets for a region, the state board shall exchange technical information with the metropolitan planning organization and the affected air district. The metropolitan planning organization may recommend a target for the region.
 
-(iii) Identify areas within the region sufficient to house an eight-year projection of the regional housing need for the region pursuant to Section 65584.
+(ib) Following completion of the technical workshops, and before adopting the targets, the state board shall present at a joint meeting held pursuant to Section 14516 the proposed factors and methodologies and a summary of the technical feedback received, and shall solicit additional public feedback.
 
-(iv) Identify a transportation network to service the transportation needs of the region.
+(IV) Consistent with subclause (III), in establishing these targets, the state board shall take into account greenhouse gas emission reductions that will be achieved by improved vehicle emission standards, changes in fuel composition, and other measures it has approved that will reduce the emissions of greenhouse gases in the affected regions, consistent with the state board’s most current model used to assess emissions from on-road vehicles, and prospective measures the state board plans to adopt to reduce the emissions of greenhouse gases from other greenhouse gas emission sources as defined in subdivision (i) of Section 38505 of the Health and Safety Code and consistent with the regulations adopted pursuant to the California Global Warming Solutions Act of 2006 (Division 25.5 (commencing with Section 38500) of the Health and Safety Code), including Section 38566 of the Health and Safety Code.
 
-(v) Gather and consider the best practically available scientific information regarding resource areas and farmland in the region as defined in subdivisions (a) and (b) of Section 65080.01.
+(V) The targets established by the state board shall do all of the following to the extent feasible and based on reasonably available information:
 
-(vi) Consider the state housing goals specified in Sections 65580 and 65581.
+(ia) Consider the combined effects of existing and reasonably foreseeable policies, regulations, and investments by cities, counties, special districts, county transportation agencies, air districts, metropolitan planning organizations, the state, and the federal government that are expected to reduce greenhouse gas emissions from vehicles, including through improved fleet efficiency, changes in transportation technologies, and more efficient land use and transportation patterns.
 
-(vii) Set forth a forecasted development pattern for the region, which, when integrated with the transportation network, and other transportation measures and policies, will reduce the emissions of greenhouse gases from automobiles and light trucks to achieve, if there is a feasible way to do so, the greenhouse gas emission reduction targets approved by the State Air Resources Board.
+(ib) Consider factors materially affecting the region’s ability to achieve the targets, including, but not limited to, fiscal constraints, the built environment, access to modes of travel outside of single-occupant passenger vehicles, housing and development conditions, geographic characteristics, existing resources, exogenous factors, and reasonably foreseeable state and federal actions.
 
-(viii) Allow the regional transportation plan to comply with Section 176 of the federal Clean Air Act (42 U.S.C. Sec. 7506).
+(ic) Identify the material considerations under sub-subclauses (ia) and (ib) that informed the state board’s determination before establishing the targets.
 
-(C) (i) Within the jurisdiction of the Metropolitan Transportation Commission, as defined by Section 66502, the Association of Bay Area Governments shall be responsible for clauses (i), (ii), (iii), (v), and (vi) of subparagraph (B); the Metropolitan Transportation Commission shall be responsible for clauses (iv) and (viii) of subparagraph (B); and the Association of Bay Area Governments and the Metropolitan Transportation Commission shall jointly be responsible for clause (vii) of subparagraph (B).
+(VI) The state board shall update the regional greenhouse gas emission reduction targets every eight years consistent with each metropolitan planning organization’s timeframe for updating its regional transportation plan under federal law until 2050. Before updating these targets, the state board shall do all of the following:
 
-(ii) Within the jurisdiction of the Tahoe Regional Planning Agency, as defined in Sections 66800 and 66801, the Tahoe Metropolitan Planning Organization shall use the Regional Plan for the Lake Tahoe Region as the sustainable communities strategy, provided that it complies with clauses (vii) and (viii) of subparagraph (B).
+(ia) Exchange technical information with the California Transportation Commission, the Department of Housing and Community Development, the Department of Transportation, metropolitan planning organizations, local governments, and affected air districts and engage in a consultative process with public and private stakeholders.
+
+(ib) Release draft targets for public comment.
+
+(ic) Publish its methodology and assumptions, including, but not limited to, fleet and emissions budget assumptions, in a downloadable and accessible format on its internet website and make this information available to the public and affected metropolitan planning organizations no fewer than 60 days before the release of draft targets.
+
+(id) Host public workshops to engage in a consultative process with public and private stakeholders. The state board shall hold at least three public workshops.
+
+(ie) Hold a public hearing to solicit input on the region’s draft targets.
+
+(VII) The state board shall adopt the final targets and any subsequent changes to the targets at a public hearing.
+
+(VIII) The greenhouse gas emission reduction targets may be expressed in gross tons, tons per capita, tons per household, or in any other metric deemed appropriate by the state board that considers exogenous factors such as population, economic growth, or cross-border traffic.
+
+(ii) Each metropolitan planning organization shall prepare a sustainable communities strategy, subject to the requirements of Part 450 of Title 23 of, and Part 93 of Title 40 of, the Code of Federal Regulations, including the requirement to use the most recent planning assumptions considering local general plans and other factors. The sustainable communities strategy shall do all of the following:
+
+(I) Identify the general location of uses, residential densities, and building intensities within the region.
+
+(II) Identify areas within the region sufficient to house all the population of the region, including all economic segments of the population, over the course of the planning period of the regional transportation plan taking into account the housing needs of both the existing and projected population and, to the extent applicable and consistent with the requirement to use reasonable planning assumptions, the demographic and household-growth assumptions used by the Department of Housing and Community Development in the most recent housing need determination for the region, net migration into the region, population growth, changes in enrollment levels at institutions of public higher education, as described in subdivision (a) of Section 66010 of the Education Code, household formation, and employment growth.
+
+(III) Identify areas within the region sufficient to house an eight-year projection of the regional housing need for the region pursuant to Section 65584.
+
+(IV) Identify a transportation network to service the transportation needs of the region.
+
+(V) Gather and consider the best practically available scientific information regarding resource areas and farmland in the region.
+
+(VI) Consider the state housing goals specified in Sections 65580 and 65581.
+
+(VII) Set forth a forecasted development pattern for the region, which, when integrated with the transportation network, and other transportation measures and policies, will reduce greenhouse gas emissions from the automobile and light truck sector to achieve and maintain through the regional transportation plan’s horizon year, if there is a feasible way to do so, the greenhouse gas emission reduction targets approved by the state board, as demonstrated using the modeling years and analyses otherwise required for the plan.
+
+(VIII) Allow the regional transportation plan to comply with Section 176 of the federal Clean Air Act (42 U.S.C. Sec. 7506).
+
+(C) (i) Within the jurisdiction of the Metropolitan Transportation Commission, as defined by Section 66502, the Association of Bay Area Governments shall be responsible for subclauses (I) to (VI), inclusive, of clause (ii) of subparagraph (B); the Metropolitan Transportation Commission shall be responsible for subclauses (IV) and (VIII) of clause (ii) of subparagraph (B); and the Association of Bay Area Governments and the Metropolitan Transportation Commission shall jointly be responsible for subclause (VII) of clause (ii) of subparagraph (B).
+
+(ii) Within the jurisdiction of the Tahoe Regional Planning Agency, as defined in Sections 66800 and 66801, the Tahoe Metropolitan Planning Organization shall use the Regional Plan for the Lake Tahoe Region as the sustainable communities strategy, provided that it complies with subclauses (VII) and (VIII) of clause (ii) of subparagraph (B).
 
 (D) In the region served by the Southern California Association of Governments, a subregional council of governments and the county transportation commission may work together to propose the sustainable communities strategy and an alternative planning strategy, if one is prepared pursuant to subparagraph (I), for that subregional area. The metropolitan planning organization may adopt a framework for a subregional sustainable communities strategy or a subregional alternative planning strategy to address the intraregional land use, transportation, economic, air quality, and climate policy relationships. The metropolitan planning organization shall include the subregional sustainable communities strategy for that subregion in the regional sustainable communities strategy to the extent consistent with this section and federal law and approve the subregional alternative planning strategy, if one is prepared pursuant to subparagraph (I), for that subregional area to the extent consistent with this section. The metropolitan planning organization shall develop overall guidelines, create a public participation plan pursuant to subparagraph (F), ensure coordination, resolve conflicts, make sure that the overall plan complies with applicable legal requirements, and adopt the plan for the region.
 
-(E) The metropolitan planning organization shall conduct at least two informational meetings in each county within the region for members of the board of supervisors and city councils on the sustainable communities strategy and alternative planning strategy, if any. The metropolitan planning organization may conduct only one informational meeting if it is attended by representatives of the county board of supervisors and city council members representing a majority of the cities representing a majority of the population in the incorporated areas of that county. Notice of the meeting or meetings shall be sent to the clerk of the board of supervisors and to each city clerk. The purpose of the meeting or meetings shall be to discuss the sustainable communities strategy and the alternative planning strategy, if any, including the key land use and planning assumptions with the members of the board of supervisors and the city council members in that county and to solicit and consider their input and recommendations.
+(E) The metropolitan planning organization shall conduct at least two informational meetings in each county within the region for members of the board of supervisors and city councils during the development of the sustainable communities strategy and alternative planning strategy, if any. The metropolitan planning organization may conduct only one informational meeting if it is attended by representatives of the county board of supervisors and city council members representing a majority of the cities representing a majority of the population in the incorporated areas of that county. Notice of the meeting or meetings shall be sent to the clerk of the board of supervisors and to each city clerk. The purpose of the meeting or meetings shall be to discuss the sustainable communities strategy and the alternative planning strategy, if any, including the key land use and planning assumptions with the members of the board of supervisors and the city council members in that county and to solicit and consider their input and recommendations. For purposes of this subparagraph, “meeting” may include a virtual meeting, the general assembly of a council of governments, and other means of eliciting feedback from local elected officials that promote meaningful engagement.
 
 (F) Each metropolitan planning organization shall adopt a public participation plan, for development of the sustainable communities strategy and an alternative planning strategy, if any, that includes all of the following:
 
@@ -1574,45 +1590,117 @@ The California Transportation Commission shall review recommendations in the upd
 
 (ii) Consultation with congestion management agencies, transportation agencies, and transportation commissions.
 
-(iii) Workshops throughout the region to provide the public with the information and tools necessary to provide a clear understanding of the issues and policy choices. At least one workshop shall be held in each county in the region. For counties with a population greater than 500,000, at least three workshops shall be held. Each workshop, to the extent practicable, shall include urban simulation computer modeling to create visual representations of the sustainable communities strategy and the alternative planning strategy.
+(iii) Workshops throughout the region to provide the public with the information and tools necessary to provide a clear understanding of the issues and policy choices. At least one workshop shall be held in each county in the region. For counties with a population greater than 500,000, at least three workshops shall be held. Each workshop, to the extent practicable, shall include urban simulation computer modeling to create visual representations of the sustainable communities strategy and the alternative planning strategy. For purposes of this clause, “workshops” may include virtual meetings and participatory activities, discussion groups, and other means of eliciting feedback that promote meaningful engagement or increase participation from underserved communities.
 
 (iv) Preparation and circulation of a draft sustainable communities strategy and an alternative planning strategy, if one is prepared, not less than 55 days before adoption of a final regional transportation plan.
 
-(v) At least three public hearings on the draft sustainable communities strategy in the regional transportation plan and alternative planning strategy, if one is prepared. If the metropolitan transportation organization consists of a single county, at least two public hearings shall be held. To the maximum extent feasible, the hearings shall be in different parts of the region to maximize the opportunity for participation by members of the public throughout the region.
+(v) At least three public hearings on the draft sustainable communities strategy in the regional transportation plan and alternative planning strategy, if one is prepared. If the metropolitan transportation organization consists of a single county, at least two public hearings shall be held. To the maximum extent feasible, the hearings shall be in different parts of the region and may include an online participation option to maximize the opportunity for participation by members of the public throughout the region.
 
 (vi) A process for enabling members of the public to provide a single request to receive notices, information, and updates.
 
 (G) In preparing a sustainable communities strategy, the metropolitan planning organization shall consider spheres of influence that have been adopted by the local agency formation commissions within its region.
 
-(H) Before adopting a sustainable communities strategy, the metropolitan planning organization shall quantify the reduction in the emissions of greenhouse gases projected to be achieved by the sustainable communities strategy and set forth the difference, if any, between the amount of that reduction and the target for the region established by the State Air Resources Board.
+(H) Before adopting a sustainable communities strategy, the metropolitan planning organization shall quantify the reduction in the emissions of greenhouse gases projected to be achieved by the sustainable communities strategy and set forth the difference, if any, between the amount of that reduction and the target for the region established by the state board.
 
-(I) If the sustainable communities strategy, prepared in compliance with subparagraph (B) or (D), is unable to reduce the emissions of greenhouse gases to achieve the greenhouse gas emission reduction targets established by the State Air Resources Board, the metropolitan planning organization shall prepare an alternative planning strategy to the sustainable communities strategy showing how those greenhouse gas emission reduction targets would be achieved through alternative development patterns, infrastructure, or additional transportation measures or policies. The alternative planning strategy shall be a separate document from the regional transportation plan, but it may be adopted concurrently with the regional transportation plan. In preparing the alternative planning strategy, the metropolitan planning organization:
+(I) (i) If the sustainable communities strategy, prepared in compliance with subparagraph (B) or (D), is unable to reduce the emissions of greenhouse gases to achieve the greenhouse gas emission reduction targets established by the state board, the metropolitan planning organization shall prepare an alternative planning strategy. In preparing the alternative planning strategy, the metropolitan planning organization shall do all of the following:
 
-(i) Shall identify the principal impediments to achieving the targets within the sustainable communities strategy.
+(I) Identify the principal impediments to achieving the targets within the sustainable communities strategy.
 
-(ii) May include an alternative development pattern for the region pursuant to subparagraphs (B) to (G), inclusive.
+(II) Include an analysis of an alternative development pattern for the region pursuant to subparagraphs (B) to (G), inclusive, and, if necessary, additional infrastructure, transportation measures, or policies that could achieve the greenhouse gas emission reduction targets.
 
-(iii) Shall describe how the greenhouse gas emission reduction targets would be achieved by the alternative planning strategy, and why the development pattern, measures, and policies in the alternative planning strategy are the most practicable choices for achievement of the greenhouse gas emission reduction targets.
+(III) Describe why the development pattern, measures, and policies in the analysis of alternative development pattern described in subclause (II) are the most practicable choices for achievement of the greenhouse gas emission reduction targets.
 
-(iv) An alternative development pattern set forth in the alternative planning strategy shall comply with Part 450 of Title 23 of, and Part 93 of Title 40 of, the Code of Federal Regulations, except to the extent that compliance will prevent achievement of the greenhouse gas emission reduction targets approved by the State Air Resources Board.
+(ii) An alternative development pattern set forth in the alternative planning strategy shall comply with Part 450 of Title 23 of, and Part 93 of Title 40 of, the Code of Federal Regulations, except to the extent that compliance will prevent achievement of the greenhouse gas emission reduction targets approved by the state board.
 
-(v) For purposes of the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code), an alternative planning strategy shall not constitute a land use plan, policy, or regulation, and the inconsistency of a project with an alternative planning strategy shall not be a consideration in determining whether a project may have an environmental effect.
+(iii) For purposes of the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code), an alternative planning strategy shall not constitute a land use plan, policy, or regulation, and the inconsistency of a project with an alternative planning strategy shall not be a consideration in determining whether a project may have an environmental effect.
 
-(J) (i) Before starting the public participation process adopted pursuant to subparagraph (F), the metropolitan planning organization shall submit a description to the State Air Resources Board of the technical methodology it intends to use to estimate the emissions of greenhouse gases from its sustainable communities strategy and, if appropriate, its alternative planning strategy. The State Air Resources Board shall respond to the metropolitan planning organization in a timely manner with written comments about the technical methodology, including specifically describing any aspects of that methodology it concludes will not yield accurate estimates of the emissions of greenhouse gases and suggesting remedies. The metropolitan planning organization is encouraged to work with the State Air Resources Board until the State Air Resources Board concludes that the technical methodology operates accurately.
+(J) (i) No later than 12 months before adoption, the metropolitan planning organization shall submit a description to the state board of the technical methodology it intends to use to estimate the emissions of greenhouse gases from its sustainable communities strategy and, if appropriate, its alternative planning strategy. The technical methodology shall align with the most recently adopted guidelines adopted pursuant to subparagraph (P), including consistency with the model version used in target setting to assess emissions from on-road vehicles specified in those guidelines. The state board may object to the technical methodology. The state board’s review of the methodology shall be completed within 60 days after submission and shall be limited to determining whether the methodology aligns with those guidelines. The metropolitan planning organization is encouraged to work with the state board until the state board concludes that the technical methodology operates accurately.
 
-(ii) After adoption, a metropolitan planning organization shall submit a sustainable communities strategy or an alternative planning strategy, if one has been adopted, to the State Air Resources Board for review, including the quantification of the reductions of emissions of greenhouse gases the strategy would achieve and a description of the technical methodology used to obtain that result. Review by the State Air Resources Board shall be limited to acceptance or rejection of the metropolitan planning organization’s determination that the strategy submitted would, if implemented, achieve the greenhouse gas emission reduction targets established by the State Air Resources Board. The State Air Resources Board shall complete its review within 60 days.
+(ii) (I) After adoption, a metropolitan planning organization shall submit a sustainable communities strategy or an alternative planning strategy, if one has been adopted, to the state board for review, including the quantification of the reductions of emissions of greenhouse gases the strategy would achieve and a description of the technical methodology used to obtain that result. Within 60 days after receiving the strategy, the state board shall review the sustainable communities strategy or alternative planning strategy for completeness and determine whether the metropolitan planning organization’s determination used required data sources, disclosed assumptions, and applied methodology in a manner consistent with the guidelines adopted pursuant to subparagraph (P).
 
-(iii) If the State Air Resources Board determines that the strategy submitted would not, if implemented, achieve the greenhouse gas emission reduction targets, the metropolitan planning organization shall revise its strategy or adopt an alternative planning strategy, if not previously adopted, and submit the strategy for review pursuant to clause (ii). At a minimum, the metropolitan planning organization shall obtain State Air Resources Board acceptance that an alternative planning strategy would, if implemented, achieve the greenhouse gas emission reduction targets established for that region by the State Air Resources Board.
+(II) If the state board does not identify any deficiencies, it shall, within that 60-day period, make one of the following determinations:
 
-(iv) On or before September 1, 2018, and every four years thereafter to align with target setting, notwithstanding Section 10231.5, the State Air Resources Board shall prepare a report that assesses progress made by each metropolitan planning organization in meeting the regional greenhouse gas emission reduction targets set by the State Air Resources Board. The report shall include changes to the emissions of greenhouse gases in each region and data-supported metrics for the strategies used to meet the targets. The report shall also include a discussion of best practices and the challenges faced by the metropolitan planning organizations in meeting the targets, including the effect of state policies and funding. The report shall be developed in consultation with the metropolitan planning organizations and affected stakeholders. The report shall be submitted to the Assembly Committee on Transportation and the Assembly Committee on Natural Resources, and to the Senate Committee on Transportation, the Senate Committee on Housing, and the Senate Committee on Environmental Quality.
+(ia) The strategy would, if implemented, achieve the greenhouse gas emission reduction targets established by the state board.
 
-(K) Neither a sustainable communities strategy nor an alternative planning strategy regulates the use of land, nor, except as provided by subparagraph (J), shall either one be subject to any state approval. A sustainable communities strategy does not supersede the exercise of the land use authority of cities and counties within the region. This section does not limit the State Air Resources Board’s authority under any other law. This section does not authorize the abrogation of any vested right whether created by statute or by common law. This section does not require a city’s or county’s land use policies and regulations, including its general plan, to be consistent with the regional transportation plan or an alternative planning strategy. This section does not require a metropolitan planning organization to approve a sustainable communities strategy that would be inconsistent with Part 450 of Title 23 of, or Part 93 of Title 40 of, the Code of Federal Regulations and any administrative guidance under those regulations. This section does not relieve a public or private entity or any person from compliance with any other local, state, or federal law.
+(ib) The strategy would, if implemented, achieve the greenhouse gas emission reduction targets established by the state board, but minor, nonsubstantive corrections must be made to the strategy.
+
+(ic) The strategy would not, if implemented, achieve the greenhouse gas emission reduction targets established by the state board. If the state board makes this determination, it shall disclose, in writing, the specific, material deficiencies demonstrating why the strategy would not achieve those targets.
+
+(id) The state board cannot determine whether the strategy would, if implemented, achieve the greenhouse gas emission reduction targets established by the state board because the metropolitan planning organization failed to address the state board’s findings of deficiencies provided within the 60-day period specified in this clause. If the state board makes this determination, it shall disclose, in writing, the specific, material deficiencies that the metropolitan planning organization failed to address.
+
+(III) If the state board determines that the strategy is incomplete or does not satisfy those requirements, it shall, within that 60-day period, provide the metropolitan planning organization with written findings identifying the deficiencies. The metropolitan planning organization shall respond to those findings within 60 days of receiving the written findings from the state board.
+
+(IV) Within 60 days after receiving the metropolitan planning organization’s response, the state board shall make one of the determinations specified in subclause (II).
+
+(V) The 60-day review period shall begin when the state board receives the metropolitan planning organization’s response to the written findings of deficiencies.
+
+(iii) If the state board does not make a determination within the applicable 60-day period set forth in clause (ii), as tolled, the strategy shall be deemed approved for implementation and funding alignment purposes.
+
+(iv) Clauses (ii) and (iii) do not apply if either of the following apply:
+
+(I) A metropolitan planning organization did not provide a technical methodology pursuant to clause (i).
+
+(II) The state board objected in writing to the technical methodology used by the metropolitan planning organization and the metropolitan planning organization did not provide a revised technical methodology.
+
+(v) If either of the criteria in clause (iv) apply, the state board shall make one of the determinations specified in subclause (II) of clause (ii) within 90 days after the metropolitan planning organization submits a complete strategy.
+
+(vi) If the state board determines that the strategy submitted would not, if implemented, achieve the greenhouse gas emission reduction targets, or makes the determination in subclause (II) of clause (ii), the metropolitan planning organization shall revise its strategy or adopt an alternative planning strategy, if not previously adopted, and submit the strategy for review pursuant to clause (ii). At minimum, the metropolitan planning organization shall obtain state board acceptance that an alternative planning strategy would, if implemented, achieve the greenhouse gas emission reduction targets established for that region by the state board.
+
+(vii) On or before September 1, 2018, and every four years thereafter to align with target setting, the state board shall prepare a report that assesses progress made by each metropolitan planning organization in meeting the regional greenhouse gas emission reduction targets set by the state board. The report shall include changes to the emissions of greenhouse gases in each region and data-supported metrics for the strategies used to meet the targets. The report shall also include a discussion of best practices and the challenges faced by the metropolitan planning organizations in meeting the targets, including the effect of state policies and funding. The report shall be developed in consultation with the metropolitan planning organizations, the California Transportation Commission, the Department of Housing and Community Development, and affected stakeholders. The report shall be submitted to the Assembly Committee on Transportation, the Assembly Committee on Natural Resources, the Senate Committee on Transportation, the Senate Committee on Housing, and the Senate Committee on Environmental Quality.
+
+(K) Neither a sustainable communities strategy nor an alternative planning strategy regulates the use of land, nor, except as provided by subparagraph (J), shall either one be subject to any state approval. A sustainable communities strategy does not supersede the exercise of the land use authority of cities and counties within the region. This section does not limit the state board’s authority under any other law. This section does not authorize the abrogation of any vested right whether created by statute or by common law. This section does not require a city’s or county’s land use policies and regulations, including its general plan, to be consistent with the regional transportation plan or an alternative planning strategy. This section does not require a metropolitan planning organization to approve a sustainable communities strategy that would be inconsistent with Part 450 of Title 23 of, or Part 93 of Title 40 of, the Code of Federal Regulations and any administrative guidance under those regulations. This section does not relieve a public or private entity or any person from compliance with any other local, state, or federal law.
 
 (L) This section does not require projects programmed for funding on or before December 31, 2011, to be subject to this paragraph if they (i) are contained in the 2007 or 2009 Federal Statewide Transportation Improvement Program, (ii) are funded pursuant to the Highway Safety, Traffic Reduction, Air Quality, and Port Security Bond Act of 2006 (Chapter 12.49 (commencing with Section 8879.20) of Division 1 of Title 2), or (iii) were specifically listed in a ballot measure before December 31, 2008, approving a sales tax increase for transportation projects. This section does not require a transportation sales tax authority to change the funding allocations approved by the voters for categories of transportation projects in a sales tax measure adopted before December 31, 2010. For purposes of this subparagraph, a transportation sales tax authority is a district, as defined in Section 7252 of the Revenue and Taxation Code, that is authorized to impose a sales tax for transportation purposes.
 
 (M) A metropolitan planning organization, or a regional transportation planning agency not within a metropolitan planning organization, that is required to adopt a regional transportation plan not less than every five years may elect to adopt the plan not less than every four years. This election shall be made by the board of directors of the metropolitan planning organization or regional transportation planning agency no later than June 1, 2009, or thereafter 54 months before the statutory deadline for the adoption of housing elements for the local jurisdictions within the region, after a public hearing at which comments are accepted from members of the public and representatives of cities and counties within the region covered by the metropolitan planning organization or regional transportation planning agency. Notice of the public hearing shall be given to the general public and by mail to cities and counties within the region no later than 30 days before the date of the public hearing. Notice of election shall be promptly given to the Department of Housing and Community Development. The metropolitan planning organization or the regional transportation planning agency shall complete its next regional transportation plan within three years of the notice of election.
 
-(N) Two or more of the metropolitan planning organizations for Fresno County, Kern County, Kings County, Madera County, Merced County, San Joaquin County, Stanislaus County, and Tulare County may work together to develop and adopt multiregional goals and policies that may address interregional land use, transportation, economic, air quality, and climate relationships. The participating metropolitan planning organizations may also develop a multiregional sustainable communities strategy, to the extent consistent with federal law, or an alternative planning strategy for adoption by the metropolitan planning organizations. Each participating metropolitan planning organization shall consider any adopted multiregional goals and policies in the development of a sustainable communities strategy and, if applicable, an alternative planning strategy for its region.
+(N) Two or more of the metropolitan planning organizations for the Counties of Fresno, Kern, Kings, Madera, Merced, San Joaquin, Stanislaus, and Tulare may work together to develop and adopt multiregional goals and policies that may address interregional land use, transportation, economic, air quality, and climate relationships. The participating metropolitan planning organizations may also develop a multiregional sustainable communities strategy, to the extent consistent with federal law, or an alternative planning strategy for adoption by the metropolitan planning organizations. Each participating metropolitan planning organization shall consider any adopted multiregional goals and policies in the development of a sustainable communities strategy and, if applicable, an alternative planning strategy for its region.
+
+(O) (i) Four years after adoption of a sustainable communities strategy, a metropolitan planning organization shall prepare a sustainable communities strategy implementation progress report, post the report on its internet website, and submit the report to the state board. The metropolitan planning organization shall concurrently provide a copy of the report to the Strategic Growth Council. The state board shall review and present the report in coordination with the metropolitan planning organization at a joint meeting held pursuant to Section 14516.
+
+(ii) The report may be prepared in conjunction with, and may rely on the information developed for, the regional transportation plan update prepared during the same period of time.
+
+(iii) The report shall be prepared using information and data available to the metropolitan planning organization, including, but not limited to, data provided by federal, state, regional, or local agencies such as the state board and the Department of Housing and Community Development. Where current data are not reasonably available, the metropolitan planning organization may rely on the most recent available data. The report shall identify the source of all information used. A metropolitan planning organization shall not be required to conduct new travel demand modeling, land use or scenario modeling, geospatial analysis, or primary data collection to prepare the report.
+
+(iv) The report shall include all of the following and shall not be required to include information beyond these specified terms:
+
+(I) A summary of progress made during the reporting period toward the greenhouse gas emission reduction targets, including indicators showing the direction of regional trends related to achievement of the target. Indicators shall only include those consistent with the required contents of a sustainable communities strategy described in subparagraph (B). The summary of progress may reference information included in the state board’s most recent report prepared pursuant to clause (vii) of subparagraph (J).
+
+(II) A description of progress made during the reporting period on implementing each of the major greenhouse gas emission-reducing policies, programs, or projects identified in the sustainable communities strategy that support achievement of the greenhouse gas emission reduction target, including, based on reasonably available data, the extent to which observed development patterns are consistent with the development patterns forecasted in the sustainable communities strategy. For purposes of this subclause, “major greenhouse gas emission-reducing policies, programs, or projects” shall only include those consistent with the required contents of a sustainable communities strategy described in subparagraph (B).
+
+(III) Identification of the capacity-increasing projects on the state highway system delivered earlier than assumed in the sustainable communities strategy. In developing this list of projects, the metropolitan planning organization may use the federally required metropolitan transportation improvement program and annual listing of federal obligations for fund obligations by project phase and status of construction completion. The report shall indicate whether a project is located in a disadvantaged community, equity priority community, or other comparable designation in the sustainable communities strategy. If the sustainable communities strategy does not include such a designation, the metropolitan planning organization shall use the definition of “disadvantaged communities” in the guidelines implementing Section 2382 of the Streets and Highways Code.
+
+(IV) A list of transportation projects added to, removed from, or amended in the regional transportation plan since the last adopted sustainable communities strategy. The report shall indicate whether a transportation project is located in a disadvantaged community, equity priority community, or other comparable designation in the sustainable communities strategy. If the sustainable communities strategy does not include such a designation, the metropolitan planning organization shall use the definition of “disadvantaged communities” in the guidelines implementing Section 2382 of the Streets and Highways Code.
+
+(V) An assessment of legal, policy, or funding barriers to additional progress on each of the major greenhouse gas emission reducing strategies, policies, programs, or projects identified in the sustainable communities strategy. To the extent reasonably identifiable, the assessment shall describe the principal actions or circumstances contributing to any shortfall in progress involving the metropolitan planning organization, local governments, the state, transit operators, project sponsors, the availability or timing of state or federal funding, federal actions or requirements, economic or housing market conditions, or other factors outside the metropolitan planning organization’s authority or control.
+
+(v) A metropolitan planning organization with a population of fewer than 1,500,000 people shall comply with the requirements of this subparagraph to the extent feasible using reasonably available information. If the metropolitan planning organization is unable to fully address a required indicator or element because of a material staffing, fiscal, technical, or data limitation, its governing board may adopt a certification that identifies the specific requirement affected, describes the limitation, and explains the reasonable efforts undertaken to address it. The certification shall apply only to the identified requirement and shall not relieve the metropolitan planning organization from reporting on any other required indicator or element. An omission or limited treatment covered by the certification shall not constitute noncompliance if the metropolitan planning organization provides the best information reasonably available and explains any additional resources or information needed to fully satisfy the requirement.
+
+(vi) This subparagraph does not require a metropolitan planning organization to acquire new staff, consultants, data, or analytical tools.
+
+(P) (i) The state board shall adopt or update guidelines for the preparation of sustainable communities strategies before, or concurrently with, updating targets pursuant to subparagraph (A). The guidelines shall address greenhouse gas emissions quantification and technical assumptions reasonably necessary to evaluate whether a sustainable communities strategy, if implemented, would achieve the applicable targets. The guidelines shall clearly identify the information, assumptions, methodologies, and evaluation standards the state board will apply when reviewing a sustainable communities strategy, including all of the following:
+
+(I) An overview of the sustainable communities strategies submission and evaluation process.
+
+(II) A checklist of information the state board needs to make its determination whether the sustainable communities strategy, if implemented, would achieve the target.
+
+(III) One or more examples of acceptable data sources, assumptions, and technical methodologies that metropolitan planning organizations and regional transportation planning agencies may employ to estimate the emissions of greenhouse gases in a manner that is consistent with the target methodology provided pursuant to subparagraph (A). The identification of any of those examples shall not be construed to require the use of any particular data source, assumption, or methodology. A metropolitan planning organization or regional transportation planning agency may use alternative, technically supported data sources, assumptions, or methodologies to demonstrate consistency with the target methodology, as described in subparagraph (J).
+
+(ii) The guidelines adopted pursuant to this subparagraph are intended to provide technical assistance and promote transparency and consistency in the evaluation process. The guidelines shall not limit the authority of a metropolitan planning organization or regional transportation planning agency to demonstrate that its sustainable communities strategy, if implemented, would achieve the applicable greenhouse gas emission reduction target using technically supported data, assumptions, methodologies, models, or other analytical approaches not identified in the guidelines.
+
+(iii) Before adopting the guidelines, the state board shall do all of the following:
+
+(I) Consult with representatives of the metropolitan planning organizations, the California Transportation Commission, the Strategic Growth Council, and organizations representing builders, environmental organizations, affordable housing advocates, equity organizations, labor, local transportation agencies, and local governments.
+
+(II) Make the proposed guidelines publicly available.
+
+(III) Provide at least 30 days for public comment.
+
+(IV) Consider all comments received.
+
+(iv) Before adopting, updating, or revising the guidelines, the state board shall hold two workshops on the guidelines, one in northern California and one in southern California. The state board shall adopt the final guidelines in a public hearing.
+
+(v) Guidelines adopted pursuant to this subparagraph are not intended, and shall not be construed, to affect the land use authority of local governments, as described in subparagraph (K).
 
 (3) An action element that describes the programs and actions necessary to implement the plan and assigns implementation responsibilities. The action element may describe all transportation projects proposed for development during the 20-year or greater life of the plan. The action element shall consider congestion management programming activities carried out within the region.
 
@@ -1640,93 +1728,55 @@ The California Transportation Commission shall review recommendations in the upd
 
 (x) Other categories.
 
-(C) The metropolitan planning organization or county transportation agency, whichever entity is appropriate, shall consider financial incentives for cities and counties that have resource areas or farmland, as defined in Section 65080.01, for the purposes of, for example, transportation investments for the preservation and safety of the city street or county road system and farm-to-market and interconnectivity transportation needs. The metropolitan planning organization or county transportation agency, whichever entity is appropriate, shall also consider financial assistance for counties to address countywide service responsibilities in counties that contribute toward the greenhouse gas emission reduction targets by implementing policies for growth to occur within their cities.
+(C) The metropolitan planning organization or county transportation agency, whichever entity is appropriate, shall consider financial incentives for cities and counties that have resource areas or farmland for the purposes of, for example, transportation investments for the preservation and safety of the city street or county road system and farm-to-market and interconnectivity transportation needs. The metropolitan planning organization or county transportation agency, whichever entity is appropriate, shall also consider financial assistance for counties to address countywide service responsibilities in counties that contribute toward the greenhouse gas emission reduction targets by implementing policies for growth to occur within their cities.
 
 (c) Each transportation planning agency may also include other factors of local significance as an element of the regional transportation plan, including, but not limited to, issues of mobility for specific sectors of the community, including, but not limited to, senior citizens.
 
 (d) (1) Except as otherwise provided in this subdivision, each transportation planning agency shall adopt and submit, every four years, an updated regional transportation plan to the California Transportation Commission and the Department of Transportation. A transportation planning agency located in a federally designated air quality attainment area or that does not contain an urbanized area may at its option adopt and submit a regional transportation plan every five years. When applicable, the plan shall be consistent with federal planning and programming requirements and shall conform to the regional transportation plan guidelines adopted by the California Transportation Commission. Before adoption of the regional transportation plan, a public hearing shall be held after the giving of notice of the hearing by publication in the affected county or counties pursuant to Section 6061.
 
-(2) (A) Notwithstanding subdivisions (b) and (c), and paragraph (1), the regional transportation plan, sustainable communities strategy, and environmental impact report adopted by the San Diego Association of Governments on October 9, 2015, shall remain in effect for all purposes, including for purposes of consistency determinations and funding eligibility for the San Diego Association of Governments and all other agencies relying on those documents, until the San Diego Association of Governments adopts its next update to its regional transportation plan.
+(2) A metropolitan planning organization subject to the eight-year sustainable communities strategy cycle established pursuant to paragraph (2) of subdivision (b) shall comprehensively update its sustainable communities strategy every eight years. During an intervening four-year update of its regional transportation plan, the metropolitan planning organization shall incorporate or reaffirm its most recently adopted sustainable communities strategy.
 
-(B) The San Diego Association of Governments shall adopt and submit its update to the 2015 regional transportation plan on or before December 31, 2021.
+(3) A metropolitan planning organization shall analyze the greenhouse gas emission reductions associated with the four-year update of its regional transportation plan. If, based on that analysis, the metropolitan planning organization determines that the sustainable communities strategy is projected to materially fall short of an applicable target, that determination shall constitute a substantial material change. The metropolitan planning organization shall amend the sustainable communities strategy to address the identified shortfall and submit the amended strategy to the state board for review pursuant to subparagraph (J) of paragraph (2) of subdivision (b). The metropolitan planning organization shall publicly document the analysis, its determination, and the basis for concluding whether any projected shortfall is material.
 
-(C) After the update described in subparagraph (B), the time period for San Diego Association of Governments’ updates to its regional transportation plan shall be reset and shall be adopted and submitted every four years.
-
-(D) Notwithstanding clause (iv) of subparagraph (A) of paragraph (2) of subdivision (b), the State Air Resources Board shall not update the greenhouse gas emission reduction targets for the region within the jurisdiction of the San Diego Association of Governments before the adoption of the update to the regional transportation plan pursuant to subparagraph (B).
-
-(E) The update to the regional transportation plan adopted by the San Diego Association of Governments on October 9, 2015, which will be prepared and submitted to federal agencies for purposes of compliance with federal laws applicable to regional transportation plans and air quality conformity and which is due in October 2019, shall not be considered a regional transportation plan pursuant to this section and shall not constitute a project for purposes of the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code).
-
-(F) In addition to meeting the other requirements to nominate a project for funding through the Solutions for Congested Corridors Program (Chapter 8.5 (commencing with Section 2390) of Division 3 of the Streets and Highways Code), the San Diego Association of Governments, until December 31, 2021, shall only nominate projects for funding through the Solutions for Congested Corridors Program that are consistent with the eligibility requirements for projects under any of the following programs:
-
-(i) The Transit and Intercity Rail Capital Program (Part 2 (commencing with Section 75220) of Division 44 of the Public Resources Code).
-
-(ii) The Low Carbon Transit Operations Program (Part 3 (commencing with Section 75230) of Division 44 of the Public Resources Code).
-
-(iii) The Active Transportation Program (Chapter 8 (commencing with Section 2380) of Division 3 of the Streets and Highways Code).
-
-(G) Commencing January 1, 2020, and every two years thereafter, the San Diego Association of Governments shall begin developing an implementation report that tracks the implementation of its most recently adopted sustainable communities strategy. The report shall discuss the status of the implementation of the strategy at the regional and local levels, and any successes and barriers that have occurred since the last report. The San Diego Association of Governments shall submit the implementation report to the State Air Resources Board by including it in its sustainable communities strategy implementation review pursuant to clause (ii) of subparagraph (J) of paragraph (2) of subdivision (b).
-
-(3) (A) Notwithstanding subdivisions (b) and (c), and paragraph (1), the regional transportation plan, sustainable communities strategy, and environmental impact report adopted by the Sacramento Area Council of Governments on November 18, 2019, shall remain in effect for all purposes, including for purposes of consistency determinations and funding eligibility for the Sacramento Area Council of Governments and all other agencies relying on those documents, until the Sacramento Area Council of Governments adopts its next update to its regional transportation plan.
-
-(B) The Sacramento Area Council of Governments shall adopt and submit its update to the 2020 regional transportation plan adopted on November 18, 2019, to the California Transportation Commission and the Department of Transportation on or before December 31, 2025. After adoption, the Sacramento Area Council of Governments shall submit the sustainable communities strategy to the State Air Resources Board in accordance with clause (ii) of subparagraph (J) of paragraph (2) of subdivision (b).
-
-(C) The update described in subparagraph (B) shall include all of the following:
-
-(i) Development and pilot implementation of an equity-centered, community cocreated infrastructure project development and funding prioritization process in disadvantaged communities, as identified through the Sacramento Area Council of Governments’ implementation of a grant awarded through the federal Rebuilding American Infrastructure with Sustainability and Equity Discretionary Grant program.
-
-(ii) A description of how the update furthers equity and inclusion through engagement efforts.
-
-(iii) Data and analysis of the update’s performance outcomes in disadvantaged communities.
-
-(D) (i) Until December 31, 2025, in addition to the other requirements to nominate a project for funding through the Solutions for Congested Corridors Program established in Chapter 8.5 (commencing with Section 2390) of Division 3 of the Streets and Highways Code, a project located in the region within the jurisdiction of the Sacramento Area Council of Governments may be nominated for funding through the Solutions for Congested Corridors Program only if the project would also satisfy the eligibility requirements of one or more of the following programs:
-
-(I) The Transit and Intercity Rail Capital Program established in Part 2 (commencing with Section 75220) of Division 44 of the Public Resources Code.
-
-(II) The Low Carbon Transit Operations Program established in Part 3 (commencing with Section 75230) of Division 44 of the Public Resources Code.
-
-(III) The Active Transportation Program established in Chapter 8 (commencing with Section 2380) of Division 3 of the Streets and Highways Code.
-
-(ii) This subparagraph does not apply to a project for which federal discretionary funding has been committed.
-
-(E) After the update described in subparagraph (B), the Sacramento Area Council of Governments shall adopt and submit its next update to its regional transportation plan within two years, on or before November 15, 2027, and adopt and submit subsequent updates to its regional transportation plan every four years.
-
-(F) Notwithstanding clause (iv) of subparagraph (A) of paragraph (2) of subdivision (b), the State Air Resources Board shall not apply any update to the greenhouse gas emission reduction targets for the region within the jurisdiction of the Sacramento Area Council of Governments before the adoption of the update to the regional transportation plan pursuant to subparagraph (B).
-
-(G) The update to the Sacramento Area Council of Governments’ regional transportation plan that will be prepared and submitted to federal agencies for purposes of compliance with federal laws applicable to regional transportation plans and air quality conformity and that is due in November 2023 shall not be considered a regional transportation plan pursuant to this section.
-
-(H) (i) On or before July 1, 2026, and biennially thereafter, the Sacramento Area Council of Governments shall report, in a publicly available format on its internet website, on the regional implementation of its most recently adopted sustainable communities strategy using indicators developed and vetted with stakeholders.
-
-(ii) The information reported on its internet website pursuant to clause (i) shall include all of the following:
-
-(I) A comparison between the land use and housing development assumptions included in the most recently adopted sustainable communities strategy and housing production activity in the region as measured by the issuance of building permits by local agencies.
-
-(II) A discussion of the comparison’s results, including identification of the principal factors that determine the extent to which the land use and housing development assumptions included in the most recently adopted sustainable communities strategy have or have not been realized and whether those assumptions reflect the requirement to use the most recent planning assumptions considering local general plans and other factors, as described in subparagraph (B) of paragraph (2) of subdivision (b), including by integrating feedback from housing developers, local governments, and other stakeholders.
-
-(III) The status of approvals for, funding for, construction of, and projected dates of operation for transportation projects in the region in comparison to the investments and timing included in the most recently adopted sustainable communities strategy.
-
-(iii) This subparagraph is not intended, and shall not be construed, to affect the land use authority of local governments, as described in subparagraph (K) of paragraph (2) of subdivision (b). This subparagraph does not modify the authority of the metropolitan planning organization with respect to the adoption of a sustainable communities strategy pursuant to subparagraph (B) of paragraph (2) of subdivision (b) or implementation of the regional housing needs allocation in local housing elements.
-
-*(Amended by Stats. 2025, Ch. 517, Sec. 2.   (SB 486)   Effective January 1, 2026.)*
+*(Amended by Stats. 2026, Ch. 1005, Sec. 2.   (SB 1087)   Effective January 1, 2027.)*
 
 ##### § 65080.01.
 
 The following definitions apply to terms used in Section 65080:
 
-(a) “Resource areas” include (1) all publicly owned parks and open space; (2) open space or habitat areas protected by natural community conservation plans, habitat conservation plans, and other adopted natural resource protection plans; (3) habitat for species identified as candidate, fully protected, sensitive, or species of special status by local, state, or federal agencies or protected by the federal Endangered Species Act of 1973, the California Endangered Species Act, or the Native Plan Protection Act; (4) lands subject to conservation or agricultural easements for conservation or agricultural purposes by local governments, special districts, or nonprofit 501(c)(3) organizations, areas of the state designated by the State Mining and Geology Board as areas of statewide or regional significance pursuant to Section 2790 of the Public Resources Code, and lands under Williamson Act contracts; (5) areas designated for open-space or agricultural uses in adopted open-space elements or agricultural elements of the local general plan or by local ordinance; (6) areas containing biological resources as described in Appendix G of the CEQA Guidelines that may be significantly affected by the sustainable communities strategy or the alternative planning strategy; and (7) an area subject to flooding where a development project would not, at the time of development in the judgment of the agency, meet the requirements of the National Flood Insurance Program or where the area is subject to more protective provisions of state law or local ordinance.
+(a) “Air district” has the same meaning as the term “district,” as defined in Section 39025 of the Health and Safety Code.
 
-(b) “Farmland” means farmland that is outside all existing city spheres of influence or city limits as of January 1, 2008, and is one of the following:
+(b) “Consistent” has the same meaning as that term is used in Section 134 of Title 23 of the United States Code.
+
+(c) “Farmland” means farmland that is outside all existing city spheres of influence or city limits as of January 1, 2008, and is one of the following:
 
 (1) Classified as prime or unique farmland or farmland of statewide importance.
 
 (2) Farmland classified by a local agency in its general plan that meets or exceeds the standards for prime or unique farmland or farmland of statewide importance.
 
-(c) “Feasible” means capable of being accomplished in a successful manner within a reasonable period of time, taking into account economic, environmental, legal, social, and technological factors.
-
-(d) “Consistent” shall have the same meaning as that term is used in Section 134 of Title 23 of the United States Code.
+(d) “Feasible” means capable of being accomplished in a successful manner within a reasonable period of time, taking into account economic, environmental, legal, social, and technological factors.
 
 (e) “Internally consistent” means that the contents of the elements of the regional transportation plan must be consistent with each other.
 
-*(Added by Stats. 2008, Ch. 728, Sec. 5.   Effective January 1, 2009.)*
+(f) “Resource areas” include all of the following:
+
+(1) All publicly owned parks and open space.
+
+(2) Open space or habitat areas protected by natural community conservation plans, habitat conservation plans, and other adopted natural resource protection plans.
+
+(3) Habitat for species identified as candidate, fully protected, sensitive, or species of special status by local, state, or federal agencies or protected by the federal Endangered Species Act of 1973 (16 U.S.C. Sec. 1531 et seq.), the California Endangered Species Act (Chapter 1.5 (commencing with Section 2050) of Division 3 of the Fish and Game Code), or the Native Plan Protection Act (Chapter 10 (commencing with Section 1900) of Division 2 of the Fish and Game Code).
+
+(4) Lands subject to conservation or agricultural easements for conservation or agricultural purposes by local governments, special districts, or nonprofit 501(c)(3) organizations, areas of the state designated by the State Mining and Geology Board as areas of statewide or regional significance pursuant to Section 2790 of the Public Resources Code, and lands under Williamson Act contracts.
+
+(5) Areas designated for open-space or agricultural uses in adopted open-space elements or agricultural elements of the local general plan or by local ordinance.
+
+(6) Areas containing biological resources as described in Appendix G of the CEQA Guidelines that may be significantly affected by the sustainable communities strategy or the alternative planning strategy.
+
+(7) An area subject to flooding where a development project would not, at the time of development in the judgment of the agency, meet the requirements of the National Flood Insurance Program or where the area is subject to more protective provisions of state law or local ordinance.
+
+(g) “State board” means the State Air Resources Board.
+
+*(Amended by Stats. 2026, Ch. 1005, Sec. 3.   (SB 1087)   Effective January 1, 2027.)*
 
 ##### § 65080.02.
 
@@ -2818,7 +2868,7 @@ The provisions of this chapter shall not apply to a logistics use development if
 
 *(Added by Stats. 2024, Ch. 931, Sec. 1.   (AB 98)   Effective January 1, 2025.)*
 
-### CHAPTER 3. Local Planning [65100 - 65763]
+### CHAPTER 3. Local Planning [65100 - 65770]
 
 #### ARTICLE 1. Local Planning [65100 - 65107]
 
@@ -3148,7 +3198,7 @@ The general plan shall consist of a statement of development policies and shall 
 
 (B) Primary arterials and major local streets.
 
-(C) Passenger and freight online railroad operations and ground rapid transit systems.
+(C) Passenger and freight railroad operations and ground rapid transit systems.
 
 (D) Commercial, general aviation, heliport, helistop, and military airport operations, aircraft overflights, jet engine test stands, and all other ground facilities and maintenance functions related to airport operation.
 
@@ -3264,7 +3314,7 @@ The general plan shall consist of a statement of development policies and shall 
 
 (iv) Guidelines for working cooperatively with relevant local, regional, state, and federal agencies.
 
-(v) The identification of natural infrastructure that may be used in adaptation projects, where feasible. Where feasible, the plan shall use existing natural features and ecosystem processes, or the restoration of natural features and ecosystem processes, when developing alternatives for consideration. For purposes of this clause, “natural infrastructure” means using natural ecological systems or processes to reduce vulnerability to climate change related hazards, or other related climate change effects, while increasing the long-term adaptive capacity of coastal and inland areas by perpetuating or restoring ecosystem services. This includes, but is not limited to, the conservation, preservation, or sustainable management of any form of aquatic or terrestrial vegetated open space, such as beaches, dunes, tidal marshes, reefs, seagrass, parks, rain gardens, and urban tree canopies. It also includes systems and practices that use or mimic natural processes, such as permeable pavements, bioswales, and other engineered systems, such as levees that are combined with restored natural systems, to provide clean water, conserve ecosystem values and functions, and provide a wide array of benefits to people and wildlife.
+(v) The identification of natural infrastructure that may be used in adaptation projects, where feasible. Where feasible, the plan shall use existing natural features and ecosystem processes, or the restoration of natural features and ecosystem processes, when developing alternatives for consideration. For purposes of this clause, “natural infrastructure” means using natural ecological systems or processes to reduce vulnerability to climate-change-related hazards, or other related climate change effects, while increasing the long-term adaptive capacity of coastal and inland areas by perpetuating or restoring ecosystem services. This includes, but is not limited to, the conservation, preservation, or sustainable management of any form of aquatic or terrestrial vegetated open space, such as beaches, dunes, tidal marshes, reefs, seagrass, parks, rain gardens, and urban tree canopies. It also includes systems and practices that use or mimic natural processes, such as permeable pavements, bioswales, and other engineered systems, such as levees that are combined with restored natural systems, to provide clean water, conserve ecosystem values and functions, and provide a wide array of benefits to people and wildlife.
 
 (D) (i) If a city or county has adopted the local hazard mitigation plan, or other climate adaptation plan or document that fulfills commensurate goals and objectives and contains the information required pursuant to this paragraph, separate from the general plan, an attachment of, or reference to, the local hazard mitigation plan or other climate adaptation plan or document.
 
@@ -3288,11 +3338,73 @@ The general plan shall consist of a statement of development policies and shall 
 
 (C) Identify objectives and policies that prioritize improvements and programs that address the needs of disadvantaged communities.
 
-(2) A city, county, or city and county subject to this subdivision shall adopt or review the environmental justice element, or the environmental justice goals, policies, and objectives in other elements, upon the adoption or next revision of two or more elements concurrently on or after January 1, 2018.
+(2) (A) A city, county, or city and county shall meaningfully involve disadvantaged communities in the development, adoption, and implementation of the environmental justice element, or the related goals, policies, and objectives integrated in other elements, using methods that are designed to effectively involve disadvantaged communities based on local conditions and circumstances, including, but not limited to, all of the following:
 
-(3) By adding this subdivision, the Legislature does not intend to require a city, county, or city and county to take any action prohibited by the United States Constitution or the California Constitution.
+(i) Conducting outreach to disadvantaged communities to encourage and receive input, including, but not limited to, both of the following:
 
-(4) For purposes of this subdivision, the following terms shall apply:
+(I) At least two public workshops to receive and consider public input, provided that the city, county, or city and county shall determine whether additional workshops are needed based on local circumstances. Workshops shall be held at times and locations that are readily accessible to residents of disadvantaged communities and that include both in-person and online virtual options.
+
+(II) At least two other methods to meaningfully involve disadvantaged communities, which may include any of the following:
+
+(ia) Collaborating with nonprofit and community-based organizations to develop and implement outreach strategies.
+
+(ib) Establishing and facilitating an environmental justice advisory committee comprised of community members and community stakeholders.
+
+(ic) Issuing a survey to solicit input from residents of disadvantaged communities and community stakeholders.
+
+(id) Conducting interviews with residents of disadvantaged communities and community stakeholders.
+
+(ie) Any other strategy designed to solicit input from residents of disadvantaged communities in culturally appropriate ways.
+
+(ii) Using at least two methods to notify disadvantaged communities of opportunities to provide input, which may include any of the following:
+
+(I) Direct mail.
+
+(II) Television or radio advertisements on stations that use the three most commonly spoken languages in disadvantaged communities in the city, county, or city and county, based on United States Census Bureau data.
+
+(III) Flyers at community spaces within disadvantaged communities.
+
+(IV) Social media.
+
+(V) Any other method that is targeted to reach residents of disadvantaged communities.
+
+(iii) Maintaining an internet website where the city, county, or city and county shall post all of the following:
+
+(I) Drafts of the environmental justice element or the related goals, policies, and objectives integrated in other elements.
+
+(II) The adopted environmental justice element or the related goals, policies, and objectives integrated in other elements.
+
+(III) Other relevant materials.
+
+(IV) Information about public workshops, hearings, and other opportunities to provide input, translated into the three most commonly spoken languages in disadvantaged communities in the city, county, or city and county, based on United States Census Bureau data.
+
+(iv) (I) Releasing an initial draft of the environmental justice element, or the related goals, policies, and objectives integrated in other elements, for public review at least 90 days prior to adoption.
+
+(II) Making the initial draft of the environmental justice element, or the related goals, policies, and objectives integrated in other elements, available for public input and comment for at least 45 days.
+
+(III) Considering and incorporating public comments received pursuant to subclause (II) and releasing a new draft for public review, input, and comment at least 15 days prior to adoption.
+
+(v) Meaningfully considering the input and recommendations of disadvantaged communities received pursuant to this subparagraph.
+
+(vi) (I) Compiling and summarizing public input received pursuant to this subparagraph.
+
+(II) Providing the summary described in subclause (I) and any written public comments received pursuant to this subparagraph to each member of the legislative body of the city, county, or city and county before adoption.
+
+(III) Including the summary described in subclause (I) in the environmental justice element or the related goals, policies, and objectives integrated in other elements.
+
+(B) A city, county, or city and county shall provide notice of any public workshop, hearing, or other opportunity to provide input described in subparagraph (A) in the three most commonly spoken languages in disadvantaged communities in the city, county, or city and county, based on United States Census Bureau data.
+
+(3) (A) A city, county, or city and county subject to this subdivision shall adopt or review the environmental justice element, or the environmental justice goals, policies, and objectives in other elements, upon the earliest of the following:
+
+(i) The adoption or next revision of two or more elements concurrently on or after January 1, 2018.
+
+(ii) June 30, 2031.
+
+(B) Notwithstanding subparagraph (A), a city or county subject to this subdivision that, by January 1, 2027, adopted amendments to its general plan that substantially complied with paragraph (1) shall not be subject to a requirement to review its environmental justice element, or the environmental justice goals, policies, and objectives in other elements, by June 30, 2031. The requirements in paragraph (2) apply to the adoption or review of an environmental justice element, or related goals, policies, and objectives in other elements, adopted after June 30, 2027.
+
+(4) By adding this subdivision, the Legislature does not intend to require a city, county, or city and county to take any action prohibited by the United States Constitution or the California Constitution.
+
+(5) For purposes of this subdivision, the following terms shall apply:
 
 (A) “Disadvantaged communities” means an area identified by the California Environmental Protection Agency pursuant to Section 39711 of the Health and Safety Code or an area that is a low-income area that is disproportionately affected by environmental pollution and other hazards that can lead to negative health effects, exposure, or environmental degradation.
 
@@ -3300,7 +3412,7 @@ The general plan shall consist of a statement of development policies and shall 
 
 (C) “Low-income area” means an area with household incomes at or below 80 percent of the statewide median income or with household incomes at or below the threshold designated as low income by the Department of Housing and Community Development’s list of state income limits adopted pursuant to Section 50093 of the Health and Safety Code.
 
-*(Amended by Stats. 2025, Ch. 67, Sec. 102.   (AB 1170)   Effective January 1, 2026.)*
+*(Amended by Stats. 2026, Ch. 517, Sec. 1.   (AB 1457)   Effective January 1, 2027.)*
 
 ##### § 65302.01.
 
@@ -4058,6 +4170,42 @@ Any city, county, or city and county whose application for an extension of time 
 
 (iii) The anticipated completion date of the replacement units.
 
+(R) Beginning with the report due by April 1, 2028, the following information with respect to housing development projects under Sections 65852.28 and 66499.41:
+
+(i) The number of applications submitted under Sections 65852.28 and 66499.41.
+
+(ii) The location and number of developments approved or denied under Sections 65852.28 and 66499.41.
+
+(iii) The total number of building permits issued pursuant to Sections 65852.28 and 66499.41.
+
+(iv) The total number of units constructed under Sections 65852.28 and 66499.41 and the income category of those units.
+
+(S) The status of a development of land disposed pursuant to Section 54222.3.1, including, but not limited to, all of the following information:
+
+(i) The total square footage of the residential and nonresidential development.
+
+(ii) The total square footage of low barrier navigation centers.
+
+(iii) The number of residential units and beds that have been permitted.
+
+(iv) The percentage of the residential units that have been permitted that are restricted for persons and families of low or moderate income, or lower income households, as defined in Section 50079.5 of the Health and Safety Code.
+
+(T) The information each county and city is required to include in its central inventory of surplus land and report to the department pursuant to Section 54230.
+
+(U) Any city or county that identifies sites that contain permanent housing units located on a military base undergoing closure or conversation as a result of action pursuant to the Defense Authorization Amendments and Base Closure and Realignment Act of 1990 (Public Law 101-510), or any subsequent act requiring the closure or conversion of a military base, as an adequate site pursuant to Section 65583.1 shall address progress in meeting that section.
+
+(V) Information related to the adequate sites program alternative as required and pursuant to the scheduled specified in paragraph (7) of subdivision (c) of Section 65583.1.
+
+(W) A listing of sites owned by the city or county included in the inventory prepared pursuant to Section 65583.2 that have been sold, leased, or otherwise disposed of in the prior year. The list shall include the entity to whom each site was transferred and the intended use for the site.
+
+(X) The number of housing units approved within a zone that comply with the criteria in subdivision (c) of Section 65623 during the previous fiscal year.
+
+(Y) The number of units constructed pursuant to Section 65852.21.
+
+(Z) The number of sites developed and the number of units constructed pursuant to Section 65852.24.
+
+(AA) The number of applications for parcel maps for urban lot splits pursuant to Section 66411.7.
+
 (b) (1) (A) The department may request corrections to the housing element portion of an annual report submitted pursuant to paragraph (2) of subdivision (a) within 90 days of receipt. A planning agency shall make the requested corrections within 30 days after which the department may reject the report if the report is not in substantial compliance with the requirements of that paragraph.
 
 (B) If the department rejects the housing element portion of an annual report as authorized by subparagraph (A), the department shall provide the reasons the report is inconsistent with paragraph (2) of subdivision (a) to the planning agency in writing.
@@ -4068,7 +4216,7 @@ Any city, county, or city and county whose application for an extension of time 
 
 (d) The remaining portion of the annual report not required by subparagraph (B) of paragraph (2) of subdivision (a), shall be prepared through the use of standards, forms, and definitions adopted by the Office of Land Use and Climate Innovation. The office may review, adopt, amend, and repeal the standards, forms, or definitions to implement this article. Any standards, forms, or definitions adopted to implement this article shall not be subject to Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2.
 
-*(Amended by Stats. 2026, Ch. 84, Sec. 22.   (SB 172)   Effective July 13, 2026.)*
+*(Amended by Stats. 2026, Ch. 808, Sec. 2.   (SB 1116)   Effective January 1, 2027.)*
 
 ##### § 65400.2.
 
@@ -4842,7 +4990,7 @@ As used in this article, the following definitions apply unless specified otherw
 
 (d) “Community,” “locality,” “local government,” or “jurisdiction” means a city, city and county, or county.
 
-(e) “Council of governments” means a single or multicounty council created by a joint powers agreement pursuant to Chapter 5 (commencing with Section 6500) of Division 1 of Title 1.
+(e) “Council of governments” means a single or multicounty council created by a joint powers agreement pursuant to Chapter 5 (commencing with Section 6500) of Division 7 of Title 1.
 
 (f) “Department” means the Department of Housing and Community Development.
 
@@ -4864,13 +5012,13 @@ As used in this article, the following definitions apply unless specified otherw
 
 (o) “Supportive services” include, but are not limited to, a combination of subsidized, permanent housing, intensive case management, medical and mental health care, substance abuse treatment, employment services, and benefits advocacy.
 
-(p) “Target population” means persons with low incomes who have one or more disabilities, including mental illness, HIV or AIDS, substance abuse, or other chronic health condition, or individuals eligible for services provided pursuant to the Lanterman Developmental Disabilities Services Act (Division 4.5 (commencing with Section 4500) of the Welfare and Institutions Code) and may include, among other populations, adults, emancipated minors, families with children, elderly persons, young adults aging out of the foster care system, individuals exiting from institutional settings, veterans, and homeless people.
+(p) “Target population” means persons with low incomes who have one or more disabilities, including mental illness, HIV or AIDS, substance abuse, or other chronic health conditions, or individuals eligible for services provided pursuant to the Lanterman Developmental Disabilities Services Act (Division 4.5 (commencing with Section 4500) of the Welfare and Institutions Code), and may include, among other populations, adults, emancipated minors, families with children, elderly persons, young adults aging out of the foster care system, individuals exiting from institutional settings, veterans, victims of domestic violence, as defined in Section 6211 of the Family Code, victims of crimes involving sexual assault, as described in Section 261, 261.5, 286, 287, or 289 of the Penal Code, or victims of human trafficking, as that crime is described in Section 236.1 of the Penal Code, and homeless people.
 
 (q) “Transitional housing” means buildings configured as rental housing developments, but operated under program requirements that require the termination of assistance and recirculating of the assisted unit to another eligible program recipient at a predetermined future point in time that shall be no less than six months from the beginning of the assistance.
 
 (r) “Very low income” means income for households exceeding the income limit for extremely low income households, as defined in this section, and does not exceed the income limit for very low income households, as defined in Section 50105 of the Health and Safety Code.
 
-*(Amended by Stats. 2024, Ch. 282, Sec. 2.   (AB 3093)   Effective January 1, 2025.)*
+*(Amended by Stats. 2026, Ch. 524, Sec. 2.   (AB 1573)   Effective January 1, 2027.)*
 
 ##### § 65582.1.
 
@@ -4924,7 +5072,13 @@ The housing element shall consist of an identification and analysis of existing 
 
 (2) An analysis and documentation of household characteristics, including level of payment compared to ability to pay, housing characteristics, including overcrowding, and housing stock condition.
 
-(3) An inventory of land suitable and available for residential development, including vacant sites and sites having realistic and demonstrated potential for redevelopment during the planning period to meet the locality’s housing need for a designated income level, and an analysis of the relationship of zoning and public facilities and services to these sites, and an analysis of the relationship of the sites identified in the land inventory to the jurisdiction’s duty to affirmatively further fair housing.
+(3) (A) An inventory of land suitable and available for residential development, including vacant sites and sites having realistic and demonstrated potential for redevelopment during the planning period to meet the locality’s housing need for a designated income level, and an analysis of the relationship of zoning and public facilities and services to these sites, and an analysis of the relationship of the sites identified in the land inventory to the jurisdiction’s duty to affirmatively further fair housing.
+
+(B) (i) The analysis described in subparagraph (A) may rely on a formula promulgated or approved by the department pursuant to Section 65583.01 for purposes of estimating the realistic development capacity of sites in the inventory.
+
+(ii) Use of the formula described in clause (i) shall not be a substitute for the analysis of the relationship of the sites identified in the land inventory to the jurisdiction’s duty to affirmatively further fair housing.
+
+(C) The inventory shall specify the number of units allowed to be built on each site at the time of the housing element’s adoption, and the number that will be allowed after rezoning, pursuant to paragraph (1) of subdivision (c), to accommodate the city’s or county’s share of regional housing need.
 
 (4) (A) The identification of one or more zoning designations that allow residential uses, including mixed uses, where emergency shelters are allowed as a permitted use without a conditional use or other discretionary permit and that are suitable for residential uses. The identified zoning designations shall include sufficient sites meeting the requirements of subparagraph (H) with sufficient capacity, as described in subparagraph (I), to accommodate the need for emergency shelter identified in paragraph (7), except that each local government shall identify a zoning designation or designations that can accommodate at least one year-round emergency shelter. If the local government cannot identify a zoning designation or designations with sufficient capacity, the local government shall include a program to amend its zoning ordinance to meet the requirements of this paragraph within one year of the adoption of the housing element. The local government may identify additional zoning designations where emergency shelters are permitted with a conditional use permit. The local government shall also demonstrate that existing or proposed permit processing, development, and management standards that apply to emergency shelters are objective and encourage and facilitate the development of, or conversion to, emergency shelters.
 
@@ -5124,7 +5278,55 @@ The resolution and the findings shall be transmitted to the department together 
 
 (j) On or after January 1, 2024, at the discretion of the department, the analysis of government constraints pursuant to paragraph (5) of subdivision (a) may include an analysis of constraints upon the maintenance, improvement, or development of housing for persons with a characteristic identified in subdivision (b) of Section 51 of the Civil Code. The implementation of this subdivision is contingent upon an appropriation by the Legislature in the annual Budget Act or another statute for this purpose.
 
-*(Amended by Stats. 2025, Ch. 514, Sec. 1.1.   (SB 340)   Effective January 1, 2026.)*
+*(Amended by Stats. 2026, Ch. 802, Sec. 2.   (SB 457)   Effective January 1, 2027.)*
+
+##### § 65583.01.
+
+(a) On or before July 1, 2028, the department shall take one of the following actions:
+
+(1) Promulgate one or more formulas and associated user interfaces or other tools for the information described in subdivision (b).
+
+(2) Approve one or more formulas and associated user interfaces or other tools developed by third parties for the information described in subdivision (b).
+
+(b) Except as provided in subdivision (d), the formula and associated user interfaces or other tools promulgated or approved by the department pursuant to subdivision (a) shall allow for a determination to be made for all of the following:
+
+(1) The realistic capacity of housing element inventory sites under the regulatory status quo, as required by subdivisions (c) and (g) of Section 65583.2. The formulas shall provide a presumptive probability of development and a total number of new units if the site is developed, with realistic capacity defined as the product of these terms.
+
+(2) The additional realistic capacity that will be provided by a program of rezoning or constraint removal, under paragraph (1) or (3) of subdivision (c) of Section 65583 or subdivision (h) of Section 65583.2. The formulas shall provide a presumptive probability of development and a total number of units if the site is developed, with additional realistic capacity defined as the product of these terms per the applicable formula promulgated under paragraph (1).
+
+(3) The realistic capacity for accessory dwelling units that will be developed and offered as housing during the planning period under subdivision (a) of Section 65583.1.
+
+(c) A formula promulgated or approved by the department pursuant to subdivision (a) shall be based on historical data on the development and redevelopment of a site or area, statistically related site characteristics, and, if available, other information probative of a site’s probability of development or the total number of units if the site is developed.
+
+(d) (1) A formula promulgated or approved by the department pursuant to subdivision (a) may, for purposes of determining capacity for housing at a level of affordability at or below an above-moderate income, exclude sites where size or zoning is not conducive to project sizes or densities that the department deems appropriate for lower income or moderate-income housing, as applicable, including a site zoned to not allow ministerial development.
+
+(2) The postrezoning capacity of any lower-income site which is subject to a program of rezoning pursuant to subparagraph (A) of paragraph (1) of subdivision (c) of Section 65583 shall be counted only if that program will zone the site to permit owner-occupied and rental multifamily residential use by right for developments in which at least 20 percent of the units are affordable to lower income households.
+
+(3) The realistic capacity of an eligible site for housing at a level of affordability at or below an above-moderate income shall be based on the site’s probability of development during the planning period multiplied by the expected total number of units if the site is developed.
+
+(4) A formula promulgated or approved by the department pursuant to subdivision (a) may be limited to specified cities or counties if data availability or other reasonable considerations preclude making the formula universal.
+
+(5) Nothing in this section shall excuse a city, county, or city and county from its obligation to identify specific sites adequate for the development of housing at various income levels pursuant to subdivision (c) of Section 65583.2.
+
+(e) (1) The department may adopt emergency regulations pursuant to Section 11346.1 to implement this section.
+
+(2) Notwithstanding Section 11346.1, emergency regulations adopted pursuant to this subdivision shall remain in effect until the date that permanent regulations to implement this section become effective.
+
+(3) A formula, associated user interface, or tool promulgated or approved by the department shall not limit a local government’s discretion to establish the housing element inventory of sites to which the formula, associated user interface, or tool will be applied to assess the realistic capacity of the inventory sites.
+
+(f) (1) A court may review whether a city or county that elected to use a formula promulgated or approved under subdivision (a) misapplied the formula or relied on substantially inaccurate, misclassified, or otherwise faulty data.
+
+(2) Except as provided in paragraph (1), the use of any adopted formula, associated user interface, or tool by a city or county shall not be subject to judicial review.
+
+(g) A city or county shall not be required to use a formula, associated user interface, or tool promulgated or approved by the department under subdivision (a).
+
+(h) The department may hire economists and data scientists for the purpose of promulgating the formulas and associated user interfaces or other tools.
+
+(i) The formulas, user interfaces, and other tools developed pursuant to this section shall be used solely for the purposes of estimating realistic development capacity of sites, and use of such formulas, user interfaces, and other tools shall not excuse a city, county, or city and county from any other requirement of this article.
+
+(j) For purposes of this section, “total number of new units” means the sum of new units across all levels of affordability.
+
+*(Added by Stats. 2026, Ch. 802, Sec. 3.   (SB 457)   Effective January 1, 2027.)*
 
 ##### § 65583.05.
 
@@ -5162,7 +5364,15 @@ The resolution and the findings shall be transmitted to the department together 
 
 (A) Units that are to be substantially rehabilitated with committed assistance from the city or county and constitute a net increase in the community’s stock of housing affordable to lower income households. For purposes of this subparagraph, a unit is not eligible to be “substantially rehabilitated” unless all of the following requirements are met:
 
-(i) At the time the unit is identified for substantial rehabilitation, (I) the local government has determined that the unit is at imminent risk of loss to the housing stock, (II) the local government has committed to provide relocation assistance pursuant to Chapter 16 (commencing with Section 7260) of Division 7 of Title 1 to any occupants temporarily or permanently displaced by the rehabilitation or code enforcement activity, or the relocation is otherwise provided prior to displacement either as a condition of receivership, or provided by the property owner or the local government pursuant to Article 2.5 (commencing with Section 17975) of Chapter 5 of Part 1.5 of Division 13 of the Health and Safety Code, or as otherwise provided by local ordinance; provided the assistance includes not less than the equivalent of four months’ rent and moving expenses and comparable replacement housing consistent with the moving expenses and comparable replacement housing required pursuant to Section 7260, (III) the local government requires that any displaced occupants will have the right to reoccupy the rehabilitated units, and (IV) the unit has been found by the local government or a court to be unfit for human habitation due to the existence of at least four violations of the conditions listed in subdivisions (a) to (g), inclusive, of Section 17995.3 of the Health and Safety Code.
+(i) At the time the unit is identified for substantial rehabilitation, all of the following have occurred:
+
+(I) The local government has determined that the unit is at imminent risk of loss to the housing stock.
+
+(II) The local government has committed to provide relocation assistance pursuant to Chapter 16 (commencing with Section 7260) of Division 7 of Title 1 to any occupants temporarily or permanently displaced by the rehabilitation or code enforcement activity, or the relocation is otherwise provided prior to displacement either as a condition of receivership, or provided by the property owner or the local government pursuant to Article 2.5 (commencing with Section 17975) of Chapter 5 of Part 1.5 of Division 13 of the Health and Safety Code, or as otherwise provided by local ordinance, provided the assistance includes not less than the equivalent of four months’ rent and moving expenses and comparable replacement housing consistent with the moving expenses and comparable replacement housing required pursuant to Section 7260.
+
+(III) The local government requires that any displaced occupants will have the right to reoccupy the rehabilitated units.
+
+(IV) The unit has been found by the local government or a court to be unfit for human habitation due to the existence of at least four violations of the conditions listed in subdivisions (a) to (g), inclusive, of Section 17995.3 of the Health and Safety Code.
 
 (ii) The rehabilitated unit will have long-term affordability covenants and restrictions that require the unit to be available to, and occupied by, persons or families of lower income at affordable housing costs for at least 55 years or the time period required by any applicable federal or state law or regulation.
 
@@ -5226,15 +5436,23 @@ The resolution and the findings shall be transmitted to the department together 
 
 (4) For purposes of this subdivision, “committed assistance” means that the city or county enters into a legally enforceable agreement during the period from the beginning of the projection period until the end of the third year of the planning period that obligates sufficient available funds or other in-kind services to provide the assistance necessary to make the identified units affordable and that requires that the units be made available for occupancy within two years of the execution of the agreement. “Committed assistance” does not include tenant-based rental assistance.
 
-(5) For purposes of this subdivision, “net increase” includes only housing units provided committed assistance pursuant to subparagraph (A) or (B) of paragraph (2) in the current planning period, as defined in Section 65588, that were not provided committed assistance in the immediately prior planning period.
+(5) For purposes of this subdivision, “in-kind services” means nonmonetary assistance provided by a city or county that materially reduces development costs or materially facilitates the acquisition, rehabilitation, or preservation of units eligible under this subdivision. “In-kind services” include, but are not limited to, all of the following:
 
-(6) For purposes of this subdivision, “the time the unit is identified” means the earliest time when any city or county agent, acting on behalf of a public entity, has proposed in writing or has proposed orally or in writing to the property owner, that the unit be considered for substantial rehabilitation, acquisition, or preservation.
+(A) Provision of predevelopment loans that bear interest at or below the rates authorized in Section 50532 of the Health and Safety Code, with repayment terms that do not exceed those authorized under that section.
 
-(7) In the fourth year of the planning period, as defined by Section 65588, in the report required pursuant to Section 65400, each city or county that has included in its housing element a program to provide units pursuant to subparagraph (A), (B), (C), (D), or (E) of paragraph (2) shall report in writing to the legislative body, and to the department within 30 days of making its report to the legislative body, on its progress in providing units pursuant to this subdivision. The report shall identify the specific units for which committed assistance has been provided or which have been made available to lower income households, and it shall adequately document how each unit complies with this subdivision. If, by the end of the third year of the planning period, the city or county has not entered into an enforceable agreement of committed assistance for all units specified in the programs adopted pursuant to subparagraph (A), (B), (C), (D), or (E) of paragraph (2), the city or county shall, not later than the end of the fourth year of the planning period, adopt an amended housing element in accordance with Section 65585, identifying additional adequate sites pursuant to paragraph (1) of subdivision (c) of Section 65583 sufficient to accommodate the number of units for which committed assistance was not provided. If a city or county does not amend its housing element to identify adequate sites to address any shortfall, or fails to complete the rehabilitation, acquisition, purchase of affordability covenants, or the preservation of any housing unit within two years after committed assistance was provided to that unit, it shall be prohibited from identifying units pursuant to subparagraph (A), (B), (C), (D), or (E) of paragraph (2) in the housing element that it adopts for the next planning period, as defined in Section 65588, above the number of units actually provided or preserved due to committed assistance.
+(B) The donation, dedication, or long-term lease of a specific parcel of land, or an existing structure, below market value, as documented by a qualified, independent appraisal.
+
+(C) Any additional in-kind services identified in written guidance issued by the Department of Housing and Community Development.
+
+(6) For purposes of this subdivision, “net increase” includes only housing units provided committed assistance pursuant to subparagraph (A) or (B) of paragraph (2) in the current planning period, as defined in Section 65588, that were not provided committed assistance in the immediately prior planning period.
+
+(7) For purposes of this subdivision, “the time the unit is identified” means the earliest time when any city or county agent, acting on behalf of a public entity, has proposed in writing or has proposed orally or in writing to the property owner, that the unit be considered for substantial rehabilitation, acquisition, or preservation.
+
+(8) In the fourth year of the planning period, as defined by Section 65588, in the report required pursuant to Section 65400, each city or county that has included in its housing element a program to provide units pursuant to subparagraph (A), (B), (C), (D), or (E) of paragraph (2) shall report in writing to the legislative body, and to the department within 30 days of making its report to the legislative body, on its progress in providing units pursuant to this subdivision. The report shall identify the specific units for which committed assistance has been provided or which have been made available to lower income households, and it shall adequately document how each unit complies with this subdivision. If, by the end of the third year of the planning period, the city or county has not entered into an enforceable agreement of committed assistance for all units specified in the programs adopted pursuant to subparagraph (A), (B), (C), (D), or (E) of paragraph (2), the city or county shall, not later than the end of the fourth year of the planning period, adopt an amended housing element in accordance with Section 65585, identifying additional adequate sites pursuant to paragraph (1) of subdivision (c) of Section 65583 sufficient to accommodate the number of units for which committed assistance was not provided. If a city or county does not amend its housing element to identify adequate sites to address any shortfall, or fails to complete the rehabilitation, acquisition, purchase of affordability covenants, or the preservation of any housing unit within two years after committed assistance was provided to that unit, it shall be prohibited from identifying units pursuant to subparagraph (A), (B), (C), (D), or (E) of paragraph (2) in the housing element that it adopts for the next planning period, as defined in Section 65588, above the number of units actually provided or preserved due to committed assistance.
 
 (d) A city or county may reduce its share of the regional housing need by the number of units built between the start of the projection period and the deadline for adoption of the housing element. If the city or county reduces its share pursuant to this subdivision, the city or county shall include in the housing element a description of the methodology for assigning those housing units to an income category based on actual or projected sales price, rent levels, or other mechanisms establishing affordability.
 
-*(Amended by Stats. 2026, Ch. 56, Sec. 5.   (SB 1426)   Effective June 30, 2026.)*
+*(Amended (as amended by Stats. 2026, Ch. 56, Sec. 5) by Stats. 2026, Ch. 802, Sec. 4.   (SB 457)   Effective January 1, 2027.)*
 
 ##### § 65583.2.
 
@@ -5246,7 +5464,7 @@ The resolution and the findings shall be transmitted to the department together 
 
 (3) Residentially zoned sites that are capable of being developed at a higher density, including sites owned or leased by a city, county, or city and county.
 
-(4) Sites zoned for nonresidential use that can be redeveloped for residential use, and for which the housing element includes a program to rezone the site, as necessary, rezoned for, to permit residential use, including sites owned or leased by a city, county, or city and county.
+(4) Sites zoned for nonresidential use that can be redeveloped for residential use, and for which the housing element includes a program to rezone the site, as necessary, to permit residential use, including sites owned or leased by a city, county, or city and county.
 
 (b) The inventory of land shall include all of the following:
 
@@ -5266,7 +5484,7 @@ The resolution and the findings shall be transmitted to the department together 
 
 (7) A map that shows the location of the sites included in the inventory, such as the land use map from the jurisdiction’s general plan, for reference purposes only.
 
-(c) Based on the information provided in subdivision (b), a city or county shall determine whether each site in the inventory can accommodate the development of some portion of its share of the regional housing need by income level during the planning period, as determined pursuant to Section 65584. The inventory shall specify for each site the number of units that can realistically be accommodated on that site and whether the site is adequate to accommodate lower income housing, moderate-income housing, or above moderate-income housing. A nonvacant site identified pursuant to paragraph (3) or (4) of subdivision (a) in a prior housing element and a vacant site that has been included in two or more consecutive planning periods that was not approved to develop a portion of the locality’s housing need shall not be deemed adequate to accommodate a portion of the housing need for lower income households that must be accommodated in the current housing element planning period unless the site is zoned at residential densities consistent with paragraph (3) of this subdivision and the site is subject to a program in the housing element requiring rezoning by the applicable deadline for rezoning set forth in subparagraph (A) of paragraph (1) of subdivision (c) of Section 65583 to allow residential use by right for housing developments in which at least 20 percent of the units are affordable to lower income households. An unincorporated area in a nonmetropolitan county pursuant to clause (ii) of subparagraph (B) of paragraph (3) shall not be subject to the requirements of this subdivision to allow residential use by right. The analysis shall determine whether the inventory can provide for a variety of types of housing, including multifamily rental housing, factory-built housing, mobilehomes, housing for agricultural employees, supportive housing, single-room occupancy units, emergency shelters, and transitional housing, and whether the inventory affirmatively furthers fair housing. The city or county shall determine the number of housing units that can be accommodated on each site as follows:
+(c) Based on the information provided in subdivision (b), a city or county shall determine whether each site in the inventory can accommodate the development of some portion of its share of the regional housing need by income level during the planning period, as determined pursuant to Section 65584. The inventory shall specify for each site the number of units that can realistically be accommodated on that site and whether the site is adequate to accommodate lower income housing, moderate-income housing, or above moderate-income housing. A nonvacant site identified pursuant to paragraph (3) or (4) of subdivision (a) in a prior housing element and a vacant site that has been included in two or more consecutive planning periods that was not approved to develop a portion of the locality’s housing need shall not be deemed adequate to accommodate a portion of the housing need for lower income households that must be accommodated in the current housing element planning period unless the site is zoned at residential densities consistent with paragraph (3) of this subdivision and the site is subject to a program in the housing element requiring rezoning by the applicable deadline for rezoning set forth in subparagraph (A) of paragraph (1) of subdivision (c) of Section 65583 to allow residential use by right for housing developments in which at least 20 percent of the units are affordable to lower income households. An unincorporated area in a nonmetropolitan county pursuant to clause (ii) of subparagraph (B) of paragraph (3) shall not be subject to the requirements of this subdivision to allow residential use by right. The analysis shall determine whether the inventory can provide for a variety of types of housing, including multifamily rental housing, factory-built housing, mobilehomes, housing for agricultural employees, supportive housing, single-room occupancy units, emergency shelters, and transitional housing, and whether the inventory affirmatively furthers fair housing. The city or county shall determine the number of housing units that can be accommodated on each site as provided in paragraphs (1) to (4), inclusive, or by applying the applicable formula promulgated or approved by the department pursuant to Section 65583.01.
 
 (1) If local law or regulations require the development of a site at a minimum density, the department shall accept the planning agency’s calculation of the total housing unit capacity on that site based on the established minimum density. If the city or county does not adopt a law or regulation requiring the development of a site at a minimum density, then it shall demonstrate how the number of units determined for that site pursuant to this subdivision will be accommodated.
 
@@ -5328,9 +5546,15 @@ The resolution and the findings shall be transmitted to the department together 
 
 (f) A jurisdiction shall be considered metropolitan if the jurisdiction does not meet the requirements for “suburban area” above and is located in an MSA of 2,000,000 or greater in population, unless that jurisdiction’s population is less than 25,000 in which case it shall be considered suburban.
 
-(g) (1) For sites described in paragraph (3) of subdivision (b), the city or county shall specify the additional development potential for each site within the planning period and shall provide an explanation of the methodology used to determine the development potential. The methodology shall consider factors including the extent to which existing uses may constitute an impediment to additional residential development, the city’s or county’s past experience with converting existing uses to higher density residential development, the current market demand for the existing use, an analysis of any existing leases or other contracts that would perpetuate the existing use or prevent redevelopment of the site for additional residential development, development trends, market conditions, and regulatory or other incentives or standards to encourage additional residential development on these sites.
+(g) (1) For sites described in paragraph (3) of subdivision (b), the city or county shall specify the additional development potential for each site within the planning period using one of the following:
 
-(2) In addition to the analysis required in paragraph (1), when a city or county is relying on nonvacant sites described in paragraph (3) of subdivision (b) to accommodate 50 percent or more of its housing need for lower income households, the methodology used to determine additional development potential shall demonstrate that the existing use identified pursuant to paragraph (3) of subdivision (b) does not constitute an impediment to additional residential development during the period covered by the housing element. An existing use shall be presumed to impede additional residential development, absent findings based on substantial evidence that the use is likely to be discontinued during the planning period.
+(A) (i) The applicable formula promulgated or approved by the department under Section 65583.01.
+
+(ii) A city or county has satisfied the requirements of this subdivision, if the city or county uses the applicable formula promulgated or approved by the department under Section 65583.01, except insofar as it misapplied the formula or relied on substantially inaccurate, misclassified, or otherwise faulty data.
+
+(B) An alternative method. The alternative method shall provide an explanation of the methodology used to determine the development potential. The methodology shall consider factors including the extent to which existing uses may constitute an impediment to additional residential development, the city’s or county’s past experience with converting existing uses to higher density residential development, the current market demand for the existing use, an analysis of any existing leases or other contracts that would perpetuate the existing use or prevent redevelopment of the site for additional residential development, development trends, market conditions, and regulatory or other incentives or standards to encourage additional residential development on these sites.
+
+(2) In addition to the analysis required in paragraph (1), when a city or county is using an alternative method, as described in paragraph (1), and relying on nonvacant sites described in paragraph (3) of subdivision (b) to accommodate 50 percent or more of its housing need for lower income households, the methodology used to determine additional development potential shall demonstrate that the existing use identified pursuant to paragraph (3) of subdivision (b) does not constitute an impediment to additional residential development during the period covered by the housing element. An existing use shall be presumed to impede additional residential development, absent findings based on substantial evidence that the use is likely to be discontinued during the planning period.
 
 (3) Notwithstanding any other law, and in addition to the requirements in paragraphs (1) and (2), sites that currently have residential uses, or within the past five years have had residential uses that have been vacated or demolished, that are or were subject to a recorded covenant, ordinance, or law that restricts rents to levels affordable to persons and families of low or very low income, subject to any other form of rent or price control through a public entity’s valid exercise of its police power, or occupied by low- or very low income households, shall be subject to a policy requiring the replacement of all those units affordable to the same or lower income level as a condition of any development on the site. Replacement requirements shall be consistent with those set forth in paragraph (3) of subdivision (c) of Section 65915.
 
@@ -5350,7 +5574,7 @@ The resolution and the findings shall be transmitted to the department together 
 
 (m) This section shall remain in effect only until December 31, 2028, and as of that date is repealed.
 
-*(Amended (as amended by Stats. 2024, Ch. 7, Sec. 5) by Stats. 2024, Ch. 282, Sec. 6.5.   (AB 3093)   Effective January 1, 2025.   Repealed as of December 31, 2028, by its own provisions.    See later operative version, as amended by Sec. 7.5 of Stats. 2024, Ch. 282.)*
+*(Amended (as amended by Stats. 2024, Ch. 282, Sec. 6.5) by Stats. 2026, Ch. 802, Sec. 5.   (SB 457)   Effective January 1, 2027.   Repealed as of December 31, 2028, by its own provisions.    See later operative version, as amended by Sec. 6 of Stats. 2026, Ch. 802.)*
 
 ##### § 65583.2.
 
@@ -5382,7 +5606,7 @@ The resolution and the findings shall be transmitted to the department together 
 
 (7) A map that shows the location of the sites included in the inventory, such as the land use map from the jurisdiction’s general plan for reference purposes only.
 
-(c) Based on the information provided in subdivision (b), a city or county shall determine whether each site in the inventory can accommodate the development of some portion of its share of the regional housing need by income level during the planning period, as determined pursuant to Section 65584. The inventory shall specify for each site the number of units that can realistically be accommodated on that site and whether the site is adequate to accommodate lower income housing, moderate-income housing, or above moderate-income housing. A nonvacant site identified pursuant to paragraph (3) or (4) of subdivision (a) in a prior housing element and a vacant site that has been included in two or more consecutive planning periods that was not approved to develop a portion of the locality’s housing need shall not be deemed adequate to accommodate a portion of the housing need for lower income households that must be accommodated in the current housing element planning period unless the site is zoned at residential densities consistent with paragraph (3) of this subdivision and the site is subject to a program in the housing element requiring rezoning by the applicable deadline for rezoning set forth in subparagraph (A) of paragraph (1) of subdivision (c) of Section 65583 to allow residential use by right for housing developments in which at least 20 percent of the units are affordable to lower income households. An unincorporated area in a nonmetropolitan county pursuant to clause (ii) of subparagraph (B) of paragraph (3) shall not be subject to the requirements of this subdivision to allow residential use by right. The analysis shall determine whether the inventory can provide for a variety of types of housing, including multifamily rental housing, factory-built housing, mobilehomes, housing for agricultural employees, supportive housing, single-room occupancy units, emergency shelters, and transitional housing, and whether the inventory affirmatively furthers fair housing. The city or county shall determine the number of housing units that can be accommodated on each site as follows:
+(c) Based on the information provided in subdivision (b), a city or county shall determine whether each site in the inventory can accommodate the development of some portion of its share of the regional housing need by income level during the planning period, as determined pursuant to Section 65584. The inventory shall specify for each site the number of units that can realistically be accommodated on that site and whether the site is adequate to accommodate lower income housing, moderate-income housing, or above moderate-income housing. A nonvacant site identified pursuant to paragraph (3) or (4) of subdivision (a) in a prior housing element and a vacant site that has been included in two or more consecutive planning periods that was not approved to develop a portion of the locality’s housing need shall not be deemed adequate to accommodate a portion of the housing need for lower income households that must be accommodated in the current housing element planning period unless the site is zoned at residential densities consistent with paragraph (3) of this subdivision and the site is subject to a program in the housing element requiring rezoning by the applicable deadline for rezoning set forth in subparagraph (A) of paragraph (1) of subdivision (c) of Section 65583 to allow residential use by right for housing developments in which at least 20 percent of the units are affordable to lower income households. An unincorporated area in a nonmetropolitan county pursuant to clause (ii) of subparagraph (B) of paragraph (3) shall not be subject to the requirements of this subdivision to allow residential use by right. The analysis shall determine whether the inventory can provide for a variety of types of housing, including multifamily rental housing, factory-built housing, mobilehomes, housing for agricultural employees, supportive housing, single-room occupancy units, emergency shelters, and transitional housing, and whether the inventory affirmatively furthers fair housing. The city or county shall determine the number of housing units that can be accommodated on each site as provided in paragraphs (1) to (4), inclusive, or by applying the applicable formula promulgated or approved by the department pursuant to Section 65583.01. The city or county has satisfied the requirements of this subdivision, if the city or county uses the applicable formula promulgated or approved by the department under Section 65583.01, except insofar as it misapplied the formula or relied on substantially inaccurate, misclassified, or otherwise faulty data.
 
 (1) If local law or regulations require the development of a site at a minimum density, the department shall accept the planning agency’s calculation of the total housing unit capacity on that site based on the established minimum density. If the city or county does not adopt a law or regulation requiring the development of a site at a minimum density, then it shall demonstrate how the number of units determined for that site pursuant to this subdivision will be accommodated.
 
@@ -5438,9 +5662,15 @@ The resolution and the findings shall be transmitted to the department together 
 
 (f) A jurisdiction shall be considered metropolitan if the jurisdiction does not meet the requirements for “suburban area” above and is located in an MSA of 2,000,000 or greater in population, unless that jurisdiction’s population is less than 25,000 in which case it shall be considered suburban.
 
-(g) (1) For sites described in paragraph (3) of subdivision (b), the city or county shall specify the additional development potential for each site within the planning period and shall provide an explanation of the methodology used to determine the development potential. The methodology shall consider factors including the extent to which existing uses may constitute an impediment to additional residential development, the city’s or county’s past experience with converting existing uses to higher density residential development, the current market demand for the existing use, an analysis of any existing leases or other contracts that would perpetuate the existing use or prevent redevelopment of the site for additional residential development, development trends, market conditions, and regulatory or other incentives or standards to encourage additional residential development on these sites.
+(g) (1) For sites described in paragraph (3) of subdivision (b), the city or county shall specify the additional development potential for each site within the planning period using one of the following:
 
-(2) In addition to the analysis required in paragraph (1), when a city or county is relying on nonvacant sites described in paragraph (3) of subdivision (b) to accommodate 50 percent or more of its housing need for lower income households, the methodology used to determine additional development potential shall demonstrate that the existing use identified pursuant to paragraph (3) of subdivision (b) does not constitute an impediment to additional residential development during the period covered by the housing element. An existing use shall be presumed to impede additional residential development, absent findings based on substantial evidence that the use is likely to be discontinued during the planning period.
+(A) (i) The applicable formula promulgated or approved by the department under Section 65583.01.
+
+(ii) A city or county has satisfied the requirements of this subdivision, if the city or county uses the applicable formula promulgated or approved by the department under Section 65583.01, except insofar as it misapplied the formula or relied on substantially inaccurate, misclassified, or otherwise faulty data.
+
+(B) An alternative method. The alternative method shall provide an explanation of the methodology used to determine the development potential. The methodology shall consider factors including the extent to which existing uses may constitute an impediment to additional residential development, the city’s or county’s past experience with converting existing uses to higher density residential development, the current market demand for the existing use, an analysis of any existing leases or other contracts that would perpetuate the existing use or prevent redevelopment of the site for additional residential development, development trends, market conditions, and regulatory or other incentives or standards to encourage additional residential development on these sites.
+
+(2) In addition to the analysis required in paragraph (1), when a city or county is using an alternative method, as described in paragraph (1), and relying on nonvacant sites described in paragraph (3) of subdivision (b) to accommodate 50 percent or more of its housing need for lower income households, the methodology used to determine additional development potential shall demonstrate that the existing use identified pursuant to paragraph (3) of subdivision (b) does not constitute an impediment to additional residential development during the period covered by the housing element. An existing use shall be presumed to impede additional residential development, absent findings based on substantial evidence that the use is likely to be discontinued during the planning period.
 
 (3) Notwithstanding any other law, and in addition to the requirements in paragraphs (1) and (2), sites that currently have residential uses, or within the past five years have had residential uses that have been vacated or demolished, that are or were subject to a recorded covenant, ordinance, or law that restricts rents to levels affordable to persons and families of low or very low income, subject to any other form of rent or price control through a public entity’s valid exercise of its police power, or occupied by low- or very low income households, shall be subject to a policy requiring the replacement of all those units affordable to the same or lower income level as a condition of any development on the site. Replacement requirements shall be consistent with those set forth in paragraph (3) of subdivision (c) of Section 65915.
 
@@ -5454,7 +5684,7 @@ The resolution and the findings shall be transmitted to the department together 
 
 (k) This section shall become operative on December 31, 2028.
 
-*(Amended (as amended by Stats. 2024, Ch. 7, Sec. 6) by Stats. 2024, Ch. 282, Sec. 7.5.   (AB 3093)   Effective January 1, 2025.   Section operative December 31, 2028, by its own provisions.)*
+*(Amended (as amended by Stats. 2024, Ch. 282, Sec. 7.5) by Stats. 2026, Ch. 802, Sec. 6.   (SB 457)   Effective January 1, 2027.   Operative December 31, 2028, by its own provisions.)*
 
 ##### § 65583.3.
 
@@ -5616,19 +5846,21 @@ For the fourth and subsequent revision of the housing element pursuant to Sectio
 
 ##### § 65584.03.
 
-(a) At least 28 months prior to the scheduled housing element update required by Section 65588, at least two or more cities and a county, or counties, may form a subregional entity for the purpose of allocation of the subregion’s existing and projected need for housing among its members in accordance with the allocation methodology established pursuant to Section 65584.04. The purpose of establishing a subregion shall be to recognize the community of interest and mutual challenges and opportunities for providing housing within a subregion. A subregion formed pursuant to this section may include a single county and each of the cities in that county or any other combination of geographically contiguous local governments and shall be approved by the adoption of a resolution by each of the local governments in the subregion as well as by the council of governments. All decisions of the subregion shall be approved by vote as provided for in rules adopted by the local governments comprising the subregion or shall be approved by vote of the county or counties, if any, and the majority of the cities with the majority of population within a county or counties.
+(a) At least 34 months prior to the scheduled housing element update required by Section 65588, at least two or more cities and a county, or counties, may form a subregional entity for the purpose of allocation of the subregion’s existing and projected need for housing among its members in accordance with the allocation methodology established pursuant to Section 65584.04. The purpose of establishing a subregion shall be to recognize the community of interest and mutual challenges and opportunities for providing housing within a subregion. A subregion formed pursuant to this section may include a single county and each of the cities in that county or any other combination of geographically contiguous local governments and shall be approved by the adoption of a resolution by each of the local governments in the subregion as well as by the council of governments. All decisions of the subregion shall be approved by vote as provided for in rules adopted by the local governments comprising the subregion or shall be approved by vote of the county or counties, if any, and the majority of the cities with the majority of population within a county or counties.
 
-(b) Upon formation of the subregional entity, the entity shall notify the council of governments of this formation. If the council of governments has not received notification from an eligible subregional entity at least 28 months prior to the scheduled housing element update required by Section 65588, the council of governments shall implement the provisions of Sections 65584 and 65584.04. The delegate subregion and the council of governments shall enter into an agreement that sets forth the process, timing, and other terms and conditions of the delegation of responsibility by the council of governments to the subregion.
+(b) Upon formation of the subregional entity, the entity shall notify the council of governments of this formation. If the council of governments has not received notification from an eligible subregional entity at least 34 months prior to the scheduled housing element update required by Section 65588, the council of governments shall implement the provisions of Sections 65584 and 65584.04. The delegate subregion and the council of governments shall enter into an agreement that sets forth the process, timing, and other terms and conditions of the delegation of responsibility by the council of governments to the subregion.
 
-(c) At least 25 months prior to the scheduled revision, the council of governments shall determine the share of regional housing need assigned to each delegate subregion. The share or shares allocated to the delegate subregion or subregions by a council of governments shall be in a proportion consistent with the subregion’s share of the current adopted final regional housing need allocation plan. Prior to allocating the regional housing needs to any delegate subregion or subregions, the council of governments shall hold at least one public hearing, and may consider requests for revision of the proposed allocation to a subregion. If a proposed revision is rejected, the council of governments shall respond with a written explanation of why the proposed revised share has not been accepted.
+(c) At least 31 months prior to the scheduled revision, the council of governments shall determine the share of regional housing need assigned to each delegate subregion. The share or shares allocated to the delegate subregion or subregions by a council of governments shall be in a proportion consistent with the subregion’s share of the current adopted final regional housing need allocation plan. Prior to allocating the regional housing needs to any delegate subregion or subregions, the council of governments shall hold at least one public hearing, and may consider requests for revision of the proposed allocation to a subregion. If a proposed revision is rejected, the council of governments shall respond with a written explanation of why the proposed revised share has not been accepted.
 
 (d) Each delegate subregion shall fully allocate its share of the regional housing need to local governments within its subregion. If a delegate subregion fails to complete the regional housing need allocation process among its member jurisdictions in a manner consistent with this article and with the delegation agreement between the subregion and the council of governments, the allocations to member jurisdictions shall be made by the council of governments.
 
-*(Amended by Stats. 2025, Ch. 593, Sec. 3.   (AB 1275)   Effective January 1, 2026.)*
+(e) For the seventh housing element cycle, the changes to this section made by the act adding this subdivision shall not apply to councils of governments with a housing element revision due date during the calendar year 2027, 2028, or 2029.
+
+*(Amended by Stats. 2026, Ch. 798, Sec. 1.   (AB 2296)   Effective January 1, 2027.)*
 
 ##### § 65584.04.
 
-(a) At least two years before a scheduled revision required by Section 65588, each council of governments, or delegate subregion as applicable, shall develop, in consultation with the department, a proposed methodology for distributing the existing and projected regional housing need to cities, counties, and cities and counties within the region or within the subregion, where applicable pursuant to this section. The methodology shall further the objectives listed in subdivision (d) of Section 65584.
+(a) At least two and one-half years before a scheduled revision required by Section 65588, each council of governments, or delegate subregion as applicable, shall develop, in consultation with the department, a proposed methodology for distributing the existing and projected regional housing need to cities, counties, and cities and counties within the region or within the subregion, where applicable pursuant to this section. The methodology shall further the objectives listed in subdivision (d) of Section 65584.
 
 (b) (1) No more than six months before the development of a proposed methodology for distributing the existing and projected housing need, each council of governments shall survey each of its member jurisdictions to request, at a minimum, information regarding the factors listed in subdivision (e) that will allow the development of a methodology based upon the factors established in subdivision (e).
 
@@ -5646,7 +5878,7 @@ For the fourth and subsequent revision of the housing element pursuant to Sectio
 
 (e) To the extent that sufficient data is available from local governments pursuant to subdivision (b) or other sources, each council of governments, or delegate subregion as applicable, shall consider including the following factors in developing the methodology that allocates regional housing needs:
 
-(1) Each member jurisdiction’s existing and projected jobs and housing relationship. This shall include an estimate based on readily available data on the number of low-wage jobs within the jurisdiction and how many housing units within the jurisdiction are affordable to low-wage workers as well as an estimate based on readily available data, of projected job growth and projected household growth by income level within each member jurisdiction during the planning period.
+(1) Each member jurisdiction’s existing and projected jobs and housing relationship. This shall include an estimate, based on readily available data, of the number of low-wage jobs within the jurisdiction and how many housing units within the jurisdiction are affordable to low-wage workers as well as an estimate, based on readily available data, of projected job growth and projected household growth by income level within each member jurisdiction during the planning period.
 
 (2) The opportunities and constraints to development of additional housing in each member jurisdiction, including all of the following:
 
@@ -5674,11 +5906,11 @@ For the fourth and subsequent revision of the housing element pursuant to Sectio
 
 (9) (A) The housing needs generated by the presence of a private university or a campus of the California State University or the University of California within any member jurisdiction, the distribution of those students among jurisdictions within the region, and for a campus of the California State University or the University of California, the optimization of transit, pedestrian, and other nonvehicle trip efficiency by students to the campus, including off-campus facilities.
 
-(B) (i) No more than six months before the development of the methodology, the Regents of the University of California are requested to, and the Trustees of the California State University shall, provide to each council of governments a forecast of changes in enrollment levels at its campuses, including off-campus facilities, within the region, based on factors including, but not limited to, (I) cohort progression projections, (II) improvements in the percentage of California residents meeting university admission and transfer standards, and (III) improvements in degree completion by noncohort students. The forecast shall not be limited to students who will be recent high school graduates. The Regents of the University of California are requested to, and the Trustees of the California State University shall, provide copies of the forecast to the Director of Finance, the Director of Housing and Community Development, and the Chairperson of the Joint Legislative Budget Committee.
+(B) (i) No more than six months before the development of the methodology, the Regents of the University of California are requested to, and the Trustees of the California State University shall, provide to each council of governments a forecast of changes in enrollment levels at its campuses, including off-campus facilities, within the region, based on factors that include, but are not limited to, (I) cohort progression projections, (II) improvements in the percentage of California residents meeting university admission and transfer standards, and (III) improvements in degree completion by noncohort students. The forecast shall not be limited to students who will be recent high school graduates. The Regents of the University of California are requested to, and the Trustees of the California State University shall, provide copies of the forecast to the Director of Finance, the Director of Housing and Community Development, and the Chairperson of the Joint Legislative Budget Committee.
 
 (ii) Clause (i) shall apply to the seventh and each subsequent housing element cycle, except as specified in clause (iii).
 
-(iii) With respect to all of the following councils of governments, clause (i) shall apply to the eighth and each subsequent housing element cycles:
+(iii) With respect to all of the following councils of governments, clause (i) shall apply to the eighth and each subsequent housing element cycle:
 
 (I) The Humboldt County Association of Governments.
 
@@ -5696,7 +5928,7 @@ For the fourth and subsequent revision of the housing element pursuant to Sectio
 
 (13) The development pattern set forth in the region’s sustainable communities strategy of its regional transportation plan.
 
-(14) Any other factors adopted by the council of governments, that further the objectives listed in subdivision (d) of Section 65584, provided that the council of governments specifies which of the objectives each additional factor is necessary to further. The council of governments may include additional factors unrelated to furthering the objectives listed in subdivision (d) of Section 65584 so long as the additional factors do not undermine the objectives listed in subdivision (d) of Section 65584 and are applied equally across all household income levels as described in subdivision (f) of Section 65584 and the council of governments makes a finding that the factor is necessary to address significant health and safety conditions.
+(14) Any other factors adopted by the council of governments that further the objectives listed in subdivision (d) of Section 65584, provided that the council of governments specifies which of the objectives each additional factor is necessary to further. The council of governments may include additional factors unrelated to furthering the objectives listed in subdivision (d) of Section 65584 so long as the additional factors do not undermine the objectives listed in subdivision (d) of Section 65584 and are applied equally across all household income levels as described in subdivision (f) of Section 65584 and the council of governments makes a finding that the factor is necessary to address significant health and safety conditions.
 
 (f) The council of governments, or delegate subregion, as applicable, shall explain in writing how each of the factors described in subdivision (e) was incorporated into the methodology and how the methodology furthers the objectives listed in subdivision (d) of Section 65584. The methodology may include numerical weighting. This information, and any other supporting materials used in determining the methodology, shall be posted on the council of governments’, or delegate subregion’s, internet website.
 
@@ -5710,7 +5942,7 @@ For the fourth and subsequent revision of the housing element pursuant to Sectio
 
 (h) Following the conclusion of the public comment period described in subdivision (d) on the proposed allocation methodology, and after making any revisions deemed appropriate by the council of governments, or delegate subregion, as applicable, as a result of comments received during the public comment period, and as a result of consultation with the department, each council of governments, or delegate subregion, as applicable, shall publish a draft allocation methodology on its internet website and submit the draft allocation methodology, along with the information required pursuant to subdivision (e), to the department.
 
-(i) Within 60 days, the department shall review the draft allocation methodology and report its written findings to the council of governments, or delegate subregion, as applicable. In its written findings the department shall determine whether the methodology furthers the objectives listed in subdivision (d) of Section 65584. If the department determines that the methodology is not consistent with subdivision (d) of Section 65584, the council of governments, or delegate subregion, as applicable, shall take both of the following actions:
+(i) Within 60 days, the department shall review the draft allocation methodology and report its written findings to the council of governments, or delegate subregion, as applicable. In its written findings, the department shall determine whether the methodology furthers the objectives listed in subdivision (d) of Section 65584. If the department determines that the methodology is not consistent with subdivision (d) of Section 65584, the council of governments, or delegate subregion, as applicable, shall take both of the following actions:
 
 (1) Revise the methodology, in consultation with the department, to further the objectives listed in subdivision (d) of Section 65584 within 45 days.
 
@@ -5724,7 +5956,7 @@ For the fourth and subsequent revision of the housing element pursuant to Sectio
 
 (m) (1) It is the intent of the Legislature that housing planning be coordinated and integrated with the regional transportation plan. To achieve this goal, the allocation plan shall be informed by the development pattern included in the sustainable communities strategy.
 
-(2) (A) The final allocation plan shall ensure that the total regional housing need, by income category, as determined under Section 65584, is maintained, and that each jurisdiction in the region receive an allocation of units for low- and very low income households.
+(2) (A) The final allocation plan shall ensure that the total regional housing need, by income category, as determined under Section 65584, is maintained, and that each jurisdiction in the region receives an allocation of units for low- and very low income households.
 
 (B) For the seventh and subsequent revisions of the housing element, the allocation to each region required under subparagraph (A) shall also include an allocation of units for acutely low and extremely low income households.
 
@@ -5732,7 +5964,9 @@ For the fourth and subsequent revision of the housing element pursuant to Sectio
 
 (n) This section shall become operative on January 1, 2025.
 
-*(Amended by Stats. 2025, Ch. 593, Sec. 4.1.   (AB 1275)   Effective January 1, 2026.)*
+(o) For the seventh housing element cycle, the changes to this section made by the act adding this subdivision shall not apply to councils of governments with a housing element revision due date during the calendar year 2027, 2028, or 2029.
+
+*(Amended by Stats. 2026, Ch. 798, Sec. 2.   (AB 2296)   Effective January 1, 2027.)*
 
 ##### § 65584.045.
 
@@ -5742,7 +5976,7 @@ Notwithstanding the requirements of subdivision (m) of Section 65584.04, the res
 
 ##### § 65584.05.
 
-(a) At least one and one-half years before the scheduled revision required by Section 65588, each council of governments and delegate subregion, as applicable, shall distribute a draft allocation of regional housing needs to each local government in the region or subregion, where applicable, and the department, based on the methodology adopted pursuant to Section 65584.04 and shall publish the draft allocation on its internet website. The council of governments may additionally distribute the draft allocation plan upon adoption of the final methodology reviewed and accepted by the department pursuant to paragraph (2) of subdivision (i) of Section 65584.04. The draft allocation shall include the underlying data and methodology on which the allocation is based, and a statement as to how it furthers the objectives listed in subdivision (d) of Section 65584. It is the intent of the Legislature that the draft allocation should be distributed before the completion of the update of the applicable regional transportation plan. The draft allocation shall distribute to localities and subregions, if any, within the region the entire regional housing need determined pursuant to Section 65584.01 or within subregions, as applicable, the subregion’s entire share of the regional housing need determined pursuant to Section 65584.03.
+(a) At least two years before the scheduled revision required by Section 65588, each council of governments and delegate subregion, as applicable, shall distribute a draft allocation of regional housing needs to each local government in the region or subregion, where applicable, and the department, based on the methodology adopted pursuant to Section 65584.04, shall publish the draft allocation on its internet website. The council of governments may additionally distribute the draft allocation plan upon adoption of the final methodology reviewed and accepted by the department pursuant to paragraph (2) of subdivision (i) of Section 65584.04. The draft allocation shall include the underlying data and methodology on which the allocation is based, and a statement as to how it furthers the objectives listed in subdivision (d) of Section 65584. It is the intent of the Legislature that the draft allocation should be distributed before the completion of the update of the applicable regional transportation plan. The draft allocation shall distribute to localities and subregions, if any, within the region the entire regional housing need determined pursuant to Section 65584.01 or within subregions, as applicable, the subregion’s entire share of the regional housing need determined pursuant to Section 65584.03.
 
 (b) Within 30 days following receipt of the draft allocation, a local government within the region or the delegate subregion, as applicable, or the department may appeal to the council of governments or the delegate subregion for a revision of the share of the regional housing need proposed to be allocated to one or more local governments. Appeals shall be based upon comparable data available for all affected jurisdictions and accepted planning methodology, and supported by adequate documentation, and shall include a statement as to why the revision is necessary to further the intent of the objectives listed in subdivision (d) of Section 65584. An appeal pursuant to this subdivision shall be consistent with, and not to the detriment of, the development pattern in an applicable sustainable communities strategy developed pursuant to paragraph (2) of subdivision (b) of Section 65080. Appeals shall be limited to any of the following circumstances:
 
@@ -5768,7 +6002,7 @@ Notwithstanding the requirements of subdivision (m) of Section 65584.04, the res
 
 (f) In the proposed final allocation plan, the council of governments or delegate subregion, as applicable, shall adjust allocations to local governments based upon the results of the appeals process. If the adjustments total 7 percent or less of the regional housing need determined pursuant to Section 65584.01, or, as applicable, total 7 percent or less of the subregion’s share of the regional housing need as determined pursuant to Section 65584.03, then the council of governments or delegate subregion, as applicable, shall distribute the adjustments proportionally to all local governments. If the adjustments total more than 7 percent of the regional housing need, then the council of governments or delegate subregion, as applicable, shall develop a methodology to distribute the amount greater than the 7 percent to local governments. The total distribution of housing need shall not equal less than the regional housing need, as determined pursuant to Section 65584.01, nor shall the subregional distribution of housing need equal less than its share of the regional housing need as determined pursuant to Section 65584.03.
 
-(g) Within 45 days after the issuance of the proposed final allocation plan by the council of governments and each delegate subregion, as applicable, the council of governments shall hold a public hearing to adopt a final allocation plan. To the extent that the final allocation plan fully allocates the regional share of statewide housing need, as determined pursuant to Section 65584.01 and has taken into account all appeals, the council of governments shall have final authority to determine the distribution of the region’s existing and projected housing need as determined pursuant to Section 65584.01. The council of governments shall submit its final allocation plan to the department within three days of adoption. Within 15 days after the department’s receipt of the final allocation plan adopted by the council of governments, the department shall determine if the final allocation plan is consistent with the existing and projected housing need for the region, as determined pursuant to Section 65584.01. The department may revise the determination of the council of governments if necessary to obtain this consistency.
+(g) Within 45 days after the issuance of the proposed final allocation plan by the council of governments and each delegate subregion, as applicable, the council of governments shall hold a public hearing to adopt a final allocation plan. To the extent that the final allocation plan fully allocates the regional share of statewide housing need, as determined pursuant to Section 65584.01, and has taken into account all appeals, the council of governments shall have final authority to determine the distribution of the region’s existing and projected housing need as determined pursuant to Section 65584.01. The council of governments shall submit its final allocation plan to the department within three days of adoption. Within 15 days after the department’s receipt of the final allocation plan adopted by the council of governments, the department shall determine if the final allocation plan is consistent with the existing and projected housing need for the region, as determined pursuant to Section 65584.01. The department may revise the determination of the council of governments if necessary to obtain this consistency.
 
 (h) Any authority of the council of governments to review and revise the share of a city or county of the regional housing need under this section shall not constitute authority to revise, approve, or disapprove the manner in which the share of the city or county of the regional housing need is implemented through its housing program.
 
@@ -5776,7 +6010,9 @@ Notwithstanding the requirements of subdivision (m) of Section 65584.04, the res
 
 (j) The San Diego Association of Governments may follow the process in this section for the draft and final allocation plan for the sixth revision of the housing element notwithstanding such actions being carried out before the adoption of an updated regional transportation plan and sustainable communities strategy.
 
-*(Amended by Stats. 2024, Ch. 572, Sec. 1.5.   (AB 2597)   Effective January 1, 2025.)*
+(k) For the seventh housing element cycle, the changes to this section made by the act adding this subdivision shall not apply to councils of governments with a housing element revision due date during the calendar year 2027, 2028, or 2029.
+
+*(Amended by Stats. 2026, Ch. 798, Sec. 3.   (AB 2296)   Effective January 1, 2027.)*
 
 ##### § 65584.06.
 
@@ -5992,50 +6228,6 @@ A local government may, but is not required to, conduct a review or appeal regar
 
 *(Amended by Stats. 1998, Ch. 829, Sec. 32.   Effective January 1, 1999.)*
 
-##### § 65584.6.
-
-(a) The County of Napa may, during its current housing element planning period, identified in Section 65588, meet up to 15 percent of its existing share of the regional housing need for lower income households, as defined in Section 65584, by committing funds for the purpose of constructing affordable housing units, and constructing those units in one or more cities within the county, only after all of the following conditions are met:
-
-(1) An agreement has been executed between the county and the receiving city or cities, following a public hearing held by the county and the receiving city or cities to solicit public comments on the draft agreement. The agreement shall contain information sufficient to demonstrate that the county and city or cities have complied with the requirements of this section and shall also include the following:
-
-(A) A plan and schedule for timely construction of dwelling units.
-
-(B) Site identification by street address for the units to be developed.
-
-(C) A statement either that the sites upon which the units will be developed were identified in the receiving city’s housing element as potential sites for the development of housing for lower-income households, or that the units will be developed on previously unidentified sites.
-
-(D) The number and percentage of the county’s lower-income housing needs previously transferred, for the appropriate planning period, pursuant to this section.
-
-(2) The council of governments that assigned the county’s share receives and approves each proposed agreement to meet a portion of the county’s fair share housing allocation within one or more of the cities within the county after taking into consideration the criteria of subdivision (a) of Section 65584. If the council of governments fails to take action to approve or disapprove an agreement between the county and the receiving city or cities within 45 days following the receipt of the agreement, the agreement shall be deemed approved.
-
-(3) The city or cities in which the units are developed agree not to count the units towards their share of the region’s affordable housing need.
-
-(4) The county and the receiving city or cities, based on substantial evidence on the record, make the following findings:
-
-(A) Adequate sites with appropriate zoning exist in the receiving city or cities to accommodate the units to be developed pursuant to this section. The agreement shall demonstrate that the city or cities have identified sufficient vacant or underutilized or vacant and underutilized sites in their housing elements to meet their existing share of regional housing need, as allocated by the council of governments pursuant to subdivision (a) of Section 65584, in addition to the sites needed to construct the units pursuant to this section.
-
-(B) If needed, additional subsidy or financing for the construction of the units is available.
-
-(C) The receiving city or cities have housing elements that have been found by the Department of Housing and Community Development to be in compliance with this article.
-
-(5) If the sites upon which units are to be developed pursuant to this section were previously identified in the receiving city’s housing element as potential sites for the development of housing sufficient to accommodate the receiving city’s share of the lower income household need identified in its housing element, then the receiving city shall have amended its housing element to identify replacement sites by street address for housing for lower-income households. Additionally, the Department of Housing and Community Development shall have received and reviewed the amendment and found that the city’s housing element continues to comply with this article.
-
-(6) The county and receiving city or cities shall have completed, and provided to the department, the annual report required by subdivision (b) of Section 65400.
-
-(7) For a period of five years after a transfer occurs, the report required by subdivision (b) of Section 65400 shall include information on the status of transferred units, implementation of the terms and conditions of the transfer agreement, and information on any dwelling units actually constructed, including the number, type, location, and affordability requirements.
-
-(8) The receiving city demonstrates that it has met, in the current or previous housing element cycle, at least 20 percent of its share of the regional need for housing for very low-income households allocated to the city pursuant to Section 65584.
-
-(b) The credit that the county receives pursuant to this section shall not exceed 40 percent of the number of units that are affordable to lower income households and constructed and occupied during the same housing element cycle in unincorporated areas of the county. The county shall only receive the credit after the units have been constructed and occupied. Within 60 days of issuance of a certificate of occupancy for the units, the county shall inform the council of governments and the department in writing that a certificate of occupancy has been issued.
-
-(c) Concurrent with the review by the council of governments prescribed by this section, the Department of Housing and Community Development shall evaluate the agreement to determine whether the city or cities are in substantial compliance with this section. The department shall report the results of its evaluation to the county and city or cities for inclusion in their record of compliance with this section.
-
-(d) If at the end of the five-year period identified in subdivision (c) of Section 65583, any percentage of the regional share allocation has not been constructed as provided pursuant to subdivision (a), or, after consultation with the department, the council of governments determines that the requirements of paragraphs (5) and (7) of subdivision (a) have not been substantially complied with, the council of governments shall add the unbuilt units to Napa County’s regional share allocation for the planning period of the next periodic update of the housing element.
-
-(e) Napa County shall not meet a percentage of its share of the regional share pursuant to subdivision (a) on or after June 30, 2007, unless a later enacted statute, that is enacted before June 30, 2007, deletes or extends that date.
-
-*(Amended by Stats. 2000, Ch. 358, Sec. 1.   Effective January 1, 2001.)*
-
 ##### § 65585.
 
 (a) In the preparation of its housing element, each city and county shall consider the guidelines adopted by the department pursuant to Section 50459 of the Health and Safety Code. Those guidelines shall be advisory to each city or county in the preparation of its housing element.
@@ -6138,6 +6330,8 @@ A local government may, but is not required to, conduct a review or appeal regar
 
 (27) Article 11.5 (commencing with Section 65658).
 
+(28) Section 65913.13.
+
 (k) Commencing July 1, 2019, prior to the Attorney General bringing any suit for a violation of the provisions identified in subdivision (j) related to housing element compliance and seeking remedies available pursuant to this subdivision, the department shall offer the jurisdiction the opportunity for two meetings in person or via telephone to discuss the violation, and shall provide the jurisdiction written findings regarding the violation. This paragraph does not affect any action filed prior to the effective date of this section. The requirements set forth in this subdivision do not apply to any suits brought for a violation or violations of paragraphs (1) and (3) to (9), inclusive, of subdivision (j).
 
 (l) In any action or special proceeding brought by the Attorney General relating to housing element compliance pursuant to a notice or referral under subdivision (j), the Attorney General may request, upon a finding of the court that the housing element does not substantially comply with the requirements of this article pursuant to this section, that the court issue an order or judgment directing the jurisdiction to bring its housing element into substantial compliance with the requirements of this article. The court shall retain jurisdiction to ensure that its order or judgment is carried out. If a court determines that the housing element of the jurisdiction substantially complies with this article, it shall have the same force and effect, for purposes of eligibility for any financial assistance that requires a housing element in substantial compliance and for purposes of any incentives provided under Section 65589.9, as a determination by the department that the housing element substantially complies with this article.
@@ -6164,7 +6358,7 @@ A local government may, but is not required to, conduct a review or appeal regar
 
 (q) The amendments to this section made by the act adding this subdivision shall not be construed to limit the department’s ability to enforce programmatic requirements or remedies against cities, counties, and continuums of care pursuant to the Homeless Housing, Assistance, and Prevention program (Chapter 6 (commencing with Section 50216) and Chapter 6.5 (commencing with Section 50230) of Part 1 of Division 31 of the Health and Safety Code), the Encampment Resolution Funding program (Chapter 7 (commencing with Section 50250) of Part 1 of Division 31 of the Health and Safety Code), and the Family Homelessness Challenge Grants and Technical Assistance Program (Chapter 8 (commencing with Section 50255) of Part 1 of Division 31 of the Health and Safety Code).
 
-*(Amended by Stats. 2025, Ch. 493, Sec. 3.   (AB 507)   Effective January 1, 2026.)*
+*(Amended by Stats. 2026, Ch. 797, Sec. 1.   (AB 2074)   Effective January 1, 2027.)*
 
 ##### § 65585.01.
 
@@ -6278,9 +6472,9 @@ A housing element or amendment shall be considered to be in substantial complian
 
 (II) A local government within the jurisdiction of the San Diego Association of Governments shall adopt the sixth revision of the housing element on or before April 30, 2021, using the final housing allocation adopted by the San Diego Association of Governments on or before November 1, 2019, although such action will not be carried out concurrently with adoption of an updated regional transportation plan and sustainable communities strategy.
 
-(III) All local governments within the jurisdiction of the San Diego Association of Governments shall adopt the seventh revision of the housing element no later than 18 months after the San Diego Association of Governments adopts its first regional transportation plan update in 2029.
+(III) All local governments within the jurisdiction of the San Diego Association of Governments shall adopt the seventh revision of the housing element no later than 18 months after the association’s estimated adoption of its first regional transportation plan update in 2029.
 
-(IV) For the eighth and subsequent revisions, a local government within the jurisdiction of the San Diego Association of Governments shall be subject to the dates described in clause (i), in accordance with paragraph (4).
+(IV) For the eighth and subsequent revisions, a local government within the jurisdiction of the San Diego Association of Governments shall be subject to the dates described in clause (i) of subparagraph (A) of paragraph (3).
 
 (C) All local governments within the regional jurisdiction of a metropolitan planning organization or a regional transportation planning agency that has made an election pursuant to subparagraph (M) of paragraph (2) of subdivision (b) of Section 65080 by June 1, 2009, shall adopt the fifth revision of the housing element no later than 18 months after adoption of the first regional transportation plan update following the election.
 
@@ -6288,11 +6482,11 @@ A housing element or amendment shall be considered to be in substantial complian
 
 (3) Subsequent revisions of the housing element shall be due as follows:
 
-(A) (i) Except as otherwise provided in clause (ii), for local governments described in subparagraphs (A), (B), and (C) of paragraph (2), 18 months after adoption of every second regional transportation plan update, provided that the deadline for adoption is no more than eight years later than the deadline for adoption of the previous eight-year housing element, or as otherwise provided in law.
+(A) (i) Except as otherwise provided in clause (ii), for local governments described in subparagraphs (A), (B), and (C) of paragraph (2), 18 months after the estimated adoption date of every second regional transportation plan update, provided that the deadline for adoption is no more than eight years later than the deadline for adoption of the previous eight-year housing element, or as otherwise provided in law.
 
-(ii) Notwithstanding clause (i), for local governments described in subparagraphs (A) and (C) of paragraph (2) that are within the regional jurisdiction of the Southern California Association of Governments, except the County of Orange and all local governments within the County of Orange, the County of Riverside and all local governments within the County of Riverside, the County of San Bernardino and all local governments within the County of San Bernardino, and the County of Ventura and all local governments within the County of Ventura, for the seventh revision and subsequent revisions of the housing element, 24 months after adoption of every second regional transportation plan update, or as otherwise provided in law.
+(ii) Notwithstanding clause (i), for local governments described in subparagraphs (A) and (C) of paragraph (2) that are within the regional jurisdiction of the Southern California Association of Governments, except the County of Orange and all local governments within the County of Orange, the County of Riverside and all local governments within the County of Riverside, the County of San Bernardino and all local governments within the County of San Bernardino, and the County of Ventura and all local governments within the County of Ventura, for the seventh revision of the housing element, 24 months after the estimated adoption date of every second regional transportation plan update. For the eighth and subsequent revisions, a local government within the Southern California Association of Governments shall adopt the revised housing element no later than eight years after the deadline for adoption of the previous eight-year housing element, or as otherwise provided in law.
 
-(B) For all other local governments, at five-year intervals after the date specified in subparagraph (D) of paragraph (2).
+(B) For all other local governments, previously at five-year intervals for the seventh revision, June 30, 2032, for the eighth revision. For the ninth and subsequent revisions, these local governments shall be subject to the dates described in clause (i) of subparagraph (A).
 
 (C) If a metropolitan planning organization or a regional transportation planning agency subject to the five-year revision interval in subparagraph (B) makes an election pursuant to subparagraph (M) of paragraph (2) of subdivision (b) of Section 65080 after June 1, 2009, all local governments within the regional jurisdiction of that entity shall adopt the next housing element revision no later than 18 months after adoption of the first regional transportation plan update following the election. Subsequent revisions shall be due 18 months after adoption of every second regional transportation plan update, provided that the deadline for adoption is no more than eight years later than the deadline for adoption of the previous eight-year housing element.
 
@@ -6314,7 +6508,7 @@ A housing element or amendment shall be considered to be in substantial complian
 
 (iv) A jurisdiction that adopts a housing element more than one year after the statutory deadline described in subparagraph (A) or (C) of paragraph (3) shall not be found in substantial compliance with this article until it has completed the rezoning required by subparagraph (A) of paragraph (1) of subdivision (c) of Section 65583 and subdivision (c) of Section 65583.2.
 
-(5) The metropolitan planning organization or a regional transportation planning agency for a region that has an eight-year revision interval pursuant to paragraph (3) shall notify the department and the Department of Transportation in writing of the estimated adoption date for its next regional transportation plan update at least 12 months before the estimated adoption date. The Department of Transportation shall maintain and publish on its internet website a current schedule of the estimated regional transportation plan adoption dates. The department shall maintain and publish on its internet website a current schedule of the estimated and actual housing element due dates. Each council of governments shall publish on its internet website the estimated and actual housing element due dates, as published by the department, for the jurisdictions within its region and shall send notice of these dates to interested parties. For purposes of determining the existing and projected need for housing within a region pursuant to Sections 65584 to 65584.07, inclusive, the date of the next scheduled revision of the housing element shall be deemed to be the estimated adoption date of the regional transportation plan update described in the notice provided to the Department of Transportation plus 18 months, provided that date is no more than eight years later than the deadline for adoption of the previous eight-year housing element.
+(5) The metropolitan planning organization or a regional transportation planning agency for a region that has an eight-year revision interval pursuant to paragraph (3) shall notify the department and the Department of Transportation in writing of the estimated adoption date for its next regional transportation plan update at least 24 months before the estimated adoption date. The Department of Transportation shall maintain and publish on its internet website a current schedule of the estimated regional transportation plan adoption dates. The department shall maintain and publish on its internet website a current schedule of the estimated and actual housing element due dates. Each council of governments shall publish on its internet website the estimated and actual housing element due dates, as published by the department, for the jurisdictions within its region and shall send notice of these dates to interested parties. For purposes of determining the existing and projected need for housing within a region pursuant to Sections 65584 to 65584.07, inclusive, the date of the next scheduled revision of the housing element shall be deemed to be the estimated adoption date of the regional transportation plan update described in the notice provided to the Department of Transportation plus 18 months, provided that date is no more than eight years later than the deadline for adoption of the previous eight-year housing element.
 
 (6) The new projection period shall begin on the date of December 31 or June 30 that most closely precedes the end of the previous projection period.
 
@@ -6326,7 +6520,7 @@ A housing element or amendment shall be considered to be in substantial complian
 
 (g) For purposes of this section, “regional transportation plan update” shall mean a regional transportation plan adopted to satisfy the requirements of subdivision (d) of Section 65080.
 
-*(Amended by Stats. 2025, Ch. 67, Sec. 104.   (AB 1170)   Effective January 1, 2026.)*
+*(Amended by Stats. 2026, Ch. 798, Sec. 4.   (AB 2296)   Effective January 1, 2027.)*
 
 ##### § 65589.
 
@@ -6466,9 +6660,9 @@ In any action filed on or after January 1, 1991, taken to challenge the validity
 
 (6) On the date an application for the housing development project or emergency shelter was deemed complete, the jurisdiction did not have an adopted revised housing element that was in substantial compliance with this article and the housing development project is not a builder’s remedy project.
 
-(e) Nothing in this section shall be construed to relieve the local agency from complying with the congestion management program required by Chapter 2.6 (commencing with Section 65088) of Division 1 of Title 7 or the California Coastal Act of 1976 (Division 20 (commencing with Section 30000) of the Public Resources Code). Neither shall anything in this section be construed to relieve the local agency from making one or more of the findings required pursuant to Section 21081 of the Public Resources Code or otherwise complying with the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code).
+(e) Nothing in this section shall be construed to relieve the local agency from complying with the congestion management program required by Chapter 2.6 (commencing with Section 65088) or the California Coastal Act of 1976 (Division 20 (commencing with Section 30000) of the Public Resources Code). Neither shall anything in this section be construed to relieve the local agency from making one or more of the findings required pursuant to Section 21081 of the Public Resources Code or otherwise complying with the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code).
 
-(f) (1) Except as provided in paragraphs (6) and (8) of this subdivision, and subdivision (o), nothing in this section shall be construed to prohibit a local agency from requiring the housing development project to comply with objective, quantifiable, written development standards, conditions, and policies appropriate to, and consistent with, meeting the jurisdiction’s share of the regional housing need pursuant to Section 65584. However, the development standards, conditions, and policies shall be applied to facilitate and accommodate development at the density permitted on the site and proposed by the development. Nothing in this section shall limit a project’s eligibility for a density bonus, incentive, or concession, or waiver or reduction of development standards and parking ratios, pursuant to Section 65915.
+(f) (1) Except as provided in paragraphs (6) and (8), and subdivision (o), nothing in this section shall be construed to prohibit a local agency from requiring the housing development project to comply with objective, quantifiable, written development standards, conditions, and policies appropriate to, and consistent with, meeting the jurisdiction’s share of the regional housing need pursuant to Section 65584. However, the development standards, conditions, and policies shall be applied to facilitate and accommodate development at the density permitted on the site and proposed by the development. Nothing in this section shall limit a project’s eligibility for a density bonus, incentive, or concession, or waiver or reduction of development standards and parking ratios, pursuant to Section 65915.
 
 (2) Except as provided in subdivision (o), nothing in this section shall be construed to prohibit a local agency from requiring an emergency shelter project to comply with objective, quantifiable, written development standards, conditions, and policies that are consistent with paragraph (4) of subdivision (a) of Section 65583 and appropriate to, and consistent with, meeting the jurisdiction’s need for emergency shelter, as identified pursuant to paragraph (7) of subdivision (a) of Section 65583. However, the development standards, conditions, and policies shall be applied by the local agency to facilitate and accommodate the development of the emergency shelter project.
 
@@ -6496,9 +6690,9 @@ In any action filed on or after January 1, 1991, taken to challenge the validity
 
 (iii) A local agency shall grant any density bonus pursuant to Section 65915 based on the number of units proposed and allowable pursuant to subparagraph (C) of paragraph (11) of subdivision (h).
 
-(iv) A project that dedicates units to extremely low-income households pursuant to subclause (I) of clause (i) of subparagraph (C) of paragraph (3) of subdivision (h) shall be eligible for the same density bonus, incentives or concessions, and waivers or reductions of development standards as provided to a housing development project that dedicates three percentage points more units to very low income households pursuant to paragraph (2) of subdivision (f) of Section 65915.
+(iv) A project that dedicates units to extremely low income households pursuant to subclause (I) of clause (i) of subparagraph (C) of paragraph (3) of subdivision (h) shall be eligible for the same density bonus, incentives or concessions, and waivers or reductions of development standards as provided to a housing development project that dedicates three percentage points more units to very low income households pursuant to paragraph (2) of subdivision (f) of Section 65915.
 
-(v) All units dedicated to extremely low-income, very low income, low-income, and moderate-income households pursuant to paragraph (11) of subdivision (h) shall be counted as affordable units in determining whether the applicant qualifies for a density bonus pursuant to Section 65915.
+(v) All units dedicated to extremely low income, very low income, low-income, and moderate-income households pursuant to paragraph (11) of subdivision (h) shall be counted as affordable units in determining whether the applicant qualifies for a density bonus pursuant to Section 65915.
 
 (D) (i) The project shall not be required to apply for, or receive approval of, a general plan amendment, specific plan amendment, rezoning, or other legislative approval.
 
@@ -6552,7 +6746,7 @@ In any action filed on or after January 1, 1991, taken to challenge the validity
 
 (ib) (Ia) Notwithstanding sub-subclause (ia), if a mixed-use project as defined in this paragraph includes a hotel, motel, bed and breakfast inn, or other transient lodging, the portion of the mixed-use project which does not include a hotel, motel, bed and breakfast inn, or other transient lodging shall be considered a housing development project.
 
-(Ib) The local agency may separately approve the portion of the project that includes a hotel, motel, bed and breakfast inn, or other transient lodging, which shall not be eligible for any benefits conferred on a housing development project by state law, including, but not limited to those available to a development under Section 65913.4.
+(Ib) The local agency may separately approve the portion of the project that includes a hotel, motel, bed and breakfast inn, or other transient lodging, which shall not be eligible for any benefits conferred on a housing development project by state law, including, but not limited to, those available to a development under Section 65913.4.
 
 (ic) For purposes of this subclause, the term “other transient lodging” does not include either of the following:
 
@@ -6586,13 +6780,13 @@ In any action filed on or after January 1, 1991, taken to challenge the validity
 
 (C) (i) “Housing for mixed-income households” means any of the following:
 
-(I) A housing development project in which at least 7 percent of the total units, as defined in subparagraph (A) of paragraph (8) of subdivision (o) of Section 65915, are dedicated to extremely low income households, as defined in Section 50106 of the Health and Safety Code.
+(I) A housing development project in which at least 7 percent of the total units, as defined in subparagraph (A) of paragraph (9) of subdivision (o) of Section 65915, are dedicated to extremely low income households, as defined in Section 50106 of the Health and Safety Code.
 
-(II) A housing development project in which at least 10 percent of the total units, as defined in subparagraph (A) of paragraph (8) of subdivision (o) of Section 65915, are dedicated to very low income households, as defined in Section 50105 of the Health and Safety Code.
+(II) A housing development project in which at least 10 percent of the total units, as defined in subparagraph (A) of paragraph (9) of subdivision (o) of Section 65915, are dedicated to very low income households, as defined in Section 50105 of the Health and Safety Code.
 
-(III) A housing development project in which at least 13 percent of the total units, as defined in subparagraph (A) of paragraph (8) of subdivision (o) of Section 65915, are dedicated to lower income households, as defined in Section 50079.5 of the Health and Safety Code.
+(III) A housing development project in which at least 13 percent of the total units, as defined in subparagraph (A) of paragraph (9) of subdivision (o) of Section 65915, are dedicated to lower income households, as defined in Section 50079.5 of the Health and Safety Code.
 
-(IV) A housing development project in which there are 10 or fewer total units, as defined in subparagraph (A) of paragraph (8) of subdivision (o) of Section 65915, that is on a site that is smaller than one acre, and that is proposed for development at a minimum density of 10 units per acre.
+(IV) A housing development project in which there are 10 or fewer total units, as defined in subparagraph (A) of paragraph (9) of subdivision (o) of Section 65915, that is on a site that is smaller than one acre, and that is proposed for development at a minimum density of 10 units per acre.
 
 (ii) All units dedicated to extremely low income, very low income, and low-income households pursuant to clause (i) shall meet both of the following:
 
@@ -6610,9 +6804,9 @@ In any action filed on or after January 1, 1991, taken to challenge the validity
 
 (A) Votes or takes final administrative action on a proposed housing development project application and the application is disapproved, including any required land use approvals or entitlements necessary for the issuance of a building permit.
 
-(B) Fails to comply with the time periods specified in subdivision (a) of Section 65950. An extension of time pursuant to Article 5 (commencing with Section 65950) shall be deemed to be an extension of time pursuant to this paragraph.
+(B) Fails to comply with the time periods specified in subdivision (a) of Section 65950. An extension of time pursuant to Article 5 (commencing with Section 65950) of Chapter 4.5 shall be deemed to be an extension of time pursuant to this paragraph.
 
-(C) Fails to meet the time limits specified in Section 65913.3.
+(C) Fails to comply with subdivisions (b) to (e), inclusive, of Section 65913.3.
 
 (D) Fails to meet the time limit specified in Section 17970.3 of the Health and Safety Code.
 
@@ -6648,7 +6842,7 @@ In any action filed on or after January 1, 1991, taken to challenge the validity
 
 (H) Violates subparagraph (D) or (E) of paragraph (6) of subdivision (f).
 
-(I) Makes a written determination that a preliminary application described in subdivision (a) of Section 65941.1 has expired or that the applicant has otherwise lost its vested rights under the preliminary application for any reason other than those described in subdivisions(d) and (e) of Section 65941.1.
+(I) Makes a written determination that a preliminary application described in subdivision (a) of Section 65941.1 has expired or that the applicant has otherwise lost its vested rights under the preliminary application for any reason other than those described in subdivisions (d) and (e) of Section 65941.1.
 
 (J) (i) Fails to make a determination of whether the project is exempt from the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code), or commits an abuse of discretion, as defined in subdivision (b) of Section 65589.5.1 if all of the conditions in Section 65589.5.1 are satisfied.
 
@@ -6756,7 +6950,15 @@ In any action filed on or after January 1, 1991, taken to challenge the validity
 
 (l) If the court finds that the local agency (1) acted in bad faith when it violated this section and (2) failed to carry out the court’s order or judgment within the time period prescribed by the court, the court, in addition to any other remedies provided by this section, shall multiply the fine determined pursuant to subparagraph (B) of paragraph (1) of subdivision (k) by a factor of five. If a court has previously found that the local agency violated this section within the same planning period, the court shall multiply the fines by an additional factor for each previous violation. For purposes of this section, “bad faith” includes, but is not limited to, an action or inaction that is frivolous, pretextual, intended to cause unnecessary delay, or entirely without merit.
 
-(m) (1) Any action brought to enforce the provisions of this section shall be brought pursuant to Section 1094.5 of the Code of Civil Procedure, and the local agency shall prepare and certify the record of proceedings in accordance with subdivision (c) of Section 1094.6 of the Code of Civil Procedure no later than 30 days after the petition is served, provided that the cost of preparation of the record shall be borne by the local agency, unless the petitioner elects to prepare the record as provided in subdivision (n) of this section. A petition to enforce the provisions of this section shall be filed and served no later than 90 days from the later of (1) the effective date of a decision of the local agency imposing conditions on, disapproving, or any other final action on a housing development project or (2) the expiration of the time periods specified in subparagraph (B) of paragraph (5) of subdivision (h). Upon entry of the trial court’s order, a party may, in order to obtain appellate review of the order, file a petition within 20 days after service upon it of a written notice of the entry of the order, or within such further time not exceeding an additional 20 days as the trial court may for good cause allow, or may appeal the judgment or order of the trial court under Section 904.1 of the Code of Civil Procedure. If the local agency appeals the judgment of the trial court, the local agency shall post a bond, in an amount to be determined by the court, to the benefit of the plaintiff if the plaintiff is the project applicant.
+(m) (1) (A) Any action brought to enforce the provisions of this section shall be brought pursuant to Section 1094.5 of the Code of Civil Procedure, and the local agency shall prepare and certify the record of proceedings in accordance with subdivision (c) of Section 1094.6 of the Code of Civil Procedure no later than 30 days after the petition is served, provided that the cost of preparation of the record shall be borne by the local agency, unless the petitioner elects to prepare the record as provided in subdivision (n) of this section.
+
+(B) A petition to enforce the provisions of this section shall be filed and served no later than 90 days from the later of either of the following:
+
+(i) The effective date of a decision of the local agency imposing conditions on, disapproving, or any other final action on a housing development.
+
+(ii) The expiration of the time periods specified in subparagraphs (B) to (D), inclusive, of paragraph (6) of subdivision (h).
+
+(C) Upon entry of the trial court’s order, a party may, in order to obtain appellate review of the order, file a petition within 20 days after service upon it of a written notice of the entry of the order, or within such further time not exceeding an additional 20 days as the trial court may for good cause allow, or may appeal the judgment or order of the trial court under Section 904.1 of the Code of Civil Procedure. If the local agency appeals the judgment of the trial court, the local agency shall post a bond, in an amount to be determined by the court, to the benefit of the plaintiff if the plaintiff is the project applicant.
 
 (2) (A) A disapproval within the meaning of subparagraph (J) of paragraph (6) of subdivision (h) shall be final for purposes of this subdivision, if the local agency did not make a lawful determination within the time period set forth in paragraph (5) of subdivision (a) of Section 65589.5.1 after the applicant’s timely written notice.
 
@@ -6766,7 +6968,7 @@ In any action filed on or after January 1, 1991, taken to challenge the validity
 
 (B) This paragraph shall become inoperative on January 1, 2031.
 
-(n) In any action, the record of the proceedings before the local agency shall be filed as expeditiously as possible and, notwithstanding Section 1094.6 of the Code of Civil Procedure or subdivision (m) of this section, all or part of the record may be prepared (1) by the petitioner with the petition or petitioner’s points and authorities, (2) by the respondent with respondent’s points and authorities, (3) after payment of costs by the petitioner, or (4) as otherwise directed by the court. If the expense of preparing the record has been borne by the petitioner and the petitioner is the prevailing party, the expense shall be taxable as costs.
+(n) In any action, the record of the proceedings before the local agency shall be filed as expeditiously as possible and, notwithstanding Section 1094.6 of the Code of Civil Procedure or subdivision (m), all or part of the record may be prepared (1) by the petitioner with the petition or petitioner’s points and authorities, (2) by the respondent with respondent’s points and authorities, (3) after payment of costs by the petitioner, or (4) as otherwise directed by the court. If the expense of preparing the record has been borne by the petitioner and the petitioner is the prevailing party, the expense shall be taxable as costs.
 
 (o) (1) Subject to paragraphs (2), (6), and (7), and subdivision (d) of Section 65941.1, a housing development project shall be subject only to the ordinances, policies, and standards adopted and in effect when a preliminary application including all of the information required by subdivision (a) of Section 65941.1 was submitted.
 
@@ -6812,7 +7014,7 @@ In any action filed on or after January 1, 1991, taken to challenge the validity
 
 (r) The provisions of this section are severable. If any provision of this section or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.
 
-*(Amended by Stats. 2025, Ch. 789, Sec. 1.5.   (SB 838)   Effective January 1, 2026.   Inoperative January 1, 2031, pursuant to Sec. 1 of Stats. 2023, Ch. 768.)*
+*(Amended by Stats. 2026, Ch. 780, Sec. 1.5.   (AB 1621)   Effective January 1, 2027.   Inoperative January 1, 2031, pursuant to Sec. 1 of Stats. 2023, Ch. 768.)*
 
 ##### § 65589.5.1.
 
@@ -8480,6 +8682,28 @@ The procedures and remedies set forth in this article shall not be construed to 
 
 *(Added by Stats. 1984, Ch. 1039, Sec. 11.)*
 
+#### ARTICLE 15. Regional Use of Standardized Spatial Planning Documents [65770 - 65770]
+
+##### § 65770.
+
+(a) State, regional, and local governments may consider use of the standardized spatial planning datasets published by the Office of Land Use and Climate Innovation pursuant to Section 65040.18 in the development and production of land use and infrastructure plans, including, but not limited to:
+
+(1) General plans pursuant to Section 65300.
+
+(2) Regional transportation plans and sustainable communities strategies prepared pursuant to Section 65080.
+
+(3) Regional housing needs allocations processes pursuant to Section 65584.
+
+(4) Climate action plans.
+
+(b) In addition to subdivision (a), nothing in this section or in Section 65040.18 shall restrict agencies from using more precise or current data that are available at the regional or local level, including data developed through natural community conservation plans or other regional conservation initiatives, to inform and refine planning processes or decisions.
+
+(c) Nothing in this section or in Section 65040.18 creates new regulatory requirements, regulates land use or zoning, establishes land use designations, or preempts the local land use authority of cities and counties.
+
+(d) The Office of Land Use and Climate Innovation shall provide technical assistance for use of data pursuant to this section upon request.
+
+*(Added by Stats. 2026, Ch. 1039, Sec. 3.   (SB 1423)   Effective January 1, 2027.)*
+
 ### CHAPTER 4. Zoning Regulations [65800 - 65912]
 
 #### ARTICLE 1. General Provisions [65800 - 65804]
@@ -8600,6 +8824,18 @@ The legislative body of any county or city may, pursuant to this chapter, adopt 
 
 *(Added by Stats. 2022, Ch. 635, Sec. 1.   (AB 916)   Effective January 1, 2023.)*
 
+##### § 65850.05.
+
+(a) For purposes of this section, “detention facility” means any structure, whether temporary or permanent, operated by a private entity on behalf of a governmental entity for the temporary holding of persons charged with a criminal offense or detained for civil or administrative purposes.
+
+(b) Notwithstanding any other law, a city or county shall not approve either of the following:
+
+(1) A new land use in a manner that authorizes construction of a detention facility.
+
+(2) A change of use that permits use of an existing building as a detention facility.
+
+*(Added by Stats. 2026, Ch. 758, Sec. 2.   (SB 1367)   Effective January 1, 2027.)*
+
 ##### § 65850.1.
 
 (a) The legislative body of any city or county may adopt an ordinance or other regulation governing the issuance of permits to engage in the use of property for occasional commercial filming on location. This section shall not limit the discretion of a city or county to limit, condition, or deny the use of property for occasional commercial filming on location to protect the public health, safety, or welfare.
@@ -8641,6 +8877,142 @@ The legislative body of any county or city may, pursuant to this chapter, adopt 
 (i) This section does not apply to applications solely for residential construction.
 
 *(Amended by Stats. 2021, Ch. 115, Sec. 23.   (AB 148)   Effective July 22, 2021.)*
+
+##### § 65850.21.
+
+(a) Unless all of the following conditions are satisfied, a city or county, or city and county, shall not approve a building permit for a new reactive chemical storage facility with the potential for an explosion, including, but not limited to, due to thermal runaway reaction, that may cause injury or death to any person outside the proposed facility’s property boundary:
+
+(1) The proposed facility has a backup cooling system for the reactive chemical storage or other contingency system approved by the unified program agency.
+
+(2) The application for the building permit demonstrates that the proposed facility is not adjacent to a home.
+
+(3) The city council or county board of supervisors provides the public with notice and the opportunity to comment on the proposed facility.
+
+(b) A city, county, or city and county shall include in the next revision of its emergency operations plan or equivalent document a specific designation for which emergency response department will serve as the lead agency for responding to hazardous materials incidents.
+
+(c) If a city or county, or city and county, approves a building permit pursuant to subdivision (a), the city or county, or city and county, shall notify the Office of Emergency Services and the Office of Environmental Health Hazard Assessment.
+
+(d) Neither of the following are eligible for the advanced manufacturing exemption from the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code) under paragraph (4) of subdivision (a) of Section 21080.69 of the Public Resources Code:
+
+(1) The approval of a building permit for a new reactive chemical storage facility subject to regulation under Article 2 (commencing with Section 25531) of Chapter 6.95 of Division 20 of the Health and Safety Code in which methyl methacrylate will be present at or above the state threshold quantity adopted by the California Environmental Protection Agency.
+
+(2) The approval of a building permit for the significant expansion or significant modification of an existing reactive chemical storage facility subject to regulation under Article 2 (commencing with Section 25531) of Chapter 6.95 of Division 20 of the Health and Safety Code in which methyl methacrylate is or will be present at or above the state threshold quantity adopted by the California Environmental Protection Agency.
+
+(e) The Office of Environmental Health Hazard Assessment shall consider a facility described in subdivision (a) as a factor for purposes of Section 39711 of the Health and Safety Code.
+
+(f) For purposes of this section, the following shall apply:
+
+(1) “Explosion” shall be construed in accordance with its common and everyday meaning.
+
+(2) “Reactive chemical storage facility” means a stationary source, as defined in Section 25532 of the Health and Safety Code, that has a process involving a reactive substance, except for facilities exempt from local building ordinances pursuant to subdivision (d) of Section 53091.
+
+*(Added by Stats. 2026, Ch. 658, Sec. 1.   (SB 883)   Effective January 1, 2027.)*
+
+##### § 65850.22.
+
+(a) For purposes of this section, both of the following definitions apply:
+
+(1) “Cold storage facility” means a place that meets all of the following conditions:
+
+(A) The facility is not less than 20,000 square feet and not less than 20,000 square feet of floor space is artificially refrigerated to a temperature of 45 degrees Fahrenheit or below.
+
+(B) The facility participates in the accidental release prevention program, as described in Section 25533 of the Health and Safety Code, at Program Level 1, 2, or 3.
+
+(C) The facility is located within the geographic boundaries of the Boyle Heights Community Plan, as effective August 20, 2026.
+
+(2) “Contingency fund” includes any of the following that does not exceed a total value of twenty million dollars ($20,000,000):
+
+(A) A dedicated account managed by a city, county, or city and county to be used for the purposes described in subdivision (d) under the conditions described in subdivision (c). A city, county, or city and county may impose a fee or charge on the development or operation of a cold storage facility to place into the account.
+
+(B) A dedicated account managed by the owner of the cold storage facility to include an amount required by the city, county, or city and county for the purposes described in subdivision (d) under the conditions described in subdivision (c).
+
+(C) A surety bond.
+
+(D) An insurance policy that provides coverage for the uses described in subdivision (d) under the conditions described in subdivision (c).
+
+(b) (1) A city, county, or city and county shall not approve a building permit for a cold storage facility unless the owner of the cold storage facility, or the lessee or operator of the cold storage facility pursuant to paragraph (3), establishes and maintains a contingency fund for the purposes described in subdivision (d).
+
+(2) An owner of a cold storage facility shall provide evidence of the contingency fund at the discretion of the city, county, or city and county to substantiate the existence or maintenance of the contingency fund.
+
+(3) An owner of the cold storage facility may require the lessee or operator of the cold storage facility to establish and maintain the contingency fund.
+
+(c) The contingency fund shall only be used if both of the following conditions exist:
+
+(1) The President of the United States or the Governor declares a state of emergency, or a local official, board, or other governing body vested with authority to proclaim a local emergency in a city, county, or city and county declares a local emergency, directing an agency to protect the health, safety, and welfare of residents or property.
+
+(2) Either of the following occurs:
+
+(A) The department or the local jurisdiction publishes a formal notification of a health advisory or health alert and, as supported by evidence in the health advisory or health alert, either the cold storage facility is the subject of the health advisory or health alert or the cold storage facility has caused the conditions that created the health advisory or health alert.
+
+(B) The department or the local jurisdiction issues the owner of, and, if applicable, the operator or lessee of, the cold storage facility an official inspection report that includes a violation or citation that was unresolved or outstanding and caused the conditions for the state of emergency or local emergency described in paragraph (1) or a health advisory or health alert.
+
+(d) Upon the conditions in subdivision (c) being satisfied, the contingency fund shall be used to provide support during the declared state of emergency or local emergency for affected communities. The uses shall include all of the following:
+
+(1) Food assistance.
+
+(2) Housing assistance, rental assistance, and housing relocation assistance.
+
+(3) Air quality monitoring by the relevant local air pollution control district or air quality management district.
+
+(4) Vector control.
+
+(5) Health care to address adverse health outcomes related to the state of emergency, local emergency, health advisory, or health alert described in subdivision (c).
+
+(e) This section shall remain in effect only until July 1, 2028, and as of that date is repealed.
+
+*(Added by Stats. 2026, Ch. 493, Sec. 2.   (AB 817)   Effective January 1, 2027.   Repealed as of July 1, 2028, by its own provisions.   See later operative version added by Sec. 3 of Stats. 2026, Ch. 493.)*
+
+##### § 65850.22.
+
+(a) For purposes of this section, both of the following definitions apply:
+
+(1) “Cold storage facility” means a place that meets both of the following conditions:
+
+(A) The facility is not less than 20,000 square feet and not less than 20,000 square feet of floor space is artificially refrigerated to a temperature of 45 degrees Fahrenheit or below.
+
+(B) The facility participates in the accidental release prevention program, as described in Section 25533 of the Health and Safety Code, at Program Level 1, 2, or 3.
+
+(2) “Contingency fund” includes any of the following that does not exceed a total value of twenty million dollars ($20,000,000):
+
+(A) A dedicated account managed by a city, county, or city and county to be used for the purposes described in subdivision (d) under the conditions described in subdivision (c). A city, county, or city and county may impose a fee or charge on the development or operation of a cold storage facility to place into the account.
+
+(B) A dedicated account managed by the owner of the cold storage facility to include an amount required by the city, county, or city and county for the purposes described in subdivision (d) under the conditions described in subdivision (c).
+
+(C) A surety bond.
+
+(D) An insurance policy that provides coverage for the uses described in subdivision (d) under the conditions described in subdivision (c).
+
+(b) (1) A city, county, or city and county shall not approve a building permit for a cold storage facility unless the owner of the cold storage facility, or the lessee or operator of the cold storage facility pursuant to paragraph (3), establishes and maintains a contingency fund for the purposes described in subdivision (d).
+
+(2) An owner of a cold storage facility shall provide evidence of the contingency fund at the discretion of the city, county, or city and county to substantiate the existence or maintenance of the contingency fund.
+
+(3) An owner of the cold storage facility may require the lessee or operator of the cold storage facility to establish and maintain the contingency fund.
+
+(c) The contingency fund shall only be used if both of the following conditions exist:
+
+(1) The President of the United States or the Governor declares a state of emergency, or a local official, board, or other governing body vested with authority to proclaim a local emergency in a city, county, or city and county declares a local emergency, directing an agency to protect the health, safety, and welfare of residents or property.
+
+(2) Either of the following occurs:
+
+(A) The department or the local jurisdiction publishes a formal notification of a health advisory or health alert and, as supported by evidence in the health advisory or health alert, either the cold storage facility is the subject of the health advisory or health alert or the cold storage facility has caused the conditions that created the health advisory or health alert.
+
+(B) The department or the local jurisdiction issues the owner of, and, if applicable, the operator or lessee of, the cold storage facility an official inspection report that includes a violation or citation that was unresolved or outstanding and caused the conditions for the state of emergency or local emergency described in paragraph (1) or a health advisory or health alert.
+
+(d) Upon the conditions in subdivision (c) being satisfied, the contingency fund shall be used to provide support during the declared state of emergency or local emergency for affected communities. The uses shall include all of the following:
+
+(1) Food assistance.
+
+(2) Housing assistance, rental assistance, and housing relocation assistance.
+
+(3) Air quality monitoring by the relevant local air pollution control district or air quality management district.
+
+(4) Vector control.
+
+(5) Health care to address adverse health outcomes related to the state of emergency, local emergency, health advisory, or health alert described in subdivision (c).
+
+(e) This section shall become operative on July 1, 2028.
+
+*(Repealed (in Sec. 2) and added by Stats. 2026, Ch. 493, Sec. 3.   (AB 817)   Effective January 1, 2027.   Operative July 1, 2028, by its own provisions.)*
 
 ##### § 65850.3.
 
@@ -8834,13 +9206,13 @@ It is the intent of the Legislature in adding this section to the Government Cod
 
 (4) It is the intent of the Legislature that local agencies comply not only with the language of this section, but also the legislative intent to encourage the installation of electric vehicle charging stations and hydrogen-fueling stations by removing obstacles to, and minimizing costs of, permitting for charging and hydrogen-fueling stations so long as the action does not supersede the building official’s authority to identify and address higher priority life-safety situations.
 
-(b) (1) A city, county, or city and county shall administratively approve an application to install electric vehicle charging stations through the issuance of a building permit or similar nondiscretionary permit.
+(b) (1) A city, county, or city and county shall administratively approve an application to install electric vehicle charging stations through the issuance of a building permit or similar nondiscretionary permit, including, but not limited to, an electric vehicle charging station with a canopy or onsite energy storage systems sized to support charging.
 
 (2) A city, county, or city and county shall administratively approve an application to install hydrogen-fueling stations through the issuance of a building permit or similar nondiscretionary permit. This paragraph shall only apply to an application to install hydrogen-fueling stations on a parcel that satisfies either of the following:
 
 (A) It is zoned for industrial or commercial development and does not contain any residential units.
 
-(B) It was previously developed with service station. For purposes of this subparagraph, “service station” means any establishment which offers for sale or sells gasoline or other motor vehicle fuel to the public.
+(B) It was previously developed with a service station. For purposes of this subparagraph, “service station” means any establishment which offers for sale or sells gasoline or other motor vehicle fuel to the public.
 
 (3) Review of an application to install an electric vehicle charging station or hydrogen-fueling station shall be limited to the building official’s review of whether it meets all health and safety requirements of local, state, and federal law. The requirements of local law shall be limited to those standards and regulations necessary to ensure that the electric vehicle charging station or hydrogen-fueling station will not have a specific, adverse impact upon the public health or safety. However, if the building official of the city, county, or city and county makes a finding, based on substantial evidence, that the electric vehicle charging station or hydrogen-fueling station could have a specific, adverse impact upon the public health or safety, the city, county, or city and county may require the applicant to apply for a use permit.
 
@@ -8852,7 +9224,7 @@ It is the intent of the Legislature in adding this section to the Government Cod
 
 (f) (1) An electric vehicle charging station or hydrogen-fueling station shall meet applicable health and safety standards and requirements imposed by state and local permitting authorities.
 
-(2) An electric vehicle charging station shall meet all applicable safety and performance standards established by the California Electrical Code, the Society of Automotive Engineers, the National Electrical Manufacturers Association, and accredited testing laboratories such as Underwriters Laboratories and, where applicable, rules of the Public Utilities Commission regarding safety and reliability, or rules of the Department of Food and Agriculture regarding safety, reliability, weights, and measures.
+(2) Any electric vehicle supply equipment installed at an electric vehicle charging station shall meet all applicable safety and performance standards established by the California Electrical Code, the Society of Automotive Engineers, the National Electrical Manufacturers Association, and accredited testing laboratories such as Underwriters Laboratories and, where applicable, rules of the Public Utilities Commission regarding safety and reliability, or rules of the Department of Food and Agriculture regarding safety, reliability, weights, and measures.
 
 (3) A hydrogen-fueling station shall meet all of the following, as applicable:
 
@@ -8862,9 +9234,11 @@ It is the intent of the Legislature in adding this section to the Government Cod
 
 (C) Guidance established by the Governor’s Office of Business and Economic Development, as outlined in the Hydrogen Station Permitting Guidebook.
 
-(g) (1) (A) On or before September 30, 2016, every city, county, or city and county with a population of 200,000 or more residents, and, on or before September 30, 2017, every city, county, or city and county with a population of less than 200,000 residents, shall, in consultation with the local fire department or district and the utility director, if the city, county, or city and county operates a utility, adopt an ordinance, consistent with the goals and intent of this section, that creates an expedited, streamlined permitting process for electric vehicle charging stations. In developing an expedited permitting process, the city, county, or city and county shall adopt a checklist of all requirements with which electric vehicle charging stations shall comply to be eligible for expedited review.
+(g) (1) (A) On or before September 30, 2016, every city, county, or city and county with a population of 200,000 or more residents, and, on or before September 30, 2017, every city, county, or city and county with a population of less than 200,000 residents, shall, in consultation with the local fire department or district and the utility director, if the city, county, or city and county operates a utility, adopt an ordinance, consistent with the goals and intent of this section, that creates an expedited, streamlined permitting process for electric vehicle charging stations, including any supporting infrastructure necessary for or accessory to the operation of the station. That supporting infrastructure includes, but is not limited to, any paving, concrete pad, utility trench, canopy, or onsite energy storage system sized to support electric vehicle charging. In developing an expedited permitting process, the city, county, or city and county shall adopt or amend a checklist of all requirements with which electric vehicle charging stations shall comply to be eligible for expedited review.
 
 (B) On or before September 30, 2025, every city, county, or city and county with a population of 250,000 or more residents, and, on or before September 30, 2028, every city, county, or city and county with a population of fewer than 250,000 residents, shall, in consultation with the local fire department or district and the utility director, if the city, county, or city and county operates a utility, adopt an ordinance, consistent with the goals and intent of this section, that creates an expedited, streamlined permitting process for hydrogen-fueling stations that meet the requirements of paragraph (2) of subdivision (b). In developing an expedited permitting process, the city, county, or city and county shall adopt a checklist of all requirements with which hydrogen-fueling stations shall comply to be eligible for expedited review.
+
+(C) Amendments to ordinances and checklists to implement the amendments to this section made by the act that added this subparagraph shall be completed no later than December 31, 2027.
 
 (2) An application that satisfies the information requirements in either checklist adopted pursuant to paragraph (1), as determined by the city, county, or city and county, shall be deemed complete. Upon confirmation by the city, county, or city and county of the application and supporting documents being complete and meeting the requirements of the checklist, and consistent with the ordinance, a city, county, or city and county shall, consistent with subdivision (b), approve the application and issue all required permits or authorizations. However, the city, county, or city and county may establish a process to prioritize competing applications for expedited permits. Upon receipt of an incomplete application, a city, county, or city and county shall issue a written correction notice detailing all deficiencies in the application and any additional information required to be eligible for expedited permit issuance. An application submitted to a city, county, or city and county that owns and operates an electric utility shall demonstrate compliance with the utility’s interconnection policies prior to approval.
 
@@ -8872,11 +9246,21 @@ It is the intent of the Legislature in adding this section to the Government Cod
 
 (h) A city, county, or city and county shall not condition approval for any electric vehicle charging station or hydrogen-fueling station permit on the approval of the station by an association, as that term is defined in Section 4080 of the Civil Code.
 
-(i) The following definitions shall apply to this section:
+(i) Nothing in this section or Section 65850.71 shall be construed to limit a local agency’s ability to do either of the following for an electric vehicle charging station and any supporting infrastructure necessary for the operation of the electric vehicle charging station, including, but not limited to, a canopy or onsite energy storage system:
+
+(1) (A) Require plans or supporting documentation that are necessary to verify the electric vehicle charging station, including supporting infrastructure, meets all health and safety requirements of local, state, and federal law.
+
+(B) Plan checking and document review for an electric vehicle charging station, including supporting infrastructure necessary for the operation of the electric vehicle charging station, including, but not limited to, a canopy or onsite energy storage system, shall be conducted, completed, and approved in accordance with the expedited, streamlined permitting process established in this section and Section 65850.71.
+
+(2) Conduct inspections or require the electric vehicle charging station, including supporting infrastructure, as built, to comply with all health and safety requirements of local, state, and federal law.
+
+(j) The following definitions shall apply to this section:
 
 (1) “A feasible method to satisfactorily mitigate or avoid the specific, adverse impact” includes, but is not limited to, any cost-effective method, condition, or mitigation imposed by a city, county, or city and county on another similarly situated application in a prior successful application for a permit.
 
-(2) “Electronic submittal” means the utilization of one or more of the following:
+(2) “Canopy” means an overhead covering structure with a clearance height of 17 feet or less, measured from ground level to the underside of the canopy, a canopy fascia width of 4 feet or less, and a coverage area of 5,000 square feet or less.
+
+(3) “Electronic submittal” means the utilization of one or more of the following:
 
 (A) Email.
 
@@ -8884,15 +9268,17 @@ It is the intent of the Legislature in adding this section to the Government Cod
 
 (C) Facsimile.
 
-(3) “Electric vehicle charging station” or “charging station” means any level of electric vehicle supply equipment station that is designed and built in compliance with Article 625 of the California Electrical Code, as it reads on the effective date of this section, and delivers electricity from a source outside an electric vehicle into a plug-in electric vehicle.
+(4) “Electric vehicle charging station” or “charging station” means a physical site where one or more EVSEs are available for use.
 
-(4) “Hydrogen-fueling station” means the equipment and structural design components necessary to ensure the safety of the fueling station, including hydrogen-refueling canopies, that are used to store and dispense hydrogen fuel to vehicles according to industry codes and standards that are open to the public.
+(5) “Electric vehicle supply equipment” or “EVSE” means a device with one or more charging ports and connectors for charging electric vehicles.
 
-(5) “Specific, adverse impact” means a significant, quantifiable, direct, and unavoidable impact, based on objective, identified, and written public health or safety standards, policies, or conditions as they existed on the date the application was deemed complete.
+(6) “Hydrogen-fueling station” means the equipment and structural design components necessary to ensure the safety of the fueling station, including hydrogen-refueling canopies, that are used to store and dispense hydrogen fuel to vehicles according to industry codes and standards that are open to the public.
 
-(j) This section shall remain in effect only until January 1, 2030, and as of that date is repealed.
+(7) “Specific, adverse impact” means a significant, quantifiable, direct, and unavoidable impact, based on objective, identified, and written public health or safety standards, policies, or conditions as they existed on the date the application was deemed complete.
 
-*(Amended (as amended by Stats. 2022, Ch. 373, Sec. 1) by Stats. 2024, Ch. 607, Sec. 1.   (SB 1418)   Effective January 1, 2025.   Repealed as of January 1, 2030, by its own provisions.    See later operative version, as amended by Sec. 2 of Stats. 2024, Ch. 607.)*
+(k) This section shall remain in effect only until January 1, 2030, and as of that date is repealed.
+
+*(Amended (as amended by Stats. 2024, Ch. 607, Sec. 1) by Stats. 2026, Ch. 347, Sec. 1.   (SB 1283)   Effective January 1, 2027.   Repealed as of January 1, 2030, by its own provisions.    See later operative version, as amended by Sec. 2 of Stats. 2026, Ch. 347.)*
 
 ##### § 65850.7.
 
@@ -8906,7 +9292,7 @@ It is the intent of the Legislature in adding this section to the Government Cod
 
 (4) It is the intent of the Legislature that local agencies comply not only with the language of this section, but also the legislative intent to encourage the installation of electric vehicle charging stations by removing obstacles to, and minimizing costs of, permitting for charging stations so long as the action does not supersede the building official’s authority to identify and address higher priority life-safety situations.
 
-(b) A city, county, or city and county shall administratively approve an application to install electric vehicle charging stations through the issuance of a building permit or similar nondiscretionary permit. Review of the application to install an electric vehicle charging station shall be limited to the building official’s review of whether it meets all health and safety requirements of local, state, and federal law. The requirements of local law shall be limited to those standards and regulations necessary to ensure that the electric vehicle charging station will not have a specific, adverse impact upon the public health or safety. However, if the building official of the city, county, or city and county makes a finding, based on substantial evidence, that the electric vehicle charging station could have a specific, adverse impact upon the public health or safety, the city, county, or city and county may require the applicant to apply for a use permit.
+(b) A city, county, or city and county shall administratively approve an application to install an electric vehicle charging station through the issuance of a building permit or similar nondiscretionary permit, including, but not limited to, an electric vehicle charging station with a canopy or onsite energy storage systems sized to support charging. Review of the application to install an electric vehicle charging station shall be limited to the building official’s review of whether it meets all health and safety requirements of local, state, and federal law. The requirements of local law shall be limited to those standards and regulations necessary to ensure that the electric vehicle charging station will not have a specific, adverse impact upon the public health or safety. However, if the building official of the city, county, or city and county makes a finding, based on substantial evidence, that the electric vehicle charging station could have a specific, adverse impact upon the public health or safety, the city, county, or city and county may require the applicant to apply for a use permit.
 
 (c) A city, county, or city and county may not deny an application for a use permit to install an electric vehicle charging station unless it makes written findings based upon substantial evidence in the record that the proposed installation would have a specific, adverse impact upon the public health or safety, and there is no feasible method to satisfactorily mitigate or avoid the specific, adverse impact. The findings shall include the basis for the rejection of potential feasible alternatives of preventing the adverse impact.
 
@@ -8916,19 +9302,33 @@ It is the intent of the Legislature in adding this section to the Government Cod
 
 (f) (1) An electric vehicle charging station shall meet applicable health and safety standards and requirements imposed by state and local permitting authorities.
 
-(2) An electric vehicle charging station shall meet all applicable safety and performance standards established by the California Electrical Code, the Society of Automotive Engineers, the National Electrical Manufacturers Association, and accredited testing laboratories such as Underwriters Laboratories and, where applicable, rules of the Public Utilities Commission regarding safety and reliability, or rules of the Department of Food and Agriculture regarding safety, reliability, weights, and measures.
+(2) Any electric vehicle supply equipment installed at the electric vehicle charging station shall meet all applicable safety and performance standards established by the California Electrical Code, the Society of Automotive Engineers, the National Electrical Manufacturers Association, and accredited testing laboratories such as Underwriters Laboratories and, where applicable, rules of the Public Utilities Commission regarding safety and reliability, or rules of the Department of Food and Agriculture regarding safety, reliability, weights, and measures.
 
-(g) (1) On or before September 30, 2016, every city, county, or city and county with a population of 200,000 or more residents, and, on or before September 30, 2017, every city, county, or city and county with a population of less than 200,000 residents, shall, in consultation with the local fire department or district and the utility director, if the city, county, or city and county operates a utility, adopt an ordinance, consistent with the goals and intent of this section, that creates an expedited, streamlined permitting process for electric vehicle charging stations. In developing an expedited permitting process, the city, county, or city and county shall adopt a checklist of all requirements with which electric vehicle charging stations shall comply to be eligible for expedited review. An application that satisfies the information requirements in the checklist, as determined by the city, county, or city and county, shall be deemed complete. Upon confirmation by the city, county, or city and county of the application and supporting documents being complete and meeting the requirements of the checklist, and consistent with the ordinance, a city, county, or city and county shall, consistent with subdivision (b), approve the application and issue all required permits or authorizations. However, the city, county, or city and county may establish a process to prioritize competing applications for expedited permits. Upon receipt of an incomplete application, a city, county, or city and county shall issue a written correction notice detailing all deficiencies in the application and any additional information required to be eligible for expedited permit issuance. An application submitted to a city, county, or city and county that owns and operates an electric utility shall demonstrate compliance with the utility’s interconnection policies prior to approval.
+(g) (1) (A) On or before September 30, 2016, every city, county, or city and county with a population of 200,000 or more residents, and, on or before September 30, 2017, every city, county, or city and county with a population of less than 200,000 residents, shall, in consultation with the local fire department or district and the utility director, if the city, county, or city and county operates a utility, adopt an ordinance, consistent with the goals and intent of this section, that creates an expedited, streamlined permitting process for electric vehicle charging stations, including any supporting infrastructure necessary for or accessory to the operation of the station. That supporting infrastructure includes, but is not limited to, any paving, concrete pad, utility trench, canopy, or onsite energy storage system sized to support electric vehicle charging.
+
+(B) In developing an expedited permitting process, the city, county, or city and county shall adopt or amend a checklist of all requirements with which electric vehicle charging stations shall comply to be eligible for expedited review. An application that satisfies the information requirements in the checklist, as determined by the city, county, or city and county, shall be deemed complete. Upon confirmation by the city, county, or city and county of the application and supporting documents being complete and meeting the requirements of the checklist, and consistent with the ordinance, a city, county, or city and county shall, consistent with subdivision (b), approve the application and issue all required permits or authorizations. However, the city, county, or city and county may establish a process to prioritize competing applications for expedited permits. Upon receipt of an incomplete application, a city, county, or city and county shall issue a written correction notice detailing all deficiencies in the application and any additional information required to be eligible for expedited permit issuance. An application submitted to a city, county, or city and county that owns and operates an electric utility shall demonstrate compliance with the utility’s interconnection policies prior to approval.
+
+(C) Amendments to ordinances and checklists to implement the amendments to this section made by the act that added this subparagraph shall be completed no later than December 31, 2027.
 
 (2) The checklist and required permitting documentation shall be published on a publicly accessible internet website, if the city, county, or city and county has an internet website, and the city, county, or city and county shall allow for electronic submittal of a permit application and associated documentation, and shall authorize the electronic signature on all forms, applications, and other documentation in lieu of a wet signature by an applicant. In developing the ordinance, the city, county, or city and county may refer to the recommendations contained in the most current version of the “Electric Vehicle Charging Station Permitting Guidebook” published by the Governor’s Office of Business and Economic Development. A city, county, or city and county may adopt an ordinance that modifies the checklists and standards found in the guidebook due to unique climactic, geological, seismological, or topographical conditions. If a city, county, or city and county determines that it is unable to authorize the acceptance of an electronic signature on all forms, applications, and other documents in lieu of a wet signature by an applicant, the city, county, or city and county shall state, in the ordinance required under this subdivision, the reasons for its inability to accept electronic signatures and acceptance of an electronic signature shall not be required.
 
 (h) A city, county, or city and county shall not condition approval for any electric vehicle charging station permit on the approval of an electric vehicle charging station by an association, as that term is defined in Section 4080 of the Civil Code.
 
-(i) The following definitions shall apply to this section:
+(i) Nothing in this section or Section 65850.71 shall be construed to limit a local agency’s ability to do either of the following for an electric vehicle charging station and any supporting infrastructure necessary for the operation of the electric vehicle charging station, including, but not limited to, a canopy or onsite energy storage system:
+
+(1) (A) Require plans or supporting documentation that are necessary to verify the electric vehicle charging station, including supporting infrastructure, meets all health and safety requirements of local, state, and federal law.
+
+(B) Plan checking and document review for an electric vehicle charging station, including supporting infrastructure necessary for the operation of the electric vehicle charging station, including, but not limited to, a canopy or onsite energy storage system, shall be conducted, completed, and approved in accordance with the expedited, streamlined permitting process established in this section and Section 65850.71.
+
+(2) Conduct inspections or require the electric vehicle charging station, including supporting infrastructure, as built, to comply with all health and safety requirements of local, state, and federal law.
+
+(j) The following definitions shall apply to this section:
 
 (1) “A feasible method to satisfactorily mitigate or avoid the specific, adverse impact” includes, but is not limited to, any cost-effective method, condition, or mitigation imposed by a city, county, or city and county on another similarly situated application in a prior successful application for a permit.
 
-(2) “Electronic submittal” means the utilization of one or more of the following:
+(2) “Canopy” means an overhead covering structure with a clearance height of 17 feet or less, measured from ground level to the underside of the canopy, a canopy fascia width of 4 feet or less, and a coverage area of 5,000 square feet or less.
+
+(3) “Electronic submittal” means the utilization of one or more of the following:
 
 (A) Email.
 
@@ -8936,35 +9336,37 @@ It is the intent of the Legislature in adding this section to the Government Cod
 
 (C) Facsimile.
 
-(3) “Electric vehicle charging station” or “charging station” means any level of electric vehicle supply equipment station that is designed and built in compliance with Article 625 of the California Electrical Code, as it reads on the effective date of this section, and delivers electricity from a source outside an electric vehicle into a plug-in electric vehicle.
+(4) “Electric vehicle charging station” or “charging station” means a physical site where one or more EVSEs are available for use.
 
-(4) “Specific, adverse impact” means a significant, quantifiable, direct, and unavoidable impact, based on objective, identified, and written public health or safety standards, policies, or conditions as they existed on the date the application was deemed complete.
+(5) “Electric vehicle supply equipment” or “EVSE” means a device with one or more charging ports and connectors for charging electric vehicles.
 
-(j) This section shall become operative on January 1, 2030.
+(6) “Specific, adverse impact” means a significant, quantifiable, direct, and unavoidable impact, based on objective, identified, and written public health or safety standards, policies, or conditions as they existed on the date the application was deemed complete.
 
-*(Amended (as added by Stats. 2022, Ch. 373, Sec. 2) by Stats. 2024, Ch. 607, Sec. 2.   (SB 1418)   Effective January 1, 2025.   Operative January 1, 2030, by its own provisions.)*
+(k) This section shall become operative on January 1, 2030.
+
+*(Amended (as amended by Stats. 2024, Ch. 607, Sec. 2) by Stats. 2026, Ch. 347, Sec. 2.   (SB 1283)   Effective January 1, 2027.   Operative January 1, 2030, by its own provisions.)*
 
 ##### § 65850.71.
 
 (a) The Legislature finds and declares both of the following:
 
-(1) An electric vehicle charging station has a significant economic impact in California and is not a municipal affair, as the term is used in Section 5 of Article XI of the California Constitution, but is instead a matter of statewide concern. Therefore, this section applies to all cities, including charter cities.
+(1) An electric vehicle charging station has a significant economic impact in California and is not a municipal affair, as that term is used in Section 5 of Article XI of the California Constitution, but is instead a matter of statewide concern. Therefore, this section applies to all cities, including charter cities.
 
 (2) Table 3 of the Governor’s Office of Business and Economic Development (GO-Biz) Electric Vehicle Charging Station Permitting Guidebook, published July 2019, recommends best practices for electric vehicle supply equipment permitting that would establish a 15-day timeline and satisfy the intent of Assembly Bill 1236 (Chapter 598 of the Statutes of 2015).
 
 (b) (1) An application to install an electric vehicle charging station submitted to the building official of a city, county, or city and county shall be deemed complete if, after the applicable time period described in paragraph (2) has elapsed, both of the following are true:
 
-(A) The building official of the city, county, or city and county has not deemed the application complete, consistent with the checklist created by the city, county, or city and county pursuant to subdivision (g) of Section 65850.7.
+(A) The building official of the city, county, or city and county has not deemed the application complete, consistent with the checklist adopted by the city, county, or city and county pursuant to subdivision (g) of Section 65850.7, or if none has been adopted, consistent with the information listed in subdivision (f).
 
 (B) The building official of the city, county, or city and county has not issued a written correction notice detailing all deficiencies in the application and identifying any additional information explicitly necessary for the building official to complete a review limited to whether the electric vehicle charging station meets all health and safety requirements of local, state, and federal law, consistent with subdivisions (b) and (g) of Section 65850.7.
 
 (2) For purposes of paragraph (1), “applicable time period means” either of the following:
 
-(A) Five business days after submission of the application to the city, county, or city and county, if the application is for at least 1, but not more than 25 electric vehicle charging stations at a single site.
+(A) Five business days after submission of the application to the city, county, or city and county, if the application is for at least 1, but not more than 25 EVSEs at a single site.
 
-(B) Ten business days after submission of the application to the city, county, or city and county, if the application is for more than 25 electric vehicle charging stations at a single site.
+(B) Ten business days after submission of the application to the city, county, or city and county, if the application is for more than 25 EVSEs at a single site.
 
-(c) (1) An application to install an electric vehicle charging station shall be deemed approved if the applicable time period described in paragraph (2) has elapsed and all of the following are true:
+(c) (1) Notwithstanding subdivision (g), an application to install an electric vehicle charging station shall be deemed approved, with no notice or public hearing required, if the applicable time period described in paragraph (2) has elapsed and all of the following are true:
 
 (A) The building official of the city, county, or city and county has not administratively approved the application pursuant to subdivision (b) of Section 65850.7.
 
@@ -8976,17 +9378,63 @@ It is the intent of the Legislature in adding this section to the Government Cod
 
 (2) For purposes of paragraph (1), “applicable time period means” either of the following:
 
-(A) Twenty business days after the application was deemed complete, if the application is for at least 1, but not more than 25 electric vehicle charging stations at a single site.
+(A) Twenty business days after the application was deemed complete, if the application is for at least 1, but not more than 25 EVSEs at a single site.
 
-(B) Forty business days after the application was deemed complete, if the application is for more than 25 electric vehicle charging stations at a single site.
+(B) Forty business days after the application was deemed complete, if the application is for more than 25 EVSEs at a single site.
 
 (d) If an electric vehicle charging station and any associated equipment interfere with, reduce, eliminate, or in any way impact the required parking spaces for existing uses, the city, county, or city and county shall reduce the number of required parking spaces for the existing uses by the amount necessary to accommodate the electric vehicle charging station and any associated equipment.
 
 (e) If the electric vehicle charging station is being installed in an area that receives electrical service from a local publicly owned electric utility, this section does not expand or restrict the local publicly owned electric utility’s role and responsibility in providing new electric service to the electric vehicle charging station in a manner consistent with safety, reliability, and engineering requirements.
 
-(f) This section shall become operative on January 1, 2022, but for every city, county, or city and county with a population of less than 200,000 residents, this section shall apply beginning on January 1, 2023.
+(f) (1) If a city, county, or city and county has not adopted or amended an ordinance or checklist pursuant to subdivision (g) of Section 65850.7, an application to install an electric vehicle charging station shall contain all of the following information about the proposed project to the building official of the city, county, or city and county:
 
-*(Added by Stats. 2021, Ch. 710, Sec. 2.   (AB 970)   Effective January 1, 2022.)*
+(A) The specific location, including parcel numbers, a legal description, and site address, if applicable.
+
+(B) The number of EVSE units proposed to be installed.
+
+(C) Contact information for the applicant and the property owner.
+
+(D) The proposed input and output voltage or, if applicable, the voltage range for each proposed EVSE model.
+
+(E) The maximum output power of each proposed EVSE model in kilowatts.
+
+(F) The manufacturer and model number of each proposed EVSE model.
+
+(G) The system voltage or, if applicable, voltages for the electric vehicle charging station project.
+
+(H) The rating of existing main electrical service equipment in amperes.
+
+(I) The rating of circuit for EVSE in volts, amperes, and poles.
+
+(J) The ampere-interrupting capacity for EVSE circuit breakers.
+
+(K) The connected load, calculated load, or demand load of existing panel supplying EVSE in amperes.
+
+(L) Total existing load plus total new EVSE load in amperes.
+
+(M) Maximum site grade in percentages.
+
+(N) If present, canopy area in square feet, canopy clearance height in feet, and total canopy height in feet.
+
+(O) If proposed, the total energy capacity in kilowatthours of any onsite energy storage system supporting EVSE.
+
+(P) Documentation demonstrating compliance with the requirements of subdivisions (b) and (f) of Section 65850.7, as applicable.
+
+(2) Paragraph (1) shall also apply in cases where the ordinance or checklist have not been amended, whether before or after December 31, 2027, to implement the changes described in subparagraph (C) of paragraph (1) of subdivision (g) of Section 65850.7.
+
+(3) (A) The Governor’s Office of Business and Economic Development shall adopt a standardized form that applicants for electric vehicle charging stations may use for purposes of satisfying the requirements for submittal specified in paragraph (1).
+
+(B) The Governor’s Office of Business and Economic Development shall also develop and publicly post a template that applicants may use to document their application’s compliance with subdivisions (b) and (c) and submit to the applicable city, county, or city and county. However, submittal of this document is voluntary and is not a prerequisite for the requirements of subdivision (g) to apply.
+
+(g) No later than 30 days after an application has been deemed approved pursuant to subdivision (c), the applicable city, county, or city and county shall provide written notice to the applicant of the date the application was deemed approved in accordance with paragraph (1) of subdivision (c) and identify all permits and authorizations that have been granted accordingly. An applicant may proceed with construction of the project described in a deemed approved application prior to receipt of this letter.
+
+(h) For purposes of this section, “EVSE” has the same meaning as defined in Section 65850.7.
+
+(i) (1) This section shall become operative on January 1, 2022, but for every city, county, or city and county with a population of less than 200,000 residents, this section shall apply beginning on January 1, 2023.
+
+(2) The amendments made by the act that added this paragraph shall become operative on January 1, 2027.
+
+*(Amended by Stats. 2026, Ch. 347, Sec. 3.   (SB 1283)   Effective January 1, 2027.)*
 
 ##### § 65850.72.
 
@@ -9017,6 +9465,46 @@ It is the intent of the Legislature in adding this section to the Government Cod
 (2) A local agency with a population of fewer than 250,000 residents shall comply with this section by January 1, 2029.
 
 *(Added by Stats. 2024, Ch. 567, Sec. 2.   (AB 2427)   Effective January 1, 2025.)*
+
+##### § 65850.73.
+
+(a) The Legislature finds and declares that retrofitting windows in existing residential buildings with windows that meet current California Energy Code standards is critical to reducing energy consumption and achieving the state’s climate goals, which is a matter of statewide concern and is not a municipal affair as that term is used in Section 5 of Article XI of the California Constitution. Therefore, this section applies to all cities, including charter cities.
+
+(b) For the purposes of this section, the following definitions apply:
+
+(1) “Housing development project” means a housing development project as defined in paragraph (2) of subdivision (h) of Section 65589.5.
+
+(2) “Residential window replacement project” means a project that meets all of the following requirements:
+
+(A) The project proposes only to replace existing windows in a single-family or multifamily residential building with windows of the same size and in the same location.
+
+(B) The project does not involve any physical alterations to the existing building beyond those necessary to install those windows.
+
+(C) The proposed window installation complies with all applicable provisions of the California Building Standards Code (Title 24 of the California Code of Regulations), including, but not limited to the California Residential Code, California Building Code, California Fire Code, California Wildland-Urban Interface Code, and the California Energy Code.
+
+(3) “State Historic Resources Inventory” has the same meaning as defined in Section 5020.1 of the Public Resources Code.
+
+(4) “Local register of historical resources” has the same meaning as defined in subdivision (k) of Section 5020.1 of the Public Resources Code.
+
+(c) A city, county, or city and county shall administratively approve an application for a residential window replacement project.
+
+(d) A city, county, or city and county shall not require discretionary review or a hearing for a residential window replacement project.
+
+(e) A city, county, or city and county shall not deny an application for a residential window replacement project unless it makes written findings, based upon substantial evidence in the record, that the residential window replacement project would have a specific, adverse impact upon public health or safety and there is no feasible method to satisfactorily mitigate or avoid the specific, adverse impact.
+
+(f) Any conditions imposed on a residential window replacement project shall be limited to objective conditions that are necessary to mitigate a specific, adverse impact upon public health or safety identified pursuant to subdivision (e).
+
+(g) A local government that is both a city and county shall not impose any conditions on a window proposed in a housing development project other than objective conditions that are necessary to mitigate a specific adverse impact upon public health or safety, provided that the window complies with all applicable provisions of the California Building Standards Code (Title 24 of the California Code of Regulations), including, but not limited to, the California Residential Code, California Building Code, California Fire Code, California Wildland-Urban Interface Code, and the California Energy Code. A local government that is both a city and county shall make written findings, based upon substantial evidence in the record, that the proposed window would have a specific, adverse impact upon public health or safety.
+
+(h) This section shall not apply to either of the following:
+
+(1) A residential building that is individually designated on the California Register of Historical Resources, provided that the residential building was designated prior to the date an application for a residential window replacement project is submitted.
+
+(2) (A) Except as provided in subparagraph (B), a residential building that is individually designated on a local register of historical resources or designated as a contributor to a multicomponent resource designated on a local register of historical resources, provided that the residential building was designated prior to the date an application for a residential window replacement project is submitted.
+
+(B) This paragraph shall not apply to a residential building designated on a local register of historical resources based primarily on its age.
+
+*(Added by Stats. 2026, Ch. 787, Sec. 2.   (SB 908)   Effective January 1, 2027.)*
 
 ##### § 65850.75.
 
@@ -9176,6 +9664,12 @@ This section shall not be construed to limit the requirements of Article 2 (comm
 
 (2) If a permitting agency denies an application for a proposed housing development pursuant to paragraph (1), the permitting agency shall, within the time period described in paragraph (1), return in writing a full set of comments to the applicant with a list of items that are defective or deficient and a description of how the application can be remedied by the applicant.
 
+(3) (A) An application for a proposed housing development submitted pursuant to this section shall be eligible for concurrent processing with an application for a parcel map for an urban lot split submitted pursuant to Section 66411.7.
+
+(B) (i) Notwithstanding subparagraph (A), a local agency’s issuance of building permits, grading permits, or certificates of occupancy for a proposed housing development may be conditioned upon the applicant first obtaining approval and recording a parcel map for eligible parcels pursuant to Section 66411.7.
+
+(ii) A local agency may deem a building permit or other postentitlement permit application incomplete and require revisions to the building permit or other postentitlement permit in response to any comments from the local agency or other reviewing agencies regarding the parcel map’s compliance with applicable state or local development and building standards.
+
 (i) For purposes of this section, all of the following apply:
 
 (1) A housing development contains two residential units if the development proposes no more than two new units or if it proposes to add one new unit to one existing unit.
@@ -9188,7 +9682,7 @@ This section shall not be construed to limit the requirements of Article 2 (comm
 
 (k) Nothing in this section shall be construed to supersede or in any way alter or lessen the effect or application of the California Coastal Act of 1976 (Division 20 (commencing with Section 30000) of the Public Resources Code), except that the local agency shall not be required to hold public hearings for coastal development permit applications for a housing development pursuant to this section.
 
-*(Amended by Stats. 2026, Ch. 56, Sec. 7.   (SB 1426)   Effective June 30, 2026.)*
+*(Amended (as amended by Stats. 2026, Ch. 56, Sec. 7) by Stats. 2026, Ch. 955, Sec. 1.   (AB 2601)   Effective January 1, 2027.)*
 
 ##### § 65852.24.
 
@@ -9796,6 +10290,60 @@ This section shall not be construed to limit the requirements of Article 2 (comm
 
 *(Amended by Stats. 1994, Ch. 896, Sec. 3.   Effective January 1, 1995.)*
 
+##### § 65852.30.
+
+(a) A development proponent may submit an application for a townhome development project that meets the requirements of this section and Chapter 9 (commencing with Section 66499.45) of Division 2 of Title 7. A townhome development project application under this section includes any city, or for townhome development projects located in an unincorporated area of a county, land use and zoning approvals required to authorize construction and occupation of the townhome development project, including, but not limited to, subdivision, building, grading, and other permits.
+
+(b) (1) For any townhome development project application submitted pursuant to this section, a local agency may impose objective general plan standards, objective zoning standards, objective subdivision standards, or objective design standards that are applicable to the townhome development project, and do not conflict with this section.
+
+(2) Notwithstanding paragraph (1), a local agency shall not impose on a townhome development project an objective general plan standard, objective zoning standard, objective subdivision standard, or objective design standard that does or is any of the following:
+
+(A) Physically precludes the development of a proposed townhome development project that complies with at least 75 percent of the applicable density specified in subparagraph (B) of paragraph (3) of subdivision (c) of Section 65583.2.
+
+(B) (i) Except as provided in clause (ii), imposes any requirement that applies to a townhome development project solely or partially on the basis that the project receives approval pursuant to this section.
+
+(ii) If the townhome development project is proposed on a site with a general plan designation or zoning classification that does not allow the density proposed by the townhome development project, the local agency may require the project to comply with the objective general plan standards, objective zoning standards, objective subdivision standards, and objective design standards that would have applied to the project had it been proposed on a site with a general plan designation and zoning classification that allow the density and unit type proposed by the applicant.
+
+(C) Requires that parking be enclosed or covered or requires parking capacity or parking designs that are prohibited or restricted by other law.
+
+(3) In addition to any other requirements imposed in accordance with this section, a local agency may require the construction or dedication of any improvements, facilities, infrastructure, or rights-of-way necessary for the townhome development project to be consistent with the local agency’s general plan.
+
+(c) A local agency shall ministerially consider, without discretionary review or a hearing, an application submitted to a local agency pursuant to this section.
+
+(d) A local agency may disapprove a townhome development project that meets the requirements of this section if it makes a written finding, based upon a preponderance of the evidence, that the proposed townhome development project would have a specific, adverse impact, as defined and determined in paragraph (2) of subdivision (d) of Section 65589.5, upon public health and safety and for which there is no feasible method to satisfactorily mitigate or avoid the specific, adverse impact.
+
+(e) A local agency may adopt an ordinance to implement the provisions of this section. An ordinance adopted to implement this section shall not be considered a project under Division 13 (commencing with Section 21000) of the Public Resources Code.
+
+(f) A local agency shall follow the tribal consultation procedures described in subdivision (b) of Section 21080.66 of the Public Resources Code.
+
+(g) Nothing in this section shall be construed to supersede or in any way alter or lessen the effect or application of the California Coastal Act of 1976 (Division 20 (commencing with Section 30000) of the Public Resources Code).
+
+(h) This section shall not apply to the City and County of San Francisco.
+
+(i) For purposes of this section:
+
+(1) “Townhome” means a single-family dwelling unit that is less than or equal to three stories of occupiable square footage, and meets either of the following conditions:
+
+(A) Shares a common wall with other single-family dwelling units on one or two sides.
+
+(B) Is separated from one or more neighboring units by no more than the minimum fire separation distance as set forth in the building standards for residential buildings in Chapter 3 of Part 2.5 of Title 24 of the California Building Standards Code.
+
+(2) “Townhome development project” means a housing development project, as defined in Section 65589.5, that consists entirely of residential units that satisfy the definition of a townhome, and that satisfies all of the following:
+
+(A) The average total area of floorspace for the proposed townhomes in a townhome development project does not exceed 1,750 net habitable square feet. For purposes of this paragraph, “net habitable square feet” means the finished and heated floor area fully enclosed by the inside surface of walls, windows, doors, and partitions, and having a headroom of at least six and one-half feet, including working, living, eating, cooking, sleeping, stair, hall, service, and storage areas, but excluding garages, carports, parking spaces, cellars, half-stories, and unfinished attics and basements.
+
+(B) It contains no more than 150 total units.
+
+(C) It has at least 75 percent of the applicable density described in subparagraph (B) of paragraph (3) of subdivision (c) of Section 65583.2.
+
+(D) If it includes 11 or more units, it meets the applicable of the following:
+
+(i) At least 10 percent of the total units, as defined in subparagraph (A) of paragraph (9) of subdivision (o) of Section 65915, are dedicated to lower income households, as defined in Section 50079.5 of the Health and Safety Code. The lower income units shall have an affordable housing cost, as defined in Section 50052.5 of the Health and Safety Code, and the local agency shall ensure their continued affordability for a period of at least 45 years.
+
+(ii) If a local inclusionary housing requirement mandates a higher percentage of affordable units than that described in clause (i), then the local policy shall apply rather than clause (i).
+
+*(Added by Stats. 2026, Ch. 781, Sec. 2.   (AB 1751)   Effective January 1, 2027.)*
+
 ##### § 65852.35.
 
 (a) Notwithstanding any other law, all state and local programs designed to facilitate home ownership or residence, including loan origination and repayment programs, downpayment assistance, and tax credits, shall include manufactured housing, to the extent feasible.
@@ -10286,9 +10834,9 @@ Notwithstanding Section 65803, this section shall apply to charter cities.
 
 (e) (1) Before the approval of any change of use, the legislative body, or its delegated advisory agency, shall do all of the following:
 
-(A) Review the report and any additional relevant documentation.
+(A) Review the report and any additional relevant documentation. If the proposed closure, cessation, or change of use is related to damage or destruction by a disaster, as defined in Section 798.64 of the Civil Code, additional relevant documentation shall include documentation demonstrating management’s compliance with the requirements of subdivision (d) of Section 798.65 of the Civil Code.
 
-(B) Make a finding as to whether or not approval of the park closure and the park’s conversion into its intended new use, taking into consideration both the impact report as a whole and the overall housing availability within the local jurisdiction, will result in or materially contribute to a shortage of housing opportunities and choices for low- and moderate-income households within the local jurisdiction.
+(B) Make a finding as to whether or not approval of the park closure and the park’s conversion into its intended new use, taking into consideration both the impact report as a whole and the overall housing availability within the local jurisdiction, will result in or materially contribute to a shortage of housing opportunities and choices for low- and moderate-income households within the local jurisdiction. The finding shall also consider the costs of closure or conversion to the residents of the park for which closure or conversion is sought.
 
 (2) The legislative body, or its delegated advisory agency, may require, as a condition of the change, the person or entity proposing the change in use to take steps to mitigate any adverse impact of the conversion, closure, or cessation of use on the ability of displaced mobilehome park residents to find adequate housing in a mobilehome park.
 
@@ -10306,7 +10854,7 @@ Notwithstanding Section 65803, this section shall apply to charter cities.
 
 (l) This section establishes a minimum standard for local regulation of the conversion of a mobilehome park to another use, the closure of a mobilehome park, and the cessation of use of the land as a mobilehome park and shall not prevent a local agency from enacting more stringent measures.
 
-*(Amended by Stats. 2025, Ch. 547, Sec. 5.   (SB 610)   Effective January 1, 2026.)*
+*(Amended by Stats. 2026, Ch. 775, Sec. 3.   (SB 1093)   Effective January 1, 2027.)*
 
 ##### § 65863.8.
 
@@ -10358,7 +10906,7 @@ Local coastal development permits issued by a local agency in conjunction with a
 
 (H) Title I of the Housing and Community Development Act of 1974, as amended (Community Development Block Grant Program).
 
-(I) Title II of the Cranston-Gonzalez National Affordable Housing Act of 1990, as amended (HOME Investment Partnership Program).
+(I) Title II of the Cranston-Gonzalez National Affordable Housing Act, as amended (HOME Investment Partnerships Program).
 
 (J) Titles IV and V of the McKinney-Vento Homeless Assistance Act of 1987, as amended, including the Department of Housing and Urban Development’s Supportive Housing Program, Shelter Plus Care Program, and surplus federal property disposition program.
 
@@ -10418,7 +10966,7 @@ Assistance pursuant to this subparagraph shall not include the use of tenant-bas
 
 (H) A statement that a subsequent notice of the proposed change, including anticipated changes in rents, if any, for the development, will be provided at least six months prior to the anticipated date of termination of the subsidy contract, or expiration of rental restrictions, or prepayment.
 
-(I) A statement that the notice of opportunity to submit an offer to purchase has been sent to qualified entities, is attached to or included in the notice, and is posted in the common area of the development, as required in Section 65863.11.
+(I) A statement that a copy of the notice of opportunity to submit an offer to purchase is attached to or included in the notice, is posted in the common area of the development, and has been sent to qualified entities, as required in Section 65863.11.
 
 (2) Notwithstanding paragraph (1), if an owner provides a copy of a federally required notice of termination of a subsidy contract or prepayment at least 12 months prior to the proposed change to each affected tenant household residing in the assisted housing development at the time the notice is provided and to the affected public entities, the owner shall be deemed in compliance with this subdivision, if the notice is in compliance with all federal laws. However, the federally required notice does not satisfy the requirements of Section 65863.11.
 
@@ -10462,7 +11010,7 @@ Assistance pursuant to this subparagraph shall not include the use of tenant-bas
 
 (k) The Director of Housing and Community Development shall approve forms to be used by owners to comply with subdivisions (b), (c), and (e). Once the director has approved the forms, an owner shall use the approved forms to comply with subdivisions (b), (c), and (e).
 
-*(Amended by Stats. 2025, Ch. 203, Sec. 3.   (AB 1529)   Effective January 1, 2026.)*
+*(Amended by Stats. 2026, Ch. 322, Sec. 3.   (SB 1072)   Effective January 1, 2027.)*
 
 ##### § 65863.11.
 
@@ -10500,6 +11048,8 @@ Assistance pursuant to this subparagraph shall not include the use of tenant-bas
 
 (16) “Qualified entity” means an entity that meets the requirements of subdivisions (d) and (e).
 
+(17) “Affected public entities” has the same meaning as defined in Section 65863.10.
+
 (b) An owner of an assisted housing development shall not terminate a subsidy contract or prepay the mortgage pursuant to Section 65863.10, unless the owner or its agent shall first have provided each of the entities listed in subdivision (d) an opportunity to submit an offer to purchase the development, in compliance with subdivisions (g) and (h). An owner of an assisted housing development in which there will be the expiration of rental restrictions shall also provide each of the entities listed in subdivision (d) an opportunity to submit an offer to purchase the development, in compliance with subdivisions (g) and (h). An owner who meets the requirements of Section 65863.13 shall be exempt from this requirement.
 
 (c) An owner of an assisted housing development shall not sell, or otherwise dispose of, the development at any time within the five years before the expiration of rental restrictions or at any time if the owner is eligible for prepayment or termination within five years unless the owner or its agent shall first have provided each of the entities listed in subdivision (d) an opportunity to submit an offer to purchase the development, in compliance with this section. An owner who meets the requirements of Section 65863.13 shall be exempt from this requirement.
@@ -10524,7 +11074,7 @@ Assistance pursuant to this subparagraph shall not include the use of tenant-bas
 
 (f) If an assisted housing development is not economically feasible, as determined by all entities with regulatory agreements and deed-restrictions on the development, a purchaser shall be entitled to remove one or more units from the rent and occupancy requirements as is necessary for the development to become economically feasible, provided that once the development is again economically feasible, the purchaser shall designate the next available units as low-income units up to the original number of those units.
 
-(g) If an owner decides to terminate a subsidy contract, or prepay the mortgage pursuant to Section 65863.10, or sell or otherwise dispose of the assisted housing development pursuant to subdivision (b) or (c), or if the owner has an assisted housing development in which there will be the expiration of rental restrictions, the owner shall first give notice of the opportunity to offer to purchase to each qualified entity on the list provided to the owner by the department, in accordance with subdivision (p), as well as to those qualified entities that directly contact the owner. The notice of the opportunity to offer to purchase must be given before or concurrently with the notice required pursuant to subdivision (b) of Section 65863.10 for a period of at least 12 months. The owner shall contact the department to obtain the list of qualified entities. The notice shall conform to the requirements of subdivision (h) and shall be sent to the entities by registered or certified mail, return receipt requested. The owner shall also post a copy of the notice in a conspicuous place in the common area of the development.
+(g) If an owner decides to terminate a subsidy contract, or prepay the mortgage pursuant to Section 65863.10, or sell or otherwise dispose of the assisted housing development pursuant to subdivision (b) or (c), or if the owner has an assisted housing development in which there will be the expiration of rental restrictions, the owner shall first give notice of the opportunity to offer to purchase to affected public entities, to each qualified entity on the list provided to the owner by the department, in accordance with subdivision (p), and to those qualified entities that directly contact the owner. A copy of this notice shall also be included or attached to the notice pursuant to subdivision (b) of Section 65863.10. The notice of the opportunity to offer to purchase must be given before or concurrently with the notice required pursuant to subdivision (b) of Section 65863.10 for a period of at least 12 months. The owner shall contact the department to obtain the list of qualified entities. The notice shall conform to the requirements of subdivision (h) and shall be sent to the entities by registered or certified mail, return receipt requested. The owner shall also post a copy of the notice in a conspicuous place in the common area of the development.
 
 (h) The initial notice of a bona fide opportunity to submit an offer to purchase shall contain all of the following:
 
@@ -10570,7 +11120,7 @@ Assistance pursuant to this subparagraph shall not include the use of tenant-bas
 
 (3) Maintain ownership of the property and allow the expiration, termination, or prepayment to occur at the end of the notice periods specified in Section 65863.10.
 
-(l) This section does not apply to any of the following: a government taking by eminent domain or negotiated purchase; a forced sale pursuant to a foreclosure; a transfer by gift, devise, or operation of law; a sale to a person who would be included within the table of descent and distribution if there were to be a death intestate of an owner; or an owner who certifies, under penalty of perjury, the existence of a financial emergency during the period covered by the offer to purchase requiring immediate access to the proceeds of the sale of the development. The certification shall be made pursuant to subdivision (q).
+(l) This section does not apply to any of the following: a government taking by eminent domain or negotiated purchase; a forced sale pursuant to a foreclosure; a transfer by gift, devise, or operation of law; a sale to a person who would be included within the table of descent and distribution if there were to be a death intestate of an owner; or an owner who certifies, under penalty of perjury, the existence of a financial emergency during the period covered by the offer to purchase requiring immediate access to the proceeds of the sale of the development. The certification shall be made pursuant to subdivision (o).
 
 (m) Prior to the close of escrow, an owner selling, leasing, or otherwise disposing of a development to a purchaser who does not qualify under subdivision (e) shall certify under penalty of perjury that the owner has complied with all provisions of this section and Section 65863.10. This certification shall be recorded and shall contain a legal description of the property, shall be indexed to the name of the owner as grantor, and may be relied upon by good faith purchasers and encumbrances for value and without notice of a failure to comply with the provisions of this section.
 
@@ -10602,10 +11152,6 @@ A person or entity acting solely in the capacity of an escrow agent for the tran
 
 (VII) Claimed exemptions from the obligations of this section and lost affordability protections and the impact on the tenants of the loss of the affordability protections.
 
-(VIII) Were not offered for sale and complied with the requirement to properly execute and record a declaration.
-
-(IX) Were not for sale and failed to comply with the requirement to properly execute and record a declaration.
-
 (B) To facilitate the department’s compliance monitoring, owners of assisted housing developments in which at least 5 percent of the units on the property are subject to affordability restrictions or a rent or mortgage subsidy contract shall certify compliance with this section and Sections 65863.10 and 65863.13 to the department annually, under penalty of perjury, in a form as required by the department.
 
 (C) The department may request information, in a form prescribed by the department, from counties and cities that provide assistance to owners of projects as described in subparagraph (N) of paragraph (3) of subdivision (a) of Section 65863.10.
@@ -10630,7 +11176,9 @@ A person or entity acting solely in the capacity of an escrow agent for the tran
 
 (r) The department shall comply with any obligations under this section through the use of standards, forms, and definitions adopted by the department. The department may review, adopt, amend, and repeal the standards, forms, or definitions to implement this section. Any standards, forms, or definitions adopted to implement this section shall not be subject to Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2.
 
-*(Amended by Stats. 2025, Ch. 203, Sec. 4.   (AB 1529)   Effective January 1, 2026.)*
+(s) For purposes of this section, service of notice to the city, county, or city and county in which the assisted housing development is located, to the appropriate local public housing authority, if any, and the Department of Housing and Community Development shall be made by either registered or certified mail, return receipt requested, or electronically to any public entity that has provided an email address for that purpose.
+
+*(Amended by Stats. 2026, Ch. 322, Sec. 4.   (SB 1072)   Effective January 1, 2027.)*
 
 ##### § 65863.12.
 
@@ -11056,6 +11604,32 @@ No local governmental body, or any agency thereof, may condition the issuance of
 
 *(Amended by Stats. 1983, Ch. 101, Sec. 85.)*
 
+##### § 65909.3.
+
+(a) Upon applying for a discretionary permit, entitlement, or land use authorization required for the construction or operation of a data center, the owner or operator of the data center shall submit to the applicable local agency an estimate of all of the following information, to the extent applicable to the proposed facility:
+
+(1) The expected annual energy consumption of the data center, expressed in kilowatthours.
+
+(2) The expected annual quantity of electricity generated onsite, including both behind-the-meter primary and backup power generation, separated by generation type and expressed in kilowatthours.
+
+(3) The expected average and maximum sound levels attributable to the operation of the data center, expressed in A-weighted decibels, measured at the point along the property boundary where the average sound level attributable to the operation of the data center is highest.
+
+(b) The information submitted pursuant to subdivision (a) shall be based on the best available estimates at the time of submission.
+
+(c) A local agency may use the information submitted pursuant to this section for various purposes, including, but not limited to, land use planning, infrastructure planning, energy supply assessment, and environmental review.
+
+(d) This section does not apply to a publicly funded research facility, public safety facility, publicly funded national security facility, publicly owned facility, or other utility facility, including, but not limited to, a facility operated for the purpose of providing telecommunications services to the public by a terrestrial facilities-based telecommunications, cable, or internet service provider.
+
+(e) For purposes of this section, all of the following definitions apply:
+
+(1) “Applicable local agency” means a city, county, or city and county, that has discretionary land use or permitting authority over the construction or operation of a data center.
+
+(2) “Data center” has the same meaning as defined in Section 25302.10 of the Public Resources Code.
+
+(3) “Owner or operator” has the same meaning as defined in Section 25302.10 of the Public Resources Code.
+
+*(Added by Stats. 2026, Ch. 434, Sec. 2.   (AB 1577)   Effective January 1, 2027.)*
+
 ##### § 65909.5.
 
 The legislative body of any county or city, including a charter city, may establish reasonable fees for the processing of use permits, zone variances, or zone changes pursuant to the procedures required or authorized by this chapter or local ordinance, but the fees shall not exceed the amount reasonably required to administer the processing of such permits or zone variances. The fees shall be imposed pursuant to Sections 66014 and 66016.
@@ -11184,15 +11758,15 @@ For purposes of this chapter:
 
 (1) The development project is not subject to a conditional use permit, planned unit development permit, or any other discretionary local government approval, permit, or review process.
 
-(2) No aspect of the development project, including any permits required for the development project, is a “project” for purposes of Division 13 (commencing with Section 21000) of the Public Resources Code.
+(2) Any aspect of the development project, including any permits required for the development project, is not a “project” for purposes of Division 13 (commencing with Section 21000) of the Public Resources Code.
 
 (z) “Very low income faculty or staff” means an employee of the University of California, the California State University, or the California Community Colleges who satisfies the requirements of Section 50105 of the Health and Safety Code.
 
 (aa) “Very low income households” has the same meaning as defined in Section 50105 of the Health and Safety Code.
 
-(ab) “Very low vehicle travel area” has the same meaning as defined in subdivision (h) of Section 65589.5.
+(ab) “Very low vehicle travel area” has the same meaning as defined in paragraph (6) of subdivision (b) of Section 65589.5.1.
 
-*(Amended by Stats. 2025, Ch. 500, Sec. 2.   (AB 893)   Effective January 1, 2026.   Repealed as of January 1, 2033, pursuant to Sec. 65912.105.)*
+*(Amended by Stats. 2026, Ch. 579, Sec. 1.   (AB 2118)   Effective January 1, 2027.   Repealed as of January 1, 2033, pursuant to Sec. 65912.105.)*
 
 ##### § 65912.102.
 
@@ -11630,7 +12204,7 @@ A development project shall not be subject to the streamlined, ministerial revie
 
 (B) Sixty-five feet, if located in a metropolitan jurisdiction, as determined pursuant to subdivisions (d) and (e) of Section 65583.2.
 
-(d) The property meets the following standards:
+(d) The development project meets the following standards:
 
 (1) For the portion of the property that fronts a commercial corridor or for a property in a campus development zone, the following shall occur:
 
@@ -11724,13 +12298,25 @@ A development project shall not be subject to the streamlined, ministerial revie
 
 (2) The applicable objective standards shall be those in effect at the time that the development application is submitted to the local government pursuant to this article.
 
-(3) The objective standards shall not preclude a development from being built at the residential density required pursuant to subdivision (b) and shall not require the development to reduce unit size to meet the objective standards.
+(3) The objective standards shall not do any of the following:
+
+(A) Preclude a development from being built at the residential density required pursuant to subdivision (b).
+
+(B) Require the development to reduce unit size to meet the objective standards.
+
+(C) (i) Prohibit or otherwise limit mixed-use development in a housing development project.
+
+(ii) For the purposes of this subparagraph, “mixed-use development” means a mix of residential and any of the following uses:
+
+(I) Office, retail, or restaurant uses.
+
+(II) Uses authorized by the zoning standards applicable to the parcel.
 
 (4) The applicable objective standards may include a requirement that up to one-half of the ground floor of the housing development project be dedicated to retail use.
 
 (5) For purposes of this section, “objective zoning standards,” “objective subdivision standards,” and “objective design review standards” mean standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable by both the development applicant or proponent and the public official before submittal. These standards may be embodied in alternative objective land use specifications adopted by a city or county, and may include, but are not limited to, housing overlay zones, specific plans, inclusionary zoning ordinances, and density bonus ordinances. In the event that objective zoning, general plan, subdivision, or design review standards are mutually inconsistent, a development shall be deemed consistent with the objective zoning and subdivision standards pursuant to this subdivision if the development is consistent with the standards set forth in the general plan.
 
-*(Amended by Stats. 2025, Ch. 500, Sec. 8.   (AB 893)   Effective January 1, 2026.   Repealed as of January 1, 2033, pursuant to Sec. 65912.105.)*
+*(Amended by Stats. 2026, Ch. 579, Sec. 2.   (AB 2118)   Effective January 1, 2027.   Repealed as of January 1, 2033, pursuant to Sec. 65912.105.)*
 
 ##### § 65912.124.
 
@@ -12018,7 +12604,15 @@ For purposes of this chapter, the following definitions apply:
 
 (b) For purposes of this chapter, the distance of a transit-oriented housing development project from a transit-oriented development stop shall be measured in a straight line from the nearest edge of the parcel containing the proposed project to a pedestrian access point for the transit-oriented development stop.
 
-(c) A local government may still enact and enforce standards, including an inclusionary zoning requirement that do not, alone or in concert, prevent achieving the applicable development standards of subdivision (a). A local government shall not adopt any requirement, including, but not limited to, increased fees or inclusionary zoning requirements, that applies to a project solely or partially on the basis that the project is seeking approval as a transit-oriented housing development, except as necessary for the requirements of this chapter.
+(c) (1) A local government may still enact and enforce standards, including an inclusionary zoning requirement that do not, alone or in concert, prevent achieving the applicable development standards of subdivision (a). A local government shall not adopt any requirement, including, but not limited to, increased fees or inclusionary zoning requirements, that applies to a project solely or partially on the basis that the project is seeking approval as a transit-oriented housing development, except as necessary for the requirements of this chapter.
+
+(2) A local government with an existing or planned transit-oriented development stop shall not do any of the following:
+
+(A) Request the transit agency to reduce service provided to the transit-oriented development stop, remove a transit-oriented development stop, or remove a dedicated transit lane so that the requirements of this chapter do not apply.
+
+(B) Condition or withhold an approval or review of a transit project that includes a transit-oriented development stop on the basis of the impacts of additional height or density available to a transit-oriented housing development project as required by this chapter.
+
+(C) Withhold or withdraw support of an application for funding of a transit project that includes a transit-oriented development stop on the basis of additional height or density available to a transit-oriented housing development project as required by this chapter.
 
 (d) A transit-oriented housing development project under this section shall be eligible for a density bonus, incentives or concessions, waivers or reductions of development standards, and parking ratios pursuant to Section 65915 or a local density bonus program, using the density allowed under this section as the base density. If a development proposes a height under this section in excess of the local height limit, then a local government shall not be required to grant a waiver, incentive, or concession pursuant to Section 65915 for additional height beyond that specified in this section, except as provided in subparagraph (D) of paragraph (2) of subdivision (d) of Section 65915. A development shall be eligible for the following additional concessions, if it meets the applicable density threshold specified for its location:
 
@@ -12062,7 +12656,7 @@ For purposes of this chapter, the following definitions apply:
 
 (2) If a local inclusionary housing requirement mandates a higher percentage of affordable units or a deeper level of affordability than that described in paragraph (1), then the local inclusionary housing requirement mandate shall apply in place of the requirements in paragraph (1).
 
-(j) A development proposed pursuant to this chapter shall be consistent with the height, noise, and safety standards of an adopted airport land use compatibility plan or Department of Defense Air Installation Compatible Use Zones developed pursuant to Section 21675 of the Public Utilities Code, and of otherwise applicable objective fire safety standards established pursuant to the California Building Code, the California Fire Code, the California Wildland-Urban Interface Code, the Health and Safety Code, the Public Resources Code, or Chapter 6.8 (commencing with Section 51175) of Part 1 of Division 1 of Title 5 of this code.
+(j) A development proposed pursuant to this chapter shall be consistent with the height, noise, and safety standards of an adopted airport land use compatibility plan or Department of Defense Air Installations Compatible Use Zones developed pursuant to Section 21675 of the Public Utilities Code, and of otherwise applicable objective fire safety standards established pursuant to the California Building Code, the California Fire Code, the California Wildland-Urban Interface Code, the Health and Safety Code, the Public Resources Code, or Chapter 6.8 (commencing with Section 51175) of Part 1 of Division 1 of Title 5 of this code.
 
 (k) Any transit-oriented housing development pursuant to this section shall meet the labor standards of subparagraphs (A), (B), (C), (D), (F), and (G) of paragraph (8) of subdivision (a) of Section 65913.4 for any building over 85 feet in height, which shall be applicable to the building.
 
@@ -12072,7 +12666,7 @@ For purposes of this chapter, the following definitions apply:
 
 (n) This section shall not apply to a local agency until July 1, 2026, unless the local agency adopts an ordinance or local transit-oriented development alternative plan deemed compliant by the department before July 1, 2026. It shall not apply within an unincorporated area of a county until the 7th regional housing needs allocation cycle.
 
-*(Amended (as added by Stats. 2025, Ch. 512, Sec. 1) by Stats. 2026, Ch. 100, Sec. 2.   (SB 722)   Effective July 16, 2026.)*
+*(Amended by Stats. 2026, Ch. 1027, Sec. 1.   (SB 1361)   Effective January 1, 2027.)*
 
 ##### § 65912.158.
 
@@ -12220,11 +12814,11 @@ For purposes of this chapter, the following definitions apply:
 
 (C) Sites with a historic resource designated on a local register, so long as sites excluded from the density requirements of this paragraph on that basis do not cumulatively exceed 10 percent of the eligible area of any transit-oriented development zone.
 
-(D) Sites within one-half mile of a Tier 2 transit-oriented development stop shall not have a density below 30 units per acre with a residential floor area ratio of 1.0, except for sites specified in subparagraphs (A) to (C), and should be considered for attached entry level owner occupied housing development opportunities.
+(D) Sites within one-half mile of a Tier 2 transit-oriented development stop shall not have a density below 30 units per acre with a residential floor area ratio of 1.0, except for sites specified in subparagraphs (A) to (C), inclusive, and should be considered for attached entry level owner-occupied housing development opportunities.
 
 (3) The plan shall not reduce the capacity in any transit-oriented development zone in total units or residential floor area by more than 50 percent.
 
-(4) A site’s maximum capacity counted toward the plan shall not exceed 200 percent of the maximum density established under this chapter. Any site excluded from the minimum density requirements of subparagraphs (A) to (C) of paragraph (2) shall not be counted toward the plan’s capacity. For purposes of this section, calculations regarding capacity, density, and floor area shall include capacity, density, or floor area available under voluntary local housing incentive programs.
+(4) A site’s maximum capacity counted toward the plan shall not exceed 200 percent of the maximum density established under this chapter. Any site excluded from the minimum density requirements of subparagraphs (A) to (C), inclusive, of paragraph (2) shall not be counted toward the plan’s capacity. For purposes of this section, calculations regarding capacity, density, and floor area shall include capacity, density, or floor area available under voluntary local housing incentive programs.
 
 (5) A local transit-oriented development alternative plan may consist of an existing local transit-oriented zoning ordinance, overlay zone, specific plan, or zoning incentive ordinance, provided that it meets the requirements of this subdivision.
 
@@ -12244,27 +12838,33 @@ For purposes of this chapter, the following definitions apply:
 
 (E) Sites that are vulnerable to one foot of sea level rise, as determined by the National Oceanic and Atmospheric Administration, the Ocean Protection Council, the United States Geological Survey, the University of California, or a local government’s coastal hazards vulnerability assessment.
 
-(F) Sites with a historic resource designated as of January 1, 2025, on a local register.
+(F) Any of the following designated before January 1, 2025:
+
+(i) A site with a historic resource on a local register.
+
+(ii) A contributing site within a historic district included on the State Historic Resources Inventory, as defined in Section 5020.1 of the Public Resources Code.
+
+(iii) A parcel individually listed as a historical resource included in the State Historic Resources Inventory, as defined in Section 5020.1 of the Public Resources Code.
 
 (2) A local government that has adopted an ordinance pursuant to this subdivision shall indicate on its public zoning map which sites or transit-oriented development zones are and are not covered by Section 65912.157.
 
-(c) (1) For the seventh and subsequent revisions of the housing element, a local government may include a local transit-oriented development alternative plan in any of the following ways:
+(c) For the seventh and subsequent revisions of the housing element, a local government may include a local transit-oriented development alternative plan in any of the following ways:
 
-(A) (i) Include a local transit-oriented alternative plan in its housing element. When a local government includes a transit-oriented development alternative plan in its housing element the plan shall include an analysis of how the plan maintains at least an equal feasible developable housing capacity as the baseline established by this chapter.
+(1) (A) Include a local transit-oriented alternative plan in its housing element. When a local government includes a transit-oriented development alternative plan in its housing element the plan shall include an analysis of how the plan maintains at least an equal feasible developable housing capacity as the baseline established by this chapter.
 
-(ii) If a local government adopts a housing element that the department has determined to be compliant with this section, then any action to enforce or implement a compliant housing element shall be subject to applicable provisions of housing element law (Article 10.6 (commencing with Section 65580) of Chapter 3).
+(B) If a local government adopts a housing element that the department has determined to be compliant with this section, then any action to enforce or implement a compliant housing element shall be subject to applicable provisions of housing element law (Article 10.6 (commencing with Section 65580) of Chapter 3).
 
-(iii) The initial submission of a transit-oriented development alternative plan shall be included in the local government’s first draft submittal referenced in subparagraph (C) of paragraph (1) of subdivision (b) of Section 65585.
+(C) The initial submission of a transit-oriented development alternative plan shall be included in the local government’s first draft submittal referenced in subparagraph (C) of paragraph (1) of subdivision (b) of Section 65585.
 
-(iv) Sites identified in a local transit-oriented development alternative plan may be included in the inventory of land suitable for residential development, pursuant to the additional requirements of Section 65583.
+(D) Sites identified in a local transit-oriented development alternative plan may be included in the inventory of land suitable for residential development, pursuant to the additional requirements of Section 65583.
 
-(B) If a local government does not include the local transit-oriented alternative plan in its housing element, the local government may adopt an alternative plan that has been deemed compliant by the department pursuant to Section 65912.160.
+(2) If a local government does not include the local transit-oriented alternative plan in its housing element, the local government may adopt an alternative plan that has been deemed compliant by the department pursuant to Section 65912.160.
 
 (d) Section 65912.157 shall not apply within a jurisdiction that has a local transit-oriented alternative plan that has been approved by the department as satisfying the requirements of this section in effect. The department’s approval pursuant to this section shall be valid through the jurisdiction’s next amendment to the housing element of its general plan.
 
 (e) A local transit-oriented development alternative plan may consist of an existing local transit-oriented zoning ordinance, overlay zone, specific plan, zoning incentive ordinance or existing program, provided that it meets the requirements of this section.
 
-*(Added by Stats. 2025, Ch. 512, Sec. 1.   (SB 79)   Effective January 1, 2026.)*
+*(Amended by Stats. 2026, Ch. 214, Sec. 1.   (AB 2576)   Effective January 1, 2027.)*
 
 ##### § 65912.162.
 
@@ -12344,6 +12944,14 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (B) The local agency or state agency shall immediately transmit that determination to the applicant by electronic mail and, if applicable, by posting the response on its internet website in the manner prescribed in subdivision (b) of Section 65913.3.5 not later than 30 business days after the local agency or state agency determines that an application for a postentitlement phase permit is complete pursuant to subdivision (b).
 
+(C) (i) As part of its review, the local agency or state agency shall not require or request more than two plan check and specification reviews in connection with an application for a building permit.
+
+(ii) Notwithstanding clause (i), a local agency or state agency may deny an application that is not compliant with the permit standards following two plan check and specification reviews.
+
+(iii) An applicant may request additional submittals of applications that are not compliant with the permit standards.
+
+(iv) This subparagraph shall not be construed to affect the number of submittals that a local agency or state agency may require or request for any postentitlement phase permit other than a building permit.
+
 (2) (A) For housing development projects with 26 units or more, a local agency or state agency shall complete the review and do either of the following:
 
 (i) If the local agency or state agency determines that the complete application is not compliant with the permit standards, return in writing a full set of comments to the applicant with a comprehensive request for revisions.
@@ -12352,13 +12960,23 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (B) The local agency or state agency shall immediately transmit that determination to the applicant by electronic mail and, if applicable, by posting the response on its internet website in the manner prescribed in subdivision (b) of Section 65913.3.5 not later than 60 business days after the local agency or state agency determines that an application for a postentitlement phase permit is complete pursuant to subdivision (b).
 
+(C) (i) As part of its review, the local agency or state agency shall not require or request more than two plan check and specification reviews in connection with an application for a building permit.
+
+(ii) Notwithstanding clause (i), a local agency or state agency may deny an application that is not compliant with the permit standards following two plan check and specification reviews.
+
+(iii) An applicant may request additional submittals of applications that are not compliant with the permit standards.
+
+(iv) This subparagraph shall not be construed to affect the number of submittals that a local agency or state agency may require or request for any postentitlement phase permit other than a building permit.
+
 (3) Once a local agency or state agency determines that a postentitlement phase permit is compliant with applicable permit standards pursuant to paragraph (1) or (2), the local agency or state agency shall not subject the postentitlement phase permit to any appeals or additional hearing requirements.
 
-(4) (A) The time limits in this subdivision shall not apply if the local agency or state agency makes written findings within the time limits specified in paragraph (1) or (2) based on substantial evidence in the record that the proposed postentitlement phase permit might have a specific, adverse impact on public health or safety and that additional time is necessary to process the application.
+(4) The time limits in this subdivision shall not apply if the local agency or state agency makes written findings within the time limits specified in paragraph (1) or (2) based on substantial evidence in the record that the proposed postentitlement phase permit might have a specific, adverse impact on public health or safety and that additional time is necessary to process the application.
 
-(B) For the purposes of this paragraph, “specific, adverse impact” means a significant, quantifiable, direct, and unavoidable impact, based on objective, identified, and written public health or safety standards, policies, or conditions as they existed on the date the application was deemed complete.
+(5) (A) If federal or state law requires review of the application by another public agency that is independent of the local agency or state agency before the local agency or state agency is authorized to act on the application, the time limits in this subdivision shall be tolled for the application until the public agency completes the review and returns the application to the local agency or state agency.
 
-(5) If the local agency or state agency requires review of the application by an outside entity, the time limits in this subdivision shall be tolled until the outside entity completes the review and returns the application to the local agency or state agency, at which point the local agency or state agency shall complete the review within the time remaining under the time limit, provided that the local agency or state agency notifies the applicant within three business days by electronic mail and, if applicable, by posting the notification on its internet website in the manner prescribed in subdivision (b) of Section 65913.3.5 of the tolling and resumption of the time limit.
+(B) After the public agency returns the application to the local agency or state agency, the local agency or state agency shall complete the review within the time remaining under the time limit, subject to subparagraph (C).
+
+(C) Within three business days of the start of the tolling and within three business days of the resumption of the time limit, the local agency or state agency shall notify the applicant of the tolling and the resumption of the time limit, respectively, by electronic mail and, if applicable, by posting the notification on its internet website in the manner prescribed in subdivision (b) of Section 65913.3.5.
 
 (d) (1) If a local agency or state agency finds that a complete application is noncompliant, the local agency or state agency shall provide the applicant with a list of items that are noncompliant and a description of how the application can be remedied by the applicant within the time limits specified in subdivision (c).
 
@@ -12368,17 +12986,25 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (4) If an applicant submits an application pursuant to paragraph (3), the additional application is subject to the timelines of a new application as specified in subdivision (c).
 
-(e) (1) If a postentitlement phase permit is determined to be incomplete under subdivision (b) or denied or determined to be noncompliant under subdivision (c) or (d), the local agency or state agency shall provide a process for the applicant to appeal that decision in writing to the governing body of the agency or, if there is no governing body, to the director of the agency, as provided by that agency. A city or county shall provide that the right of appeal is to the governing body or, at their option, the planning commission, or both.
+(5) The local agency or state agency shall not request or require any action or inaction as a result of a building inspection undertaken to assess compliance with the applicable building permit standards that would represent a deviation from a previously approved building plan or similar approval for the building permit, unless the local agency’s or state agency’s requirement or request is accompanied by written findings based on substantial evidence in the record that either of the following apply:
 
-(2) (A) With respect to a postentitlement phase permit concerning housing development projects with 25 units or fewer, a local agency or state agency on the appeal shall provide a final written determination by not later than 60 business days after receipt of the applicant’s written appeal. The fact that an appeal is permitted to both the planning commission and to the governing body of a local agency does not extend the 60-business-day period.
+(A) A reasonable person could not interpret the building plan or similar approval that was approved by the local agency or state agency as being compliant with the applicable standards for the building permit.
 
-(B) With respect to a postentitlement phase permit concerning housing development projects with 26 units or more, a local agency or state agency on the appeal shall provide a final written determination by not later than 90 business days after receipt of the applicant’s written appeal. The fact that an appeal is permitted to both the planning commission and to the governing body of a local agency does not extend the 90-business-day period.
+(B) The deviation is necessary to address a specific, adverse impact on public health or safety.
 
-(f) If a local agency fails to meet the time limits in this section, it shall be in violation of Section 65589.5.
+(e) (1) If a postentitlement phase permit is determined to be incomplete under subdivision (b) or denied or determined to be noncompliant under subdivision (c) or (d), the local agency or state agency shall provide a process for the applicant to appeal that decision in writing to the governing body of the agency.
 
-(g) If a state agency fails to meet the time limits in this section, the permit shall be deemed approved and any related reviews shall be deemed complete.
+(2) (A) With respect to a postentitlement phase permit concerning housing development projects with 25 units or fewer, a local agency or state agency on the appeal shall provide a final written determination by not later than 30 business days after receipt of the applicant’s written appeal.
 
-(h) This section does not place limitations on the amount of feedback that a local agency or state agency may provide or revisions that a local agency or state agency may request of an applicant.
+(B) With respect to a postentitlement phase permit concerning housing development projects with 26 units or more, a local agency or state agency on the appeal shall provide a final written determination by not later than 45 business days after receipt of the applicant’s written appeal.
+
+(3) If the applicant’s appeal pursuant to this subdivision is denied, or a decision on the appeal is not made within the timelines provided, or an appeals process is not provided as required, the applicant may seek a writ of mandate to compel approval of the application.
+
+(f) If a local agency violates subdivisions (b) to (e), inclusive, it shall be in violation of Section 65589.5.
+
+(g) If a state agency violates subdivisions (b) to (e), inclusive, the permit shall be deemed approved and any related reviews shall be deemed complete.
+
+(h) Except as provided in subparagraph (C) of paragraph (1) of, and subparagraph (C) of paragraph (2) of, subdivision (c), this section does not place limitations on the amount of feedback that a local agency or state agency may provide or revisions that a local agency or state agency may request of an applicant.
 
 (i) For residential or residential mixed-use developments that are subject to the requirements set forth in Section 65913.4, the provisions of paragraph (2) of subdivision (h) of Section 65913.4 shall apply. Permits for these developments that are subject to paragraph (2) of subdivision (h) of Section 65913.4 shall not be in conflict with the requirements of this section. The local agency or state agency shall comply with both sets of standards.
 
@@ -12394,7 +13020,7 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (i) All nondiscretionary permits and reviews that are required or issued by the local agency after the entitlement process has been completed to begin construction of a development that is intended to be at least two-thirds residential, excluding discretionary and ministerial planning permits, entitlements, and other permits and reviews that are covered under Chapter 4.5 (commencing with Section 65920). A postentitlement phase permit includes, but is not limited to, all of the following:
 
-(I) Building permits, and all interdepartmental reviews required for the issuance of a building permit.
+(I) Building permits, and all interdepartmental reviews required for the issuance of a building permit, including plan checking and building inspection.
 
 (II) Permits for minor or standard offsite improvements.
 
@@ -12416,9 +13042,11 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (C) A postentitlement phase permit does not include a permit required and issued by the California Coastal Commission, a special district, or a utility that is not owned and operated by a local agency.
 
-(4) “State agency” has the same meaning as that term is defined in Section 11000.
+(4) “Specific, adverse impact” means a significant, quantifiable, direct, and unavoidable impact, based on objective, identified, and written public health or safety standards, policies, or conditions as they existed on the date the application was deemed complete.
 
-*(Amended by Stats. 2025, Ch. 488, Sec. 1.   (AB 301)   Effective October 10, 2025.)*
+(5) “State agency” has the same meaning as that term is defined in Section 11000.
+
+*(Amended by Stats. 2026, Ch. 780, Sec. 2.   (AB 1621)   Effective January 1, 2027.)*
 
 ##### § 65913.3.1.
 
@@ -12522,7 +13150,7 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (B) The city or county shall require the recording of covenants or restrictions implementing this paragraph for each parcel or unit of real property included in the development.
 
-(4) The development satisfies clause (i) or (ii) of subparagraph (A) and satisfies subparagraph (B) below:
+(4) The development satisfies clause (i) or (ii) of subparagraph (A) and satisfies subparagraph (B):
 
 (A) (i) For a development located in a locality that is in its sixth or earlier housing element cycle, the development is located in either of the following:
 
@@ -12574,7 +13202,7 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (D) The amendments to this subdivision made by the act adding this subparagraph do not constitute a change in, but are declaratory of, existing law.
 
-(E) A project that satisfies the requirements of Section 65852.24 shall be deemed consistent with objective zoning standards, objective design standards, and objective subdivision standards if the project is consistent with the provisions of subdivision (b) of Section 65852.24 and if none of the square footage in the project is designated for hotel, motel, bed and breakfast inn, or other transient lodging use, except for a residential hotel. For purposes of this subdivision, “residential hotel” shall have the same meaning as defined in Section 50519 of the Health and Safety Code.
+(E) A project that satisfies the requirements of Section 65852.24 shall be deemed consistent with objective zoning standards, objective design standards, and objective subdivision standards if the project is consistent with subdivision (b) of Section 65852.24 and if none of the square footage in the project is designated for hotel, motel, bed and breakfast inn, or other transient lodging use, except for a residential hotel. For purposes of this subdivision, “residential hotel” shall have the same meaning as defined in Section 50519 of the Health and Safety Code.
 
 (6) The development is not located on a site that is any of the following:
 
@@ -12604,7 +13232,7 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (iii) Chapter 7A of the California Building Code (Title 24 of the California Code of Regulations).
 
-(E) A hazardous waste site that is listed pursuant to Section 65962.5 or a hazardous waste site designated by the Department of Toxic Substances Control pursuant to Section 25356 of the Health and Safety Code, unless either of the following apply:
+(E) A hazardous waste site that is listed pursuant to Section 65962.5 or a hazardous waste site designated by the Department of Toxic Substances Control pursuant to Section 78760 of the Health and Safety Code, unless either of the following apply:
 
 (i) The site is an underground storage tank site that received a uniform closure letter issued pursuant to subdivision (g) of Section 25296.10 of the Health and Safety Code based on closure criteria established by the State Water Resources Control Board for residential use or residential mixed uses. This section does not alter or change the conditions to remove a site from the list of hazardous waste sites listed pursuant to Section 65962.5.
 
@@ -12612,7 +13240,7 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (F) Within a delineated earthquake fault zone as determined by the State Geologist in any official maps published by the State Geologist, unless the development complies with applicable seismic protection building code standards adopted by the California Building Standards Commission under the California Building Standards Law (Part 2.5 (commencing with Section 18901) of Division 13 of the Health and Safety Code), and by any local building department under Chapter 12.2 (commencing with Section 8875) of Division 1 of Title 2.
 
-(G) Within a special flood hazard area subject to inundation by the 1 percent annual chance flood (100-year flood) as determined by the Federal Emergency Management Agency in any official maps published by the Federal Emergency Management Agency. If a development proponent is able to satisfy all applicable federal qualifying criteria in order to provide that the site satisfies this subparagraph and is otherwise eligible for streamlined approval under this section, a local government shall not deny the application on the basis that the development proponent did not comply with any additional permit requirement, standard, or action adopted by that local government that is applicable to that site. A development may be located on a site described in this subparagraph if either of the following are met:
+(G) Within a special flood hazard area subject to inundation by the 1-percent annual chance flood (100-year flood) as determined by the Federal Emergency Management Agency in any official maps published by the Federal Emergency Management Agency. If a development proponent is able to satisfy all applicable federal qualifying criteria in order to provide that the site satisfies this subparagraph and is otherwise eligible for streamlined approval under this section, a local government shall not deny the application on the basis that the development proponent did not comply with any additional permit requirement, standard, or action adopted by that local government that is applicable to that site. A development may be located on a site described in this subparagraph if either of the following are met:
 
 (i) The site has been subject to a Letter of Map Revision prepared by the Federal Emergency Management Agency and issued to the local jurisdiction.
 
@@ -12644,7 +13272,7 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (8) Except as provided in paragraph (9), a proponent of a development project approved by a local government pursuant to this section shall require in contracts with construction contractors, and shall certify to the local government, that the following standards specified in this paragraph will be met in project construction, as applicable:
 
-(A) A development that is not in its entirety a public work for purposes of Chapter 1 (commencing with Section 1720) of Part 7 of Division 2 of the Labor Code and approved by a local government pursuant to Article 2 (commencing with Section 65912.110) or Article 3 (commencing with Section 65912.120) shall be subject to all of the following:
+(A) A development that is not in its entirety a public work for purposes of Chapter 1 (commencing with Section 1720) of Part 7 of Division 2 of the Labor Code and approved by a local government pursuant to Article 2 (commencing with Section 65912.110) of, or Article 3 (commencing with Section 65912.120) of, Chapter 4.1 shall be subject to all of the following:
 
 (i) All construction workers employed in the execution of the development shall be paid at least the general prevailing rate of per diem wages for the type of work and geographic area, as determined by the Director of Industrial Relations pursuant to Sections 1773 and 1773.9 of the Labor Code, except that apprentices registered in programs approved by the Chief of the Division of Apprenticeship Standards may be paid at least the applicable apprentice prevailing rate.
 
@@ -12678,7 +13306,7 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (i) The development proponent shall require in contracts with construction contractors and shall certify to the local government that each contractor of any tier who will employ construction craft employees or will let subcontracts for at least 1,000 hours shall satisfy the requirements in clauses (ii) and (iii). A construction contractor is deemed in compliance with clauses (ii) and (iii) if it is signatory to a valid collective bargaining agreement that requires utilization of registered apprentices and expenditures on health care for employees and dependents.
 
-(ii) A contractor with construction craft employees shall either participate in an apprenticeship program approved by the California Division of Apprenticeship Standards pursuant to Section 3075 of the Labor Code, or request the dispatch of apprentices from a state-approved apprenticeship program under the terms and conditions set forth in Section 1777.5 of the Labor Code. A contractor without construction craft employees shall show a contractual obligation that its subcontractors comply with this clause.
+(ii) A contractor with construction craft employees shall either participate in an apprenticeship program approved by the Division of Apprenticeship Standards pursuant to Section 3075 of the Labor Code, or request the dispatch of apprentices from a state-approved apprenticeship program under the terms and conditions set forth in Section 1777.5 of the Labor Code. A contractor without construction craft employees shall show a contractual obligation that its subcontractors comply with this clause.
 
 (iii) Each contractor with construction craft employees shall make health care expenditures for each employee in an amount per hour worked on the development equivalent to at least the hourly pro rata cost of a Covered California Platinum level plan for two adults 40 years of age and two dependents 0 to 14 years of age for the Covered California rating area in which the development is located. A contractor without construction craft employees shall show a contractual obligation that its subcontractors comply with this clause. Qualifying expenditures shall be credited toward compliance with prevailing wage payment requirements set forth in this paragraph.
 
@@ -12736,7 +13364,7 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (II) The names and Contractors State License Board numbers of contractors and subcontractors that are under contract to perform construction work.
 
-(vi) (I) For all projects subject to this subparagraph, the development proponent shall provide to the locality, on a monthly basis while the project or contract is being performed, a report demonstrating that the self-performing prime contractor and all subcontractors used a skilled and trained workforce, as defined in Section 2601 of the Public Contract Code, unless otherwise exempt under this subparagraph. A monthly report provided to the locality pursuant to this subclause shall be a public record under the California Public Records Act Division 10 (commencing with Section 7920.000) of Title 1 and shall be open to public inspection. A developer that fails to provide a complete monthly report shall be subject to a civil penalty of 10 percent of the dollar value of construction work performed by that contractor on the project in the month in question, up to a maximum of ten thousand dollars ($10,000) per month for each month for which the report has not been provided.
+(vi) (I) For all projects subject to this subparagraph, the development proponent shall provide to the locality, on a monthly basis while the project or contract is being performed, a report demonstrating that the self-performing prime contractor and all subcontractors used a skilled and trained workforce, as defined in Section 2601 of the Public Contract Code, unless otherwise exempt under this subparagraph. A monthly report provided to the locality pursuant to this subclause shall be a public record under the California Public Records Act (Division 10 (commencing with Section 7920.000) of Title 1) and shall be open to public inspection. A developer that fails to provide a complete monthly report shall be subject to a civil penalty of 10 percent of the dollar value of construction work performed by that contractor on the project in the month in question, up to a maximum of ten thousand dollars ($10,000) per month for each month for which the report has not been provided.
 
 (II) Any subcontractors or prime contractor self-performing work subject to the skilled and trained workforce requirements under this subparagraph that fail to use a skilled and trained workforce shall be subject to a civil penalty of two hundred dollars ($200) per day for each worker employed in contravention of the skilled and trained workforce requirement. Penalties may be assessed by the Labor Commissioner within 18 months of completion of the project using the same issuance of civil wage and penalty assessments pursuant to Section 1741 of the Labor Code and may be reviewed pursuant to the same procedures in Section 1742 of the Labor Code. Prime contractors shall not be jointly liable for violations of this subparagraph by subcontractors. Penalties shall be paid to the State Public Works Enforcement Fund or the locality or its labor standards enforcement agency, depending on the lead entity performing the enforcement work.
 
@@ -12896,7 +13524,7 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (2) If the development does not fall within any of the categories described in paragraph (1), the local government shall not impose automobile parking requirements for streamlined developments approved pursuant to this section that exceed one parking space per unit.
 
-(f) Notwithstanding any law, a local government shall not require any of the following prior to approving a development that meets the requirements of this section:
+(f) Notwithstanding any other law, a local government shall not require any of the following prior to approving a development that meets the requirements of this section:
 
 (1) Studies, information, or other materials that do not pertain directly to determining whether the development is consistent with the objective planning standards applicable to the development.
 
@@ -12904,7 +13532,7 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (B) This paragraph does not prohibit a local agency from requiring compliance with any standards necessary to receive a postentitlement permit after a permit has been issued pursuant to this section.
 
-(C) For purposes of this paragraph, “postentitlement permit” has the same meaning as provided in subparagraph (A) of paragraph (3) of subdivision (j) of Section 65913.3.
+(C) For purposes of this paragraph, “postentitlement permit” has the same meaning as provided in subparagraph (A) of paragraph (3) of subdivision (k) of Section 65913.3.
 
 (g) (1) If a local government approves a development pursuant to this section, then, notwithstanding any other law, that approval shall not expire if the project satisfies both of the following requirements:
 
@@ -12920,21 +13548,23 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (B) Notwithstanding subparagraph (A), a local government may grant a project a one-time, one-year extension if the project proponent can provide documentation that there has been significant progress toward getting the development construction ready, such as filing a building permit application.
 
-(3) If the development proponent requests a modification pursuant to subdivision (h), then the time during which the approval shall remain valid shall be extended for the number of days between the submittal of a modification request and the date of its final approval, plus an additional 180 days to allow time to obtain a building permit. If litigation is filed relating to the modification request, the time shall be further extended during the pendency of the litigation. The extension required by this paragraph shall only apply to the first request for a modification submitted by the development proponent.
+(3) (A) If the development proponent requests a modification pursuant to subdivision (h), then the time during which the approval shall remain valid shall be extended for the number of days between the submittal of a modification request and the date of its final approval, plus an additional 180 days to allow time to obtain a building permit. The extension required by this subparagraph shall only apply to the first request for a modification submitted by the development proponent.
+
+(B) If litigation is filed relating to a modification request pursuant to subparagraph (A), the time shall be further extended during the pendency of the litigation. The extension required by this subparagraph shall not be limited to the first request for a modification submitted by the development proponent.
 
 (4) The amendments made to this subdivision by the act that added this paragraph shall also be retroactively applied to developments approved prior to January 1, 2022.
 
 (h) (1) (A) A development proponent may request a modification to a development that has been approved under the streamlined, ministerial approval process provided in subdivision (c) if that request is submitted to the local government before the issuance of the final building permit required for construction of the development.
 
-(B) Except as provided in paragraph (3), the local government shall approve a modification if it determines that the modification is consistent with the objective planning standards specified in subdivision (a) that were in effect when the original development application was first submitted.
+(B) Except as provided in paragraph (3), the local government shall approve a modification if it determines that the modification is consistent with the objective zoning standards, objective subdivision standards, and objective design review standards specified in paragraph (5) of subdivision (a) that were in effect when the original development application or notice of intent was first submitted.
 
-(C) The local government shall evaluate any modifications requested pursuant to this subdivision for consistency with the objective planning standards using the same assumptions and analytical methodology that the local government originally used to assess consistency for the development that was approved for streamlined, ministerial approval pursuant to subdivision (c).
+(C) The local government shall evaluate any modifications requested pursuant to this subdivision, including a subsequent modification, for consistency with the objective planning standards using the same assumptions and analytical methodology that the local government originally used, or that was used in a previous modification, to assess consistency for the development that was approved for streamlined, ministerial approval pursuant to subdivision (c).
 
 (D) A guideline that was adopted or amended by the department pursuant to subdivision (n) after a development was approved through the streamlined, ministerial approval process described in subdivision (c) shall not be used as a basis to deny proposed modifications.
 
 (2) Upon receipt of the development proponent’s application requesting a modification, the local government shall determine if the requested modification is consistent with the objective planning standard and either approve or deny the modification request within 60 days after submission of the modification, or within 90 days if design review is required.
 
-(3) Notwithstanding paragraph (1), the local government may apply objective planning standards adopted after the development application was first submitted to the requested modification in any of the following instances:
+(3) Notwithstanding paragraph (1), the local government may apply objective zoning standards, objective subdivision standards, and objective design review standards adopted after the development application was first submitted to the requested modification in any of the following instances:
 
 (A) The development is revised such that the total square footage of construction increases by 15 percent or more or the total number of residential units decreases by 15 percent or more. The calculation of the square footage of construction increases shall not include underground space.
 
@@ -12952,7 +13582,7 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (B) The amendments made to subparagraph (A) by the act that added this subparagraph shall also be retroactively applied to subsequent permit applications submitted prior to January 1, 2022.
 
-(3) (A) If a public improvement is necessary to implement a development that is subject to the streamlined, ministerial approval pursuant to this section, including, but not limited to, a bicycle lane, sidewalk or walkway, public transit stop, driveway, street paving or overlay, a curb or gutter, a modified intersection, a street sign or street light, landscape or hardscape, an above-ground or underground utility connection, a water line, fire hydrant, storm or sanitary sewer connection, retaining wall, and any related work, and that public improvement is located on land owned by the local government, to the extent that the public improvement requires approval from the local government, the local government shall not exercise its discretion over any approval relating to the public improvement in a manner that would inhibit, chill, or preclude the development.
+(3) (A) If a public improvement is necessary to implement a development that is subject to the streamlined, ministerial approval pursuant to this section, including, but not limited to, a bicycle lane, sidewalk or walkway, public transit stop, driveway, street paving or overlay, a curb or gutter, a modified intersection, a street sign or street light, landscape or hardscape, an aboveground or underground utility connection, a water line, fire hydrant, storm or sanitary sewer connection, retaining wall, and any related work, and that public improvement is located on land owned by the local government, to the extent that the public improvement requires approval from the local government, the local government shall not exercise its discretion over any approval relating to the public improvement in a manner that would inhibit, chill, or preclude the development.
 
 (B) If an application for a public improvement described in subparagraph (A) is submitted to a local government, the local government shall do all of the following:
 
@@ -13020,7 +13650,7 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (13) “Urban uses” means any current or former residential, commercial, public institutional, public park that is surrounded by other urban uses, parking lot or structure, transit or transportation passenger facility, or retail use, or any combination of those uses.
 
-(n) The department may review, adopt, amend, and repeal guidelines to implement uniform standards or criteria that supplement or clarify the terms, references, or standards set forth in this section. Any guidelines or terms adopted pursuant to this subdivision shall not be subject to Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code.
+(n) The department may review, adopt, amend, and repeal guidelines to implement uniform standards or criteria that supplement or clarify the terms, references, or standards set forth in this section. Any guidelines or terms adopted pursuant to this subdivision shall not be subject to Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2.
 
 (o) The determination of whether an application for a development is subject to the streamlined ministerial approval process provided by subdivision (c) is not a “project” as defined in Section 21065 of the Public Resources Code.
 
@@ -13064,17 +13694,23 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (v) This section shall remain in effect only until January 1, 2036, and as of that date is repealed.
 
-*(Amended by Stats. 2025, Ch. 774, Sec. 2.   (SB 597)   Effective January 1, 2026.   Repealed as of January 1, 2036, by its own provisions.)*
+*(Amended by Stats. 2026, Ch. 799, Sec. 1.   (AB 2390)   Effective January 1, 2027.   Repealed as of January 1, 2036, by its own provisions.)*
 
 ##### § 65913.4.5.
 
-(a) (1) A local agency shall issue a building permit for one or more residential units that are part of a housing development project consisting of 10 or fewer units on a lot proposed to be subdivided as part of a subdivision pursuant to paragraph (3) if the applicant for the permit has met both of the following requirements:
+(a) (1) A local agency shall issue a building permit for 1 or more residential units that are part of a housing development project consisting of 10 or fewer units on a lot proposed to be subdivided as part of a subdivision pursuant to paragraph (3) if the applicant for the permit has met both of the following requirements:
 
-(A) The applicant has received a tentative map approval or parcel map approval for the subdivision.
+(A) (i) The applicant has received a tentative map approval or parcel map approval for the subdivision.
+
+(ii) An application for a building permit submitted pursuant to this section shall be eligible for concurrent processing with an application for a parcel map or a tentative and final map for a housing development project submitted pursuant to Section 66499.41.
 
 (B) The applicant has submitted a building permit application that the local agency deemed complete pursuant to subdivision (b) of Section 65913.3.
 
-(2) The local agency may condition the issuance of a building permit on the applicant submitting proof to the satisfaction of the local agency of a recorded covenant and agreement enforceable by the local agency that states that the applicant and the applicant’s successors and assignees agree that the building permit is issued on the condition that a certificate of occupancy or equivalent final approval for the building will not be issued unless the final map has been recorded.
+(2) (A) The local agency may condition the issuance of a building permit on the applicant submitting proof to the satisfaction of the local agency of a recorded covenant and agreement enforceable by the local agency that states that the applicant and the applicant’s successors and assignees agree that the building permit is issued on the condition that a certificate of occupancy or equivalent final approval for the building will not be issued unless the final map has been recorded.
+
+(B) (i) The local agency may condition the issuance of a building permit, grading permit, or certificate of occupancy on the applicant first obtaining approval and recording a parcel map or a tentative and final map pursuant to Section 66499.41.
+
+(ii) A local agency may deem a building permit or other postentitlement permit application incomplete and require revisions to the building permit or other postentitlement permit in response to any comments from the local agency or other reviewing agencies regarding the parcel map’s or tentative and final map’s compliance with applicable state or local development and building standards.
 
 (3) (A) The local agency shall issue the building permit based upon the tentative or parcel map and its conditions of approval. Any dedication, improvement, and sewer requirements identified in the approved tentative or parcel map or its conditions of approval shall be guaranteed to the satisfaction of the local agency at the time the building permit is issued.
 
@@ -13090,7 +13726,7 @@ In exercising its authority to regulate subdivisions under Division 2 (commencin
 
 (c) This section shall become operative on July 1, 2024.
 
-*(Added by Stats. 2023, Ch. 783, Sec. 3.   (SB 684)   Effective January 1, 2024.   Operative July 1, 2024, by its own provisions.)*
+*(Amended by Stats. 2026, Ch. 955, Sec. 3.   (AB 2601)   Effective January 1, 2027.)*
 
 ##### § 65913.5.
 
@@ -13380,6 +14016,158 @@ The Legislature finds and declares that the development of a sufficient supply o
 
 *(Added by Stats. 2023, Ch. 764, Sec. 1.   (AB 1490)   Effective January 1, 2024.)*
 
+##### § 65913.13.
+
+(a) For purposes of this section:
+
+(1) “Downtown housing development” means a housing development project within a regional transit hub district that meets all of the following conditions:
+
+(A) It meets the standards of paragraph (8) of subdivision (a) of Section 65913.4.
+
+(B) It has a density of at least 60 dwelling units per acre.
+
+(C) It includes housing affordable for lower income households at the levels specified in subdivision (i) of Section 65912.157.
+
+(D) It meets the site eligibility requirements of subdivisions (g) and (h) of Section 65912.157.
+
+(E) It does not demolish any individually landmarked property on a local, state, or federal historic register.
+
+(F) It is consistent with the height, noise, and safety standards of an adopted airport land use compatibility plan or Department of Defense Air Installations Compatible Use Zones developed pursuant to Section 21675 of the Public Utilities Code.
+
+(G) The average total area of floor space for the proposed units in the project does not exceed 1,750 net habitable square feet.
+
+(2) “Housing development project” has the same meaning as defined in Section 65589.5.
+
+(3) “Major transit city” means a city with a population of at least 400,000 in the most recent decennial census that contains at least two transit-oriented development stops.
+
+(4) “Regional transit hub district” means a district designated pursuant to subdivision (b).
+
+(5) “Transit-oriented development stop” has the same meaning as defined in Section 65912.156.
+
+(b) (1) Subject to paragraph (1) of subdivision (c), by July 1, 2027, each major transit city shall comply with the applicable of the following:
+
+(A) A major transit city with a population of at least 400,000 and less than 1,000,000 in the most recent decennial census shall do both of the following:
+
+(i) Designate at least one regional transit hub district.
+
+(ii) Ensure that the total area of all regional transit hub districts in the major transit city is at least 0.5 square miles.
+
+(B) A major transit city with a population of at least 1,000,000 and less than 2,000,000 in the most recent decennial census shall do both of the following:
+
+(i) Designate at least one regional transit hub district.
+
+(ii) Ensure that the total area of all regional transit hub districts in the major transit city is at least one square mile.
+
+(C) A major transit city with a population of at least 2,000,000 in the most recent decennial census shall do both of the following:
+
+(i) Designate at least one regional transit hub district.
+
+(ii) Ensure that the total area of all regional transit hub districts in the major transit city is at least 1.5 square miles.
+
+(2) A major transit city shall make the designation required by paragraph (1) by the applicable of the following:
+
+(A) Resolution, if the major transit city’s existing zoning code standards and zoning maps applicable to the regional transit hub district are consistent with the requirements of this section.
+
+(B) Ordinance, if one or more amendments to the major transit city’s existing zoning code standards or zoning maps applicable to the regional transit hub district are necessary to make the standards or maps consistent with the requirements of this section, in which case the ordinance shall also include those amendments.
+
+(3) (A) Subject to the requirements of this paragraph, if a major transit city has not complied with paragraph (1), then the equivalent area in a uniform radius around the city’s highest ridership transit-oriented development stop shall be deemed a regional transit hub district.
+
+(B) The area described in subparagraph (A) shall comply with all of the following:
+
+(i) It shall be located entirely within the major transit city.
+
+(ii) It shall not occupy any portion of the San Francisco Bay.
+
+(iii) It shall not occupy any portion of the Pacific Ocean.
+
+(C) The portions of the area described in subparagraph (A) that are subject to clauses (ii), (iv), and (vi), inclusive, of subparagraph (A) of paragraph (2) of subdivision (c) shall be located in an equivalent area of uniform radius closest to the city’s highest ridership transit-oriented development stop.
+
+(D) The highest ridership transit-oriented development stop described in subparagraph (A) shall be determined by measuring the cumulative total ridership for all transit operators serving the stop over the course of the 12-month period between July 1, 2026, and July 1, 2027.
+
+(4) Subject to subdivision (c), a city that is not a major transit city may designate a regional transit hub district.
+
+(5) A major transit city may designate multiple regional transit hub districts so long as they cumulatively meet the applicable requirement of paragraph (1).
+
+(6) The designation of a regional transit hub district pursuant to this subdivision, including, but not limited to, the enactment of an ordinance described in subparagraph (B) of paragraph (2), shall not be considered a “project” for the purposes of Division 13 (commencing with Section 21000) of the Public Resources Code.
+
+(c) (1) Each transit hub district shall meet all of the following requirements:
+
+(A) It shall be a contiguous area of land.
+
+(B) It shall have a land area of at least 0.25 square miles.
+
+(C) It shall contain at least one transit-oriented development stop.
+
+(2) (A) A regional transit hub district shall make a downtown housing development an allowable use and shall be subject to all of the following with respect to a downtown housing development:
+
+(i) The city shall not set a maximum height limit lower than 150 feet.
+
+(ii) At least 25 percent of the total aggregate area of all regional transit hub districts in a city shall allow a maximum height limit of at least 450 feet.
+
+(iii) The city shall not set a maximum floor area ratio lower than six.
+
+(iv) At least 25 percent of the total aggregate area of all regional hub districts in a city shall allow a maximum floor area ratio of at least 12.
+
+(v) The city shall not set a maximum density less than 200 dwelling units per acre.
+
+(vi) At least 25 percent of the total aggregate area of all regional hub districts in a city shall not have a maximum density limit.
+
+(B) The city may set other objective zoning standards, objective subdivision standards, and objective design review standards related to a downtown housing development within a transit hub district that are consistent with the requirements described in subparagraph (A).
+
+(d) Both of the following apply to a downtown housing development:
+
+(1) It may qualify for a density bonus, incentives or concessions, waivers or reductions of development standards, or parking ratios pursuant to Section 65915 or a local density bonus program, using the requirements of this section as the base density.
+
+(2) (A) Subject to subparagraph (B), it shall be eligible for streamlined ministerial approval pursuant to Section 65913.4.
+
+(B) If utilizing the streamlined ministerial approval pursuant to Section 65913.4, the project shall be exempt from subdivision (a) of that section, except as follows:
+
+(i) It shall meet the standards of paragraph (6) of that subdivision.
+
+(ii) It shall meet the standards of paragraph (8) of that subdivision.
+
+(C) (i) The local government shall, as a condition of streamlined ministerial approval of the development, require the development proponent to complete a phase I environmental assessment.
+
+(ii) If a recognized environmental condition is found, the development proponent shall complete a preliminary endangerment assessment, as defined in Section 78095 of the Health and Safety Code, prepared by an environmental assessor to determine the existence of any release of a hazardous substance on the site and to determine the potential for exposure of future occupants to significant health hazards from any nearby property or activity.
+
+(iii) If a release of a hazardous substance is found to exist on the site, the release shall be removed or any effects of the release shall be mitigated to levels required by current federal and state statutory and regulatory standards before the local government issues a certificate of occupancy.
+
+(iv) If a potential for exposure to significant hazards from surrounding properties or activities is found to exist, the effects of the potential exposure shall be mitigated to levels required by current federal and state statutory and regulatory standards before the local government issues a certificate of occupancy.
+
+(e) (1) The California Housing Finance Agency shall conduct a housing construction loan and financing study that includes, but is not limited to, all of the following:
+
+(A) An analysis of existing construction loan programs and housing construction loan programs implemented in California.
+
+(B) An assessment of current gaps in housing construction loan availability for a state housing construction loan program, including, but not limited to, gaps that impede the production of the types of housing sought to be developed.
+
+(C) A case study analysis identifying and examining appropriate precedents that address the gaps identified pursuant to subparagraph (B).
+
+(D) Recommendations for how a state construction loan program could function and facilitate multifamily rental and for-sale housing developments, including, but not limited to, all of the following:
+
+(i) Housing developments serving various income levels or serving a mix of incomes, including, but not limited to, lower, moderate, and above-moderate income earners.
+
+(ii) Housing projects of varying sizes, including, but not limited to, missing middle housing projects and large, high-rise projects with the affordability and labor standards contemplated by this section.
+
+(iii) Housing developments in various regions of the state, including, but not limited to, downtown areas served by this section.
+
+(E) An analysis of state resources needed to establish construction loans serving different housing projects described in subparagraph (D).
+
+(F) Recommendations to mitigate increased lending risk and maximize leverage of state funds.
+
+(G) Feedback and input from interested stakeholders, including, but not limited to, housing developers, labor groups, local governments, investors, insurers, and financial institutions.
+
+(H) Recommendations for implementation of a state construction loan program, including, but not limited to, actions that do not require legislation.
+
+(2) The California Housing Finance Agency shall submit the study described in paragraph (1) to the Legislature, including, but not limited to, the Assembly Housing and Community Development Committee, the Assembly Local Government Committee, the Senate Local Government Committee, and the Senate Housing Committee, by March 1, 2028, in compliance with Section 9795.
+
+(3) Pursuant to Section 10231.5, the requirement for submitting a report pursuant to this subdivision shall become inoperative on April 1, 2028.
+
+(f) This section does not limit the applicability of any local density bonus program, incentive-based zoning program, or other ministerial development standard.
+
+(g) The Legislature finds and declares that the statewide housing crisis is a matter of statewide concern and is not a municipal affair as that term is used in Section 5 of Article XI of the California Constitution. Therefore, this section applies to all cities, including charter cities.
+
+*(Added by Stats. 2026, Ch. 797, Sec. 2.   (AB 2074)   Effective January 1, 2027.)*
+
 ##### § 65913.16.
 
 (a) This section shall be known, and may be cited, as the Affordable Housing on Faith and Higher Education Lands Act of 2023.
@@ -13644,7 +14432,7 @@ The Legislature finds and declares that the development of a sufficient supply o
 
 (i) (I) If the local agency was advised in writing prior to the commencement of the action by either the Attorney General or the Department of Housing and Community Development that the local agency’s decision, action, or inaction would represent a violation of a specific housing reform law in substantially the same manner as alleged by the applicant in its lawsuit, the court shall, consistent with subclause (II), impose a fine in an amount not less than the minimum fines described in subparagraph (B) of paragraph (1) of subdivision (k) of Section 65589.5, unless the housing development projects consists of four or fewer units, in which case, the court shall impose a fine in an amount not less than fifty thousand dollars ($50,000) per violation.
 
-(II) The court shall not impose the fine described in subclause (I) unless, after the Attorney General or Department of Housing and Community Development sends the written communication to the local agency, the applicant provides written notice to the local agency of its intent to commence an action. The notice shall identify the factual elements of the dispute and the legal theory forming the basis for the allegation that the local agency’s decision, action, or inaction violated the housing reform law. The notice shall be provided to the local agency at least 60 days before commencement of the action.
+(II) The court shall not impose the fine described in subclause (I) unless, after the Attorney General or the Department of Housing and Community Development sends the written communication to the local agency, the applicant provides written notice to the local agency of its intent to commence an action. The notice shall identify the factual elements of the dispute and the legal theory forming the basis for the allegation that the local agency’s decision, action, or inaction violated the housing reform law. The notice shall be provided to the local agency at least 60 days before commencement of the action.
 
 (III) For any action commenced or intended to be commenced under this section, any period of limitation for actions under any California law shall be extended for a period of 60 days beginning on the date the applicant provides written notice, pursuant to subclause (II), to the local agency indicating its intent to commence an action.
 
@@ -13654,7 +14442,7 @@ The Legislature finds and declares that the development of a sufficient supply o
 
 (B) Notwithstanding Chapter 2 (commencing with Section 910) of Part 3 of Division 3.6 of Title 1, the applicant shall not be required to present a claim to seek the fine described in subparagraph (A).
 
-(C) Nothing in this subdivision limits the application of Section 1021.5 of the Code of Civil Procedure or limits the availability of fees to a successful party under that section.
+(C) This subdivision does not limit the application of Section 1021.5 of the Code of Civil Procedure or limit the availability of fees to a successful party under that section.
 
 (c) (1) A public agency shall not require an applicant for a housing development project to indemnify, defend, or hold harmless the public agency in any manner with respect to an action brought by the applicant, or any other person, alleging that the public agency violated the applicant’s rights or deprived the applicant of the benefits or protections provided by a housing reform law.
 
@@ -13674,7 +14462,7 @@ The Legislature finds and declares that the development of a sufficient supply o
 
 (5) “Public agency” has the same meaning as in Section 65932.
 
-*(Added by Stats. 2025, Ch. 496, Sec. 1.   (AB 712)   Effective January 1, 2026.)*
+*(Amended by Stats. 2026, Ch. 57, Sec. 63.   (SB 1433)   Effective January 1, 2027.)*
 
 ##### § 65914.4.
 
@@ -14088,7 +14876,9 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 
 ##### § 65915.
 
-(a) (1) When an applicant seeks a density bonus for a housing development within, or for the donation of land for housing within, the jurisdiction of a city, county, or city and county, that local government shall comply with this section. A city, county, or city and county shall adopt an ordinance that specifies how compliance with this section will be implemented. Except as otherwise provided in subdivision (s), failure to adopt an ordinance shall not relieve a city, county, or city and county from complying with this section.
+(a) (1) (A) When an applicant submits an application for a housing development that a city, county, or city and county determines meets at least one of the criteria described in paragraph (1) of subdivision (b) within, or includes the donation of land for housing within, the jurisdiction of a city, county, or city and county, that local government shall comply with this section.
+
+(B) A city, county, or city and county shall adopt an ordinance that specifies how compliance with this section will be implemented. Except as otherwise provided in subdivision (s), failure to adopt an ordinance shall not relieve a city, county, or city and county from complying with this section.
 
 (2) A local government shall not condition the submission, review, or approval of an application pursuant to this chapter on the preparation of an additional report or study that is not otherwise required by state law, including this section. This subdivision does not prohibit a local government from requiring an applicant to provide reasonable documentation to establish eligibility for a requested density bonus, as described in subdivision (b), and parking ratios, as described in subdivision (p).
 
@@ -14102,7 +14892,7 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 
 (D) (i) If the local government notifies the applicant that the application is deemed complete pursuant to subparagraph (C), provide the applicant with a determination as to the following matters:
 
-(I) The amount of density bonus, calculated pursuant to subdivision (f), for which the applicant is eligible.
+(I) That the project is eligible for a density bonus and the amount of density bonus, calculated pursuant to subdivision (f), for which the applicant is eligible.
 
 (II) If the applicant requests a parking ratio pursuant to subdivision (p), the parking ratio for which the applicant is eligible.
 
@@ -14112,7 +14902,7 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 
 (b) (1) A city, county, or city and county shall grant one density bonus, the amount of which shall be as specified in subdivision (f), and, if requested by the applicant and consistent with the applicable requirements of this section, incentives or concessions, as described in subdivision (d), waivers or reductions of development standards, as described in subdivision (e), and parking ratios, as described in subdivision (p), if an applicant for a housing development seeks and agrees to construct a housing development, excluding any units permitted by the density bonus awarded pursuant to this section, that will contain at least any one of the following:
 
-(A) Ten percent of the total units of a housing development, including a shared housing building development, for rental or sale to lower income households, as defined in Section 50079.5 of the Health and Safety Code.
+(A) Ten percent of the total units of a housing development, including a shared housing building development, for rental or sale to lower income households.
 
 (B) Five percent of the total units of a housing development, including a shared housing building development, for rental or sale to very low income households, as defined in Section 50105 of the Health and Safety Code.
 
@@ -14132,15 +14922,19 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 
 (II) The applicable units in the student housing development for lower income students shall be used for and occupied by lower income students.
 
-(III) The rent provided in the applicable units of the development for lower income students shall be calculated at 30 percent of 65 percent of the area median income for a single-room occupancy unit type.
+(III) (ia) The rent provided in the applicable units of the development for unshared bedrooms for lower income students shall not exceed the 65 percent of area median income rent limit for an efficiency unit, as established by the California Tax Credit Allocation Committee.
+
+(ib) The rent provided in applicable units of the development for lower income units in a shared bedroom shall not exceed 65 percent of the area median income rent limit for an efficiency unit, as established by the California Tax Credit Allocation Committee, divided by the number of beds in the shared bedroom.
+
+(ic) For the purpose of this subclause, the applicable percent of the area median income for any percentage that is not published by the California Tax Credit Allocation Committee shall be determined by applying that percentage as a multiplication factor to the area median income published by the California Tax Credit Allocation Committee for the area in which the student housing development is located.
 
 (IV) The development shall provide priority for the applicable affordable units for lower income students experiencing homelessness. A homeless service provider, as defined in paragraph (3) of subdivision (e) of Section 103577 of the Health and Safety Code, or institution of higher education that has knowledge of a person’s homeless status may verify a person’s status as homeless for purposes of this subclause.
 
 (V) The student housing development is not located on a site that pursuant to paragraph (3) of subdivision (c) would require replacement units for projects with greater than a 35-percent density bonus.
 
-(ii) For purposes of calculating a density bonus granted pursuant to this subparagraph, the term “unit” as used in this section means one rental bed and its pro rata share of associated common area facilities. The units described in this subparagraph are subject to a recorded affordability restriction of 55 years, which shall not tie any rental bed reserved for lower income students to a specific bedroom. Notwithstanding any other law, an affordability restriction provision, state or county law or policy, or property management policy shall not prevent a lower income student from sharing a room or unit with a nonlower income student. Any attempted waiver of the requirements of this clause is void as against public policy.
+(ii) For purposes of calculating a density bonus granted pursuant to this subparagraph, the term “unit” as used in this section means one rental bed and its pro rata share of associated common area facilities. The units described in this subparagraph are subject to a recorded affordability restriction of 55 years, which shall not tie any rental bed reserved for lower income students to a specific bedroom. Notwithstanding any other law, an affordability restriction provision, state or county law or policy, or property management policy shall not prevent a lower income student from sharing a room or unit with a non-lower income student. Any attempted waiver of the requirements of this clause is void as against public policy.
 
-(G) One hundred percent of all units in the development, including total units and density bonus units, but exclusive of a manager’s unit or units, are for lower income households, as defined by Section 50079.5 of the Health and Safety Code, except that up to 20 percent of the units in the development, including total units and density bonus units, may be for moderate-income households, as defined in Section 50053 of the Health and Safety Code. For purposes of this subparagraph, “development” includes a shared housing building development.
+(G) One hundred percent of all units in the development, including total units and density bonus units, but exclusive of a manager’s unit or units, are for lower income households, except that up to 20 percent of the units in the development, including total units and density bonus units, may be for moderate-income households. For purposes of this subparagraph, “development” includes a shared housing building development.
 
 (2) For purposes of calculating the amount of the density bonus pursuant to subdivision (f), an applicant who requests a density bonus pursuant to this subdivision shall elect whether the bonus shall be awarded on the basis of subparagraph (A), (B), (C), (D), (E), (F), or (G) of paragraph (1).
 
@@ -14180,7 +14974,7 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 
 (iv) For purposes of this subdivision, the local government’s proportionate share of appreciation shall be equal to the ratio of the local government’s initial subsidy to the fair market value of the home at the time of initial sale.
 
-(v) If the unit is purchased or developed by a qualified nonprofit housing corporation pursuant to clause (ii) of subparagraph (A) the local government may enter into a contract with the qualified nonprofit housing corporation under which the qualified nonprofit housing corporation would recapture any initial subsidy and its proportionate share of appreciation if the qualified nonprofit housing corporation is required to use 100 percent of the proceeds to promote home ownership for lower income households as defined by Section 50079.5 of the Health and Safety Code within the jurisdiction of the local government.
+(v) If the unit is purchased or developed by a qualified nonprofit housing corporation pursuant to clause (ii) of subparagraph (A) the local government may enter into a contract with the qualified nonprofit housing corporation under which the qualified nonprofit housing corporation would recapture any initial subsidy and its proportionate share of appreciation if the qualified nonprofit housing corporation is required to use 100 percent of the proceeds to promote home ownership for lower income households within the jurisdiction of the local government.
 
 (3) (A) Except as provided in subclause (V) of clause (i) of subparagraph (F) of paragraph (1) of subdivision (b), an applicant shall be ineligible for a density bonus or any other incentives or concessions under this section if the housing development is proposed on any property that includes a parcel or parcels on which rental dwelling units are located or, if the dwelling units have been vacated or demolished in the five-year period preceding the application, have been subject to a recorded covenant, ordinance, or law that restricts rents to levels affordable to persons and families of lower or very low income; subject to any other form of rent or price control through a public entity’s valid exercise of its police power; or occupied by lower or very low income households, unless the proposed housing development replaces those units, and either of the following applies:
 
@@ -14226,9 +15020,11 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 
 (F) Four incentives or concessions for projects that include at least 16 percent of the units for very low income households or at least 45 percent for persons and families of moderate income in a development in which the units are for sale.
 
-(3) The applicant may initiate judicial proceedings if the city, county, or city and county refuses to grant a requested density bonus, incentive, or concession. If a court finds that the refusal to grant a requested density bonus, incentive, or concession is in violation of this section, the court shall award the plaintiff reasonable attorney’s fees and costs of suit. This subdivision shall not be interpreted to require a local government to grant an incentive or concession that has a specific, adverse impact, as defined in paragraph (2) of subdivision (d) of Section 65589.5, upon health or safety, and for which there is no feasible method to satisfactorily mitigate or avoid the specific, adverse impact. This subdivision shall not be interpreted to require a local government to grant an incentive or concession that would have an adverse impact on any real property that is listed in the California Register of Historical Resources. The city, county, or city and county shall establish procedures for carrying out this section that shall include legislative body approval of the means of compliance with this section.
+(3) A project that is eligible for incentives and concessions pursuant to subparagraph (A), (B), (C), (D), or (F) of paragraph (2) that includes units for sale for the respective income requirement in the appropriate subparagraph shall receive two additional incentives.
 
-(4) The city, county, or city and county shall bear the burden of proof for the denial of a requested concession or incentive.
+(4) The applicant may initiate judicial proceedings if the city, county, or city and county refuses to grant a requested density bonus, incentive, or concession. If a court finds that the refusal to grant a requested density bonus, incentive, or concession is in violation of this section, the court shall award the plaintiff reasonable attorney’s fees and costs of suit. This subdivision shall not be interpreted to require a local government to grant an incentive or concession that has a specific, adverse impact, as defined in paragraph (2) of subdivision (d) of Section 65589.5, upon health or safety, and for which there is no feasible method to satisfactorily mitigate or avoid the specific, adverse impact. This subdivision shall not be interpreted to require a local government to grant an incentive or concession that would have an adverse impact on any real property that is listed in the California Register of Historical Resources. The city, county, or city and county shall establish procedures for carrying out this section that shall include legislative body approval of the means of compliance with this section.
+
+(5) The city, county, or city and county shall bear the burden of proof for the denial of a requested concession or incentive.
 
 (e) (1) In no case may a city, county, or city and county apply any development standard that will have the effect of physically precluding the construction of a development meeting the criteria of subdivision (b) at the densities or with the concessions or incentives permitted by this section. Subject to paragraph (3), an applicant may submit to a city, county, or city and county a proposal for the waiver or reduction of development standards that will have the effect of physically precluding the construction of a development meeting the criteria of subdivision (b) at the densities or with the concessions or incentives permitted under this section, and may request a meeting with the city, county, or city and county. If a court finds that the refusal to grant a waiver or reduction of development standards is in violation of this section, the court shall award the plaintiff reasonable attorney’s fees and costs of suit. This subdivision shall not be interpreted to require a local government to waive or reduce development standards if the waiver or reduction would have a specific, adverse impact, as defined in paragraph (2) of subdivision (d) of Section 65589.5, upon health or safety, and for which there is no feasible method to satisfactorily mitigate or avoid the specific, adverse impact. This subdivision shall not be interpreted to require a local government to waive or reduce development standards that would have an adverse impact on any real property that is listed in the California Register of Historical Resources, or to grant any waiver or reduction that would be contrary to state or federal law.
 
@@ -14236,7 +15032,9 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 
 (3) A housing development that receives a waiver from any maximum controls on density pursuant to clause (ii) of subparagraph (D) of paragraph (3) of subdivision (f) shall only be eligible for a waiver or reduction of development standards as provided in subparagraph (D) of paragraph (2) of subdivision (d) and clause (ii) of subparagraph (D) of paragraph (3) of subdivision (f), unless the city, county, or city and county agrees to additional waivers or reductions of development standards.
 
-(f) For the purposes of this chapter, “density bonus” means a density increase over the otherwise maximum allowable gross residential density, as of the date of application by the applicant to the city, county, or city and county, or, if elected by the applicant, a lesser percentage of density increase, including, but not limited to, no increase in density. The amount of density increase to which the applicant is entitled shall vary according to the amount by which the percentage of affordable housing units exceeds the percentage established in subdivision (b).
+(4) The granting of a waiver or reduction of development standards shall not be discretionary and shall not require or be interpreted to require a general plan amendment, local coastal plan amendment pursuant to the California Coastal Act (Division 20 (commencing with Section 30000) of the Public Resources Code), zoning change, study, or other discretionary approval or environmental review under the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code).
+
+(f) For the purposes of this chapter, “density bonus” means a density increase over the otherwise maximum allowable gross residential density, as of the date of application by the applicant to the city, county, or city and county, or, if elected by the applicant, a lesser percentage of density increase, including, but not limited to, no increase in density. When an applicant provides a base density study pursuant to paragraph (7) of subdivision (o), the applicant may elect to receive a density bonus in the form of a percentage increase in maximum floor area ratio. The amount of density increase or floor area ratio increase to which the applicant is entitled shall vary according to the amount by which the percentage of affordable housing units exceeds the percentage established in subdivision (b).
 
 (1) For housing developments meeting the criteria of subparagraph (A) of paragraph (1) of subdivision (b), the density bonus shall be calculated as follows:
 
@@ -14336,7 +15134,9 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 | 43 | 46.25 |
 | 44 | 50 |
 
-(5) All density calculations resulting in fractional units shall be rounded up to the next whole number. The granting of a density bonus shall not require, or be interpreted, in and of itself, to require a general plan amendment, local coastal plan amendment, zoning change, or other discretionary approval.
+(5) All density bonus calculations resulting in fractional units shall be rounded up to the next whole number.
+
+(6) The granting of a density bonus shall not be discretionary and shall not require or be interpreted to require a general plan amendment, local coastal plan amendment, zoning change, or other discretionary approval or environmental review under the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code).
 
 (g) (1) When an applicant for a tentative subdivision map, parcel map, or other residential development approval donates land to a city, county, or city and county in accordance with this subdivision, the applicant shall be entitled to a 15-percent increase above the otherwise maximum allowable residential density for the entire development, as follows:
 
@@ -14398,21 +15198,43 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 
 (4) “Childcare facility,” as used in this section, means a child daycare facility other than a family daycare home, including, but not limited to, infant centers, preschools, extended daycare facilities, and schoolage childcare centers.
 
-(i) “Housing development,” as used in this section, means a development project for five or more residential units, including mixed-use developments. For the purposes of this section, “housing development” also includes a subdivision or common interest development, as defined in Section 4100 of the Civil Code, approved by a city, county, or city and county and consists of residential units or unimproved residential lots and either a project to substantially rehabilitate and convert an existing commercial building to residential use or the substantial rehabilitation of an existing multifamily dwelling, as defined in subdivision (d) of Section 65863.4, where the result of the rehabilitation would be a net increase in available residential units. For the purpose of calculating a density bonus, the residential units shall be on contiguous sites that are the subject of one development application, but do not have to be based upon individual subdivision maps or parcels. The density bonus shall be permitted in geographic areas of the housing development other than the areas where the units for the lower income households are located.
+(i) (1) “Housing development,” as used in this section, means a development project for five or more residential units, including mixed-use developments. For the purposes of this section, “housing development” also includes a subdivision or common interest development, as defined in Section 4100 of the Civil Code, approved by a city, county, or city and county and consists of residential units or unimproved residential lots and either a project to substantially rehabilitate and convert an existing commercial building to residential use or the substantial rehabilitation of an existing multifamily dwelling, as defined in subdivision (d) of Section 65863.4, where the result of the rehabilitation would be a net increase in available residential units.
 
-(j) (1) The granting of a concession or incentive shall not require or be interpreted, in and of itself, to require a general plan amendment, local coastal plan amendment, zoning change, study, or other discretionary approval. For purposes of this subdivision, “study” does not include reasonable documentation to establish eligibility for the concession or incentive or to demonstrate that the incentive or concession meets the definition set forth in subdivision (k). This provision is declaratory of existing law.
+(2) The density bonus, incentives or concessions, and waivers or reductions of development standards shall be on sites that are the subject of the same housing development.
+
+(A) The density bonus shall be permitted anywhere in the geographic areas of the same housing development, including areas outside of the areas where the units for the lower income households are located.
+
+(B) The incentives or concessions, and waivers or reductions of development standards, shall be permitted anywhere in the geographic areas of the same housing development, including areas outside of the areas where the housing units are located.
+
+(C) This paragraph applies to both of the following:
+
+(i) Either of the following:
+
+(I) Housing development projects contained on one site and developed by the same applicant.
+
+(II) For a multi-phase housing development project, the applicant has provided reasonable documentation to establish the fiscal interconnectedness of the project components.
+
+(ii) Housing development projects where the applicant has entered into an enforceable legal commitment to develop the affordable units prior to the completion of all phases of the development.
+
+(j) (1) (A) The granting of a concession or incentive shall not be discretionary and shall not require or be interpreted to require a general plan amendment, local coastal plan amendment, zoning change, study, or other discretionary approval or environmental review under the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code).
+
+(B) For purposes of this subdivision, “study” does not include reasonable documentation to establish eligibility for the concession or incentive or to demonstrate that the incentive or concession meets the definition set forth in subdivision (k). This provision is declaratory of existing law.
 
 (2) Except as provided in subdivisions (d) and (e), the granting of a density bonus shall not require or be interpreted to require the waiver of a local ordinance or provisions of a local ordinance unrelated to development standards.
 
 (k) For the purposes of this chapter, concession or incentive means any of the following:
 
-(1) A reduction in site development standards or a modification of zoning code requirements or architectural design requirements that exceed the minimum building standards approved by the California Building Standards Commission as provided in Part 2.5 (commencing with Section 18901) of Division 13 of the Health and Safety Code, including, but not limited to, a reduction in setback and square footage requirements and in the ratio of vehicular parking spaces that would otherwise be required that results in identifiable and actual cost reductions, to provide for affordable housing costs, as defined in Section 50052.5 of the Health and Safety Code, or for rents for the targeted units to be set as specified in subdivision (c).
+(1) (A) A reduction in site development standards or a modification of zoning code requirements or architectural design requirements that exceed the minimum building standards approved by the California Building Standards Commission as provided in Part 2.5 (commencing with Section 18901) of Division 13 of the Health and Safety Code, including, but not limited to, a reduction in setback and square footage requirements and in the ratio of vehicular parking spaces that would otherwise be required that results in identifiable and actual cost reductions, to provide for affordable housing costs, as defined in Section 50052.5 of the Health and Safety Code, or for rents for the targeted units to be set as specified in subdivision (c).
+
+(B) The reduction or modification in subparagraph (A) shall not, for any building over 85 feet in height above grade, include or relate to a labor standard, as that term is defined in Section 1205 of the Labor Code, that has been adopted by the local government entity. For purposes of this subparagraph, the applicable labor standards are those that do not exceed the requirements of paragraph (8) of subdivision (a) of Section 65913.4, as those requirements existed on December 31, 2025.
 
 (2) Approval of mixed-use zoning in conjunction with the housing project if commercial, office, industrial, or other land uses will reduce the cost of the housing development and if the commercial, office, industrial, or other land uses are compatible with the housing project and the existing or planned development in the area where the proposed housing project will be located.
 
-(3) Other regulatory incentives or concessions proposed by the developer or the city, county, or city and county that result in identifiable and actual cost reductions to provide for affordable housing costs, as defined in Section 50052.5 of the Health and Safety Code, or for rents for the targeted units to be set as specified in subdivision (c).
+(3) (A) Other regulatory incentives or concessions proposed by the developer or the city, county, or city and county that result in identifiable and actual cost reductions to provide for affordable housing costs, as defined in Section 50052.5 of the Health and Safety Code, or for rents for the targeted units to be set as specified in subdivision (c).
 
-(l) (1) (A) A concession or incentive shall not result in a proposed project with a commercial floor area ratio that is greater than two and a half times the premises’ current allowed base zone commercial floor area ratio.
+(B) The regulatory incentive or concession in subparagraph (A) shall not, for any building over 85 feet in height above grade, include or relate to a labor standard, as that term is defined in Section 1205 of the Labor Code, that has been adopted by the local government entity. For purposes of this subparagraph, the applicable labor standards are those that do not exceed the requirements of paragraph (8) of subdivision (a) of Section 65913.4, as those requirements existed on December 31, 2025.
+
+(l) (1) (A) A concession or incentive shall not result in a proposed project with a commercial floor area ratio that is greater than two and one-half times the premises’ current allowed base zone commercial floor area ratio.
 
 (B) This paragraph shall not apply to proposed projects that have submitted a preliminary application or an entitlement application prior to January 1, 2026.
 
@@ -14428,21 +15250,31 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 
 (1) “Designated county” includes the Counties of Alameda, Contra Costa, Los Angeles, Marin, Napa, Orange, Riverside, Sacramento, San Bernardino, San Diego, San Mateo, Santa Barbara, Santa Clara, Solano, Sonoma, and Ventura, and the City and County of San Francisco.
 
-(2) “Development standard” includes a site or construction condition, including, but not limited to, a height limitation, a setback requirement, a floor area ratio, an onsite open-space requirement, a minimum lot area per unit requirement, or a parking ratio that applies to a residential development pursuant to any ordinance, general plan element, specific plan, charter, or other local condition, law, policy, resolution, or regulation that is adopted by the local government or that is enacted by the local government’s electorate exercising its local initiative or referendum power, whether that power is derived from the California Constitution, statute, or the charter or ordinances of the local government.
+(2) (A) “Development standard” includes a site or construction condition, including, but not limited to, a height limitation, a setback requirement, a floor area ratio, an onsite open-space requirement, a minimum lot area per unit requirement, or a parking ratio that applies to a residential development pursuant to any ordinance, general plan element, specific plan, charter, or other local condition, law, policy, resolution, or regulation that is adopted by the local government or that is enacted by the local government’s electorate exercising its local initiative or referendum power, whether that power is derived from the California Constitution, statute, or the charter or ordinances of the local government.
+
+(B) Notwithstanding subparagraph (A), when a density bonus is received in the form of increased maximum floor area ratio, floor area ratio shall not be considered a development standard.
 
 (3) “Located within one-half mile of a major transit stop” means that any point on a proposed development, for which an applicant seeks a density bonus, other incentives or concessions, waivers or reductions of development standards, or a vehicular parking ratio pursuant to this section, is within one-half mile of any point on the property on which a major transit stop is located, including any parking lot owned by the transit authority or other local agency operating the major transit stop.
 
-(4) “Lower income student” means a student who has a household income and asset level that does not exceed the level for Cal Grant A or Cal Grant B award recipients as set forth in subdivision (k) of Section 69432.7 of the Education Code. The eligibility of a student to occupy a unit for lower income students under this section shall be verified by an affidavit, award letter, or letter of eligibility provided by the institution of higher education in which the student is enrolled or by the Student Aid Commission that the student receives or is eligible for financial aid, including an institutional grant or fee waiver from the college or university, the Student Aid Commission, or the federal government.
+(4) “Lower income household” has the same meaning as the term is defined in Section 50079.5 of the Health and Safety Code.
 
-(5) “Major transit stop” has the same meaning as defined in subdivision (b) of Section 21155 of the Public Resources Code.
+(5) “Lower income student” means a student who has a household income and asset level that does not exceed the level for Cal Grant A or Cal Grant B award recipients as set forth in subdivision (k) of Section 69432.7 of the Education Code. The eligibility of a student to occupy a unit for lower income students under this section shall be verified by an affidavit, award letter, or letter of eligibility provided by the institution of higher education in which the student is enrolled or by the Student Aid Commission that the student receives or is eligible for financial aid, including an institutional grant or fee waiver from the college or university, the Student Aid Commission, or the federal government.
 
-(6) “Maximum allowable residential density” or “base density” means the greatest number of units allowed under the zoning ordinance, specific plan, or land use element of the general plan, or, if a range of density is permitted, means the greatest number of units allowed by the specific zoning range, specific plan, or land use element of the general plan applicable to the project. Density shall be determined using dwelling units per acre. However, if the applicable zoning ordinance, specific plan, or land use element of the general plan does not provide a dwelling-units-per-acre standard for density, then the local agency shall calculate the number of units by:
+(6) “Major transit stop” has the same meaning as defined in subdivision (b) of Section 21155 of the Public Resources Code.
+
+(7) “Maximum allowable residential density” or “base density” means the greatest number of units allowed under the zoning ordinance, specific plan, or land use element of the general plan, or, if a range of density is permitted, means the greatest number of units allowed by the specific zoning range, specific plan, or land use element of the general plan applicable to the project. Density shall be determined using dwelling units per acre. However, if the applicable zoning ordinance, specific plan, or land use element of the general plan does not provide a dwelling-units-per-acre standard for density, or an applicant elects to provide a base density study, then the local agency shall calculate the number of units by:
 
 (A) Estimating the realistic development capacity of the site based on the objective development standards applicable to the project, including, but not limited to, floor area ratio, site coverage, maximum building height and number of stories, building setbacks and stepbacks, public and private open-space requirements, minimum percentage or square footage of any nonresidential component, and parking requirements, unless not required for the base project. Parking requirements shall include considerations regarding number of spaces, location, design, type, and circulation. A developer may provide a base density study and the local agency shall accept it, provided that it includes all applicable objective development standards.
 
 (B) Maintaining the same average unit size and other project details relevant to the base density study, excepting those that may be modified by waiver or concession to accommodate the bonus units, in the proposed project as in the study.
 
-(7) (A) (i) “Shared housing building” means a residential or mixed-use structure, with five or more shared housing units and one or more common kitchens and dining areas designed for permanent residence of more than 30 days by its tenants. The kitchens and dining areas within the shared housing building shall be able to adequately accommodate all residents. If a local ordinance further restricts the attributes of a shared housing building beyond the requirements established in this section, the local definition shall apply to the extent that it does not conflict with the requirements of this section.
+(8) “Moderate-income household” has the same meaning as the term is defined in Section 50053 of the Health and Safety Code.
+
+(9) (i) “Moderate-income student” means a student who is not claimed as a dependent on a parent’s or guardian’s federal or state income tax return and the student’s income does not exceed 120 percent of the area median income for the student’s household size.
+
+(ii) For the purposes of this paragraph, 120 percent of the area median income shall be calculated by applying a multiplication factor of 1.2 to the area median income published by the California Tax Credit Allocation Committee, for the area in which the student housing development is located.
+
+(10) (A) (i) “Shared housing building” means a residential or mixed-use structure, with five or more shared housing units and one or more common kitchens and dining areas designed for permanent residence of more than 30 days by its tenants. The kitchens and dining areas within the shared housing building shall be able to adequately accommodate all residents. If a local ordinance further restricts the attributes of a shared housing building beyond the requirements established in this section, the local definition shall apply to the extent that it does not conflict with the requirements of this section.
 
 (ii) A “shared housing building” may include other dwelling units that are not shared housing units, provided that those dwelling units do not occupy more than 25 percent of the floor area of the shared housing building. A shared housing building may include 100 percent shared housing units.
 
@@ -14450,9 +15282,9 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 
 (ii) “Shared housing unit” for purposes of a residential care facility for the elderly, as defined in Section 1569.2 of the Health and Safety Code, includes a unit without an individual kitchen where a unit may be shared by unrelated persons, and a unit where a room that may be shared by unrelated persons meets the “minimum room area” requirements of clause (i).
 
-(8) “Student housing development” means a development that contains bedrooms containing two or more bedspaces that have a shared or private bathroom, access to a shared or private living room and laundry facilities, and access to a shared or private kitchen.
+(11) “Student housing development” means a development that contains bedrooms containing two or more bedspaces that have a shared or private bathroom, access to a shared or private living room and laundry facilities, and access to a shared or private kitchen.
 
-(9) (A) “Total units” or “total dwelling units” means a calculation of the number of units that:
+(12) (A) “Total units” or “total dwelling units” means a calculation of the number of units that:
 
 (i) Excludes a unit added by a density bonus awarded pursuant to this section or any local law granting a greater density bonus.
 
@@ -14460,7 +15292,9 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 
 (B) For purposes of calculating a density bonus granted pursuant to this section for a shared housing building, “unit” means one shared housing unit and its pro rata share of associated common area facilities.
 
-(10) “Very low vehicle travel area” means an urbanized area, as designated by the United States Census Bureau, where the existing residential development generates vehicle miles traveled per capita that is below 85 percent of either regional vehicle miles traveled per capita or city vehicle miles traveled per capita. For purposes of this paragraph, “area” may include a travel analysis zone, hexagon, or grid. For the purposes of determining “regional vehicle miles traveled per capita” pursuant to this paragraph, a “region” is the entirety of incorporated and unincorporated areas governed by a multicounty or single-county metropolitan planning organization, or the entirety of the incorporated and unincorporated areas of an individual county that is not part of a metropolitan planning organization.
+(13) “Very low income household” has the same meaning as the term is defined in Section 50105 of the Health and Safety Code.
+
+(14) “Very low vehicle travel area” means an urbanized area, as designated by the United States Census Bureau, where the existing residential development generates vehicle miles traveled per capita that is below 85 percent of either regional vehicle miles traveled per capita or city vehicle miles traveled per capita. For purposes of this paragraph, “area” may include a travel analysis zone, hexagon, or grid. For the purposes of determining “regional vehicle miles traveled per capita” pursuant to this paragraph, a “region” is the entirety of incorporated and unincorporated areas governed by a multicounty or single-county metropolitan planning organization, or the entirety of the incorporated and unincorporated areas of an individual county that is not part of a metropolitan planning organization.
 
 (p) (1) Except as provided in paragraphs (2), (3), and (4), upon the request of the developer, a city, county, or city and county shall not require a vehicular parking ratio, inclusive of parking for persons with a disability and guests, of a development meeting the criteria of subdivisions (b) and (c), that exceeds the following ratios:
 
@@ -14472,7 +15306,7 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 
 (D) One bedspace in a student housing development: zero parking spaces.
 
-(2) (A) Notwithstanding paragraph (1), if a development includes at least 20 percent low-income units for housing developments meeting the criteria of subparagraph (A) of paragraph (1) of subdivision (b) or at least 11 percent very low income units for housing developments meeting the criteria of subparagraph (B) of paragraph (1) of subdivision (b), is located within one-half mile of a major transit stop, and there is unobstructed access to the major transit stop from the development, then, upon the request of the developer, a city, county, or city and county shall not impose a vehicular parking ratio, inclusive of parking for persons with a disability and guests, that exceeds 0.5 spaces per unit. Notwithstanding paragraph (1), if a development includes at least 40 percent moderate-income units for housing developments meeting the criteria of subparagraph (D) of paragraph (1) of subdivision (b), is located within one-half mile of a major transit stop, as defined in subdivision (b) of Section 21155 of the Public Resources Code, and the residents of the development have unobstructed access to the major transit stop from the development then, upon the request of the developer, a city, county, or city and county shall not impose a vehicular parking ratio, inclusive of parking for persons with a disability and guests, that exceeds 0.5 spaces per bedroom.
+(2) (A) Notwithstanding paragraph (1), if a development includes at least 20 percent low-income units for housing developments meeting the criteria of subparagraph (A) of paragraph (1) of subdivision (b) or at least 11 percent very low income units for housing developments meeting the criteria of subparagraph (B) of paragraph (1) of subdivision (b), is located within one-half mile of a major transit stop, and there is unobstructed access to the major transit stop from the development, then, upon the request of the developer, a city, county, or city and county shall not impose a vehicular parking ratio, inclusive of parking for persons with a disability and guests, that exceeds 0.5 spaces per unit. Notwithstanding paragraph (1), if a development includes at least 40 percent moderate-income units for housing developments meeting the criteria of subparagraph (D) of paragraph (1) of subdivision (b), is located within one-half mile of a major transit stop, as defined in subdivision (b) of Section 21155 of the Public Resources Code, and the residents of the development have unobstructed access to the major transit stop from the development, then, upon the request of the developer, a city, county, or city and county shall not impose a vehicular parking ratio, inclusive of parking for persons with a disability and guests, that exceeds 0.5 spaces per bedroom.
 
 (B) For purposes of this subdivision, “unobstructed access to the major transit stop” means a resident is able to access the major transit stop without encountering natural or constructed impediments. For purposes of this subparagraph, “natural or constructed impediments” includes, but is not limited to, freeways, rivers, mountains, and bodies of water, but does not include residential structures, shopping centers, parking lots, or rails used for transit.
 
@@ -14500,21 +15334,39 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 
 (s) Notwithstanding any other law, if a city, including a charter city, county, or city and county has adopted an ordinance or a housing program, or both an ordinance and a housing program, that incentivizes the development of affordable housing that allows for density bonuses that exceed the density bonuses required by the version of this section effective through December 31, 2020, that city, county, or city and county is not required to amend or otherwise update its ordinance or corresponding affordable housing incentive program to comply with the amendments made to this section by the act adding this subdivision, and is exempt from complying with the incentive and concession calculation amendments made to this section by the act adding this subdivision as set forth in subdivision (d), particularly subparagraphs (B) and (C) of paragraph (2) of that subdivision, and the amendments made to the density tables under subdivision (f).
 
-(t) When an applicant proposes to construct a housing development that conforms to the requirements of subparagraph (A) or (B) of paragraph (1) of subdivision (b) that is a shared housing building, the city, county, or city and county shall not require any minimum unit size requirements or minimum bedroom requirements that are in conflict with paragraph (7) of subdivision (o).
+(t) When an applicant proposes to construct a housing development that conforms to the requirements of subparagraph (A) or (B) of paragraph (1) of subdivision (b) that is a shared housing building, the city, county, or city and county shall not require any minimum unit size requirements or minimum bedroom requirements that are in conflict with paragraph (9) of subdivision (o).
 
 (u) (1) The Legislature finds and declares that the intent behind the Density Bonus Law is to allow public entities to reduce or even eliminate subsidies for a particular project by allowing a developer to include more total units in a project than would otherwise be allowed by the local zoning ordinance in exchange for affordable units. It further reaffirms that the intent is to cover at least some of the financing gap of affordable housing with regulatory incentives, rather than additional public subsidy.
 
 (2) It is therefore the intent of the Legislature to make modifications to the Density Bonus Law by the act adding this subdivision to further incentivize the construction of very low, low-, and moderate-income housing units. It is further the intent of the Legislature in making these modifications to the Density Bonus Law to ensure that any additional benefits conferred upon a developer are balanced with the receipt of a public benefit in the form of adequate levels of affordable housing. The Legislature further intends that these modifications will ensure that the Density Bonus Law creates incentives for the construction of more housing across all areas of the state.
 
-(v) (1) Provided that the resulting housing development would not restrict more than 50 percent of the total units to moderate-income, lower income, or very low income households, a city, county, or city and county shall grant an additional density bonus calculated pursuant to paragraph (2) when an applicant proposes to construct a housing development that conforms to the requirements of paragraph (1) of subdivision (b), agrees to include additional rental or for-sale units affordable to very low income households or moderate-income households, and meets any of the following requirements:
+(v) (1) (A) A city, county, or city and county shall grant an additional density bonus calculated pursuant to paragraph (2) when an applicant proposes to construct a housing development that conforms to the requirements of paragraph (1) of subdivision (b), agrees to include additional rental or for-sale units affordable to very low income households or moderate-income households, and meets any of the following requirements:
 
-(A) The housing development conforms to the requirements of subparagraph (A) of paragraph (1) of subdivision (b) and provides 24 percent of the total units to lower income households.
+(i) The housing development conforms to the requirements of subparagraph (A) of paragraph (1) of subdivision (b) and provides 24 percent of the total units to lower income households.
 
-(B) The housing development conforms to the requirements of subparagraph (B) of paragraph (1) of subdivision (b) and provides 15 percent of the total units to very low income households.
+(ii) The housing development conforms to the requirements of subparagraph (B) of paragraph (1) of subdivision (b) and provides 15 percent of the total units to very low income households.
 
-(C) The housing development conforms to the requirements of subparagraph (D) of paragraph (1) of subdivision (b) and provides 44 percent of the total units to moderate-income households.
+(iii) The housing development conforms to the requirements of subparagraph (D) of paragraph (1) of subdivision (b) and provides 44 percent of the total units to moderate-income households.
 
-(2) A city, county, or city and county shall grant an additional density bonus for a housing development that meets the requirements of paragraph (1), calculated as follows:
+(B) Provided that the resulting student housing development would not restrict more than 50 percent of the total units to moderate-income or lower income students, a city, county, or city and county shall grant an additional density bonus calculated pursuant to paragraph (2) when an applicant proposes to construct a student housing development that meets all of the following criteria:
+
+(i) The student housing development conforms to the requirements of subparagraph (F) of paragraph (1) of subdivision (b).
+
+(ii) The student housing development provides 24 percent of the total units to lower income students.
+
+(iii) The applicant agrees to include additional rental units affordable to moderate-income students.
+
+(iv) (I) The rent provided in the applicable units of the development for unshared bedrooms for moderate-income students shall not exceed the 100 percent of area median income rent limit for an efficiency unit, as established by the California Tax Credit Allocation Committee.
+
+(II) The rent provided in the applicable units of the development for moderate-income students in a shared bedroom shall not exceed 100 percent of the area median income rent limit for an efficiency unit, as established by the California Tax Credit Allocation Committee, divided by the number of beds in the shared bedroom.
+
+(v) The student housing development is located within a campus development zone, as defined by Section 65912.101.
+
+(vi) The student housing development is not located on a site identified in the city’s or county’s housing element as suitable for the development of units for lower income households.
+
+(vii) For purposes of calculating a density bonus granted pursuant to this subparagraph, the term “unit” means one rental bed and its pro rata share of associated common area facilities. The units described in this subparagraph shall be subject to a recorded affordability restriction of 55 years, which shall not tie any rental bed reserved for lower income students to a specific bedroom. Notwithstanding any other law, an affordability restriction provision, state or county law or policy, or property management policy shall not prevent a lower income student from sharing a room or unit with a nonlower income student. Any attempted waiver of the requirements of this clause is void as against public policy.
+
+(2) A city, county, or city and county shall grant an additional density bonus for a housing development or a student housing development that meets the requirements of paragraph (1), calculated as follows:
 
 | Percentage Very Low Income Units | Percentage Density Bonus |
 | --- | --- |
@@ -14541,7 +15393,9 @@ This chapter offers an optional streamlined, ministerial approval process. This 
 
 (4) The additional density bonus required under this subdivision shall be calculated using the number of units excluding any density bonus awarded by this section.
 
-*(Amended by Stats. 2025, Ch. 486, Sec. 1.5.   (AB 87)   Effective January 1, 2026.)*
+(5) More deeply affordable units may be substituted for less deeply affordable units to satisfy the moderate-income unit percentage calculated pursuant to paragraph (2) if all other conditions of this subdivision are met.
+
+*(Amended by Stats. 2026, Ch. 1032, Sec. 1.3.   (SB 1383)   Effective January 1, 2027.)*
 
 ##### § 65915.1.
 
@@ -14596,6 +15450,26 @@ If permitted by local ordinance, nothing in Section 65915 shall be construed to 
 (e) A city, county, or city and county that is not collecting a monitoring fee pursuant to this section shall not have any obligation to monitor a housing development for compliance with Section 65915.
 
 *(Amended by Stats. 2025, Ch. 67, Sec. 108.   (AB 1170)   Effective January 1, 2026.)*
+
+##### § 65915.4.
+
+(a) (1) Notwithstanding subparagraph (A) of paragraph (2) of subdivision (c) of Section 65915, an applicant may alternatively agree to ensure, and the city, county, or city and county shall ensure, that a for-sale unit that qualified the applicant for the award of the density bonus is purchased by a nonprofit housing corporation organized pursuant to Section 501(c)(3) of the Internal Revenue Code that receives a welfare exemption under Section 214.15 of the Revenue and Taxation Code for properties to be sold to, and occupied by, extremely low, very low, or lower income families who participate in a below market interest rate loan program that incorporates within their contracts for initial purchase a repurchase option that requires a subsequent purchaser of the property that desires to resell or convey the property to offer the nonprofit corporation the right to repurchase the property prior to selling or conveying that property to any other purchaser pursuant to an equity sharing agreement and affordability restrictions on the sale and conveyance of the property that ensure that the property will be preserved for lower income housing for at least 45 years for owner-occupied housing units and will be sold or resold only to persons or families of extremely low, very low, or lower income, as defined in Section 50052.5 of the Health and Safety Code.
+
+(2) An equity sharing agreement under this section shall, at a minimum, include in the real property deed restriction a provision for homeowners to recover their investments in home maintenance or improvements, ensuring that the homeowner receives a minimum of 20 percent of the property value increase during their term of ownership.
+
+(b) The local government shall enforce an equity sharing agreement required pursuant to this section, unless it is in conflict with the requirements of another public funding source or law or may defer to the recapture provisions of the public funding source. The following shall apply to the equity sharing agreement:
+
+(1) Upon resale, the seller of the unit shall retain the value of any improvements, the downpayment, and the seller’s proportionate share of appreciation.
+
+(2) Except as provided in paragraph (5), the local government shall recapture any initial subsidy, as defined in paragraph (3), and its proportionate share of appreciation, as defined in paragraph (4), which amount shall be used within five years for any of the purposes described in subdivision (e) of Section 33334.2 of the Health and Safety Code that promote home ownership.
+
+(3) For purposes of this section, the local government’s initial subsidy shall be equal to the fair market value of the home at the time of initial sale minus the initial sale price to the moderate-income household, plus the amount of any downpayment assistance or mortgage assistance. If upon resale the market value is lower than the initial market value, then the value at the time of the resale shall be used as the initial market value.
+
+(4) For purposes of this section, the local government’s proportionate share of appreciation shall be equal to the ratio of the local government’s initial subsidy to the fair market value of the home at the time of initial sale.
+
+(5) If the unit is purchased or developed by a nonprofit housing corporation pursuant to this section, the local government may enter into a contract with the nonprofit housing corporation under which the qualified nonprofit housing corporation would recapture any initial subsidy and its proportionate share of appreciation if the nonprofit housing corporation is required to use 100 percent of the proceeds to promote home ownership for lower income households, as defined by Section 50079.5 of the Health and Safety Code within the jurisdiction of the local government.
+
+*(Added by Stats. 2026, Ch. 790, Sec. 1.   (AB 939)   Effective January 1, 2027.)*
 
 ##### § 65915.5.
 
@@ -14674,6 +15548,14 @@ If permitted by local ordinance, nothing in Section 65915 shall be construed to 
 (m) This section shall remain in effect only until January 1, 2028, and as of that date is repealed.
 
 *(Added by Stats. 2022, Ch. 637, Sec. 1.   (AB 1551)   Effective January 1, 2023.   Repealed as of January 1, 2028, by its own provisions.)*
+
+##### § 65915.9.
+
+(a) Notwithstanding Section 65915, land improved with an operating hotel or motel shall not be valued, for purposes of establishing, adjusting, or resetting ground rent under an existing lease, based on density bonuses, concessions or incentives, or waivers pursuant to Section 65915, unless those density increases are entitled and vested as of the valuation date, including the issuance of all required discretionary land use approvals and permits.
+
+(b) Nothing in this section shall be construed to alter the requirements for obtaining a density bonus pursuant to Section 65915.
+
+*(Added by Stats. 2026, Ch. 924, Sec. 1.   (AB 2181)   Effective January 1, 2027.)*
 
 ##### § 65916.
 
@@ -14881,7 +15763,7 @@ Failure to comply with the procedural requirements of this chapter shall not aff
 
 *(Added by Stats. 1983, Ch. 860, Sec. 2.)*
 
-### CHAPTER 4.5. Review and Approval of Development Projects [65920 - 65964.5]
+### CHAPTER 4.5. Review and Approval of Development Projects [65920 - 65964.7]
 
 #### ARTICLE 1. General Provisions [65920 - 65923.8]
 
@@ -15261,6 +16143,56 @@ Nothing in this section shall be construed to subject the approval or disapprova
 
 *(Amended by Stats. 2025, Ch. 22, Sec. 18.   (AB 130)   Effective June 30, 2025.)*
 
+##### § 65941.3.
+
+(a) For purposes of this section:
+
+(1) “Housing development project” has the same meaning as defined in paragraph (3) of subdivision (b) of Section 65905.5, except that it also includes an application for a parcel map or tentative and final map for a housing development project submitted pursuant to Section 66499.41.
+
+(2) “Improvement” includes any facilities or infrastructure for the delivery of public services such as police, fire protection, parks, recreation, emergency medical, public health, libraries, flood protection, streets or highways, public transit, railroad, airports and seaports, utility, common carrier, or other similar projects such as energy-related, communication-related, water-related, or wastewater-related facilities or infrastructure.
+
+(3) “Postentitlement phase permit” has the same meaning as defined in paragraph (3) of subdivision (k) of Section 65913.3.
+
+(4) (A) “Public agency” includes a special district.
+
+(B) “Public agency” does not include a school district.
+
+(b) (1) An applicant who submits a preliminary application for a housing development project providing the information required by subdivision (a) of Section 65941.1, or if a preliminary application is not submitted, an application for a housing development project that includes all of the information required to process the development application consistent with Sections 65940, 65941, and 65941.5, may include in the preliminary application or application a request for a preliminary estimate of required improvements, which the city, county, or city and county shall provide within 30 business days of the submission of the request.
+
+(2) (A) The preliminary estimate of required improvements in paragraph (1) shall contain both of the following:
+
+(i) A good faith estimate of the list of the types of onsite or offsite improvements that may be required in connection with the housing development project.
+
+(ii) For any improvements that will be constructed or installed by the city, county, or city and county, a good faith estimate of the cost of those improvements if constructed or installed at the time the estimate is provided.
+
+(B) Notwithstanding subparagraph (A), the preliminary estimate of required improvements shall not be required to include either of the following:
+
+(i) Onsite or offsite improvements required by a public agency or utility other than the city, county, or city and county.
+
+(ii) Onsite or offsite improvements imposed on a housing development project to comply with the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code).
+
+(3) For onsite and offsite improvements required by a public agency or utility, other than a city, county, or city and county, including requirements by a special district, the applicant may, within 30 days of submitting a preliminary application or an application for a housing development project pursuant to paragraph (1), request from the public agency or utility a list of the types of any onsite or offsite improvements that may be required in connection with the housing development project, and the public agency or utility shall provide the applicant with this information within 30 business days.
+
+(4) Except for the provision of the estimates required under paragraphs (1) and (3), nothing in this subdivision shall create or affect any rights or obligations with respect to onsite or offsite improvements.
+
+(5) The estimates provided under paragraphs (1) and (3) shall be for informational purposes only and shall not be legally binding or otherwise affect the scope, extent, or cost of any onsite or offsite improvements that are required or imposed pursuant to other provisions of law.
+
+(c) (1) Within 30 business days of deeming an application for a postentitlement phase permit complete, the city, county, or city and county shall provide the applicant with an itemized list of all onsite and offsite improvements that will be required prior to issuance of, or otherwise in connection with, that permit.
+
+(2) (A) Except as provided in subparagraph (B), the city, county, or city and county shall not require construction or installation of any onsite or offsite improvement prior to issuance of, or otherwise in connection with, a postentitlement phase permit, unless that improvement was included on the list provided under paragraph (1) for that permit.
+
+(B) Notwithstanding subparagraph (A), the city, county, or city and county may require construction or installation of onsite or offsite improvements not included on the list provided under paragraph (1) under any of the following circumstances:
+
+(i) If the city, county, or city and county finds, based upon substantial evidence, that the onsite or offsite improvement is necessary to mitigate or avoid a specific, adverse impact upon the public health or safety.
+
+(ii) The developer changes or requests to change the construction or other work permitted by the postentitlement phase permit from the description provided in the application described in paragraph (1), and the requested onsite or offsite improvement is reasonably related to the expanded scope of the construction or other work permitted.
+
+(iii) If the postentitlement permit is a discretionary building permit or other permit as described in clause (ii) of subparagraph (A) of paragraph (3) of subdivision (k) of Section 65913.3, the city, county, or city and county may require construction or installation of onsite or offsite improvements in order to mitigate potentially significant environmental effects, as required pursuant to the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code).
+
+(d) Nothing in this section shall be construed to relieve a city, county, or city and county of its obligation to comply with subdivision (o) of Section 65589.5 before subjecting a housing development project to an improvement that was not in effect when a preliminary application, including all of the information required by subdivision (a) of Section 65941.1, was submitted.
+
+*(Added by Stats. 2026, Ch. 806, Sec. 1.   (SB 1014)   Effective January 1, 2027.)*
+
 ##### § 65941.5.
 
 Each public agency shall notify applicants for development permits of the time limits established for the review and approval of development permits pursuant to Article 3 (commencing with Section 65940) and Article 5 (commencing with Section 65950), of the requirements of subdivision (e) of Section 65962.5, and of the public notice distribution requirements under applicable provisions of law. The public agency shall also notify applicants regarding the provisions of Section 65961. The public agency may charge applicants a reasonable fee not to exceed the amount reasonably necessary to provide the service required by this section. If a fee is charged pursuant to this section, the fee shall be collected as part of the application fee charged for the development permit.
@@ -15521,7 +16453,7 @@ No action, inaction, or recommendation regarding any ordinance, rule, or regulat
 
 (5) Sixty days from the determination by the lead agency that the project is exempt from the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code), if the project is exempt from that act.
 
-(6) Except as provided in subdivision (a) of Section 65912.114 and subdivision (a) of Section 65912.124, sixty days from the date of receipt of a complete application if the project is subject to ministerial review by the public agency.
+(6) Except as provided in subdivision (a) of Section 65912.114 and subdivision (a) of Section 65912.124, 60 days from the date of receipt of a complete application if the project is subject to ministerial review by the public agency.
 
 (7) If a development project is exempt from the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code) pursuant to Section 21080.66 of the Public Resources Code, 30 days from the later of the following dates:
 
@@ -15535,7 +16467,7 @@ No action, inaction, or recommendation regarding any ordinance, rule, or regulat
 
 (d) For purposes of this section, “lead agency” and “negative declaration” have the same meaning as defined in Sections 21067 and 21064 of the Public Resources Code, respectively.
 
-*(Amended by Stats. 2025, Ch. 650, Sec. 4.   (SB 158)   Effective October 11, 2025.)*
+*(Amended by Stats. 2026, Ch. 57, Sec. 64.   (SB 1433)   Effective January 1, 2027.)*
 
 ##### § 65950.1.
 
@@ -15703,7 +16635,7 @@ This article does not confer any new or additional authority over the issuance o
 
 *(Added by Stats. 1992, Ch. 952, Sec. 1.   Effective January 1, 1993.)*
 
-#### ARTICLE 6. Development Permits for Classes of Projects [65960 - 65964.5]
+#### ARTICLE 6. Development Permits for Classes of Projects [65960 - 65964.7]
 
 ##### § 65960.
 
@@ -16025,7 +16957,43 @@ As a condition of approval of an application for a permit for construction or re
 
 *(Added by Stats. 2021, Ch. 677, Sec. 3.   (SB 378)   Effective January 1, 2022.)*
 
-### CHAPTER 4.6. Mitigation Lands: Nonprofit Organizations [65965 - 65968]
+##### § 65964.7.
+
+(a) For purposes of this section, “water scarcity plan” means a report that includes measures to be implemented during an abnormally dry year, a moderate drought year, a severe drought year, an extreme drought year, and an exceptional drought year, as defined by the United States drought monitor, including staged withdrawal reductions, nonessential use curtailment, recycling and reuse, thermal load reductions, and temporary load shedding where necessary.
+
+(b) Notwithstanding any other law, a city, county, or city and county shall not approve a discretionary or ministerial permit or other entitlement that would result in the construction, or expansion that increases the maximum peak water use, of a data center unless all of the following conditions are satisfied:
+
+(1) The applicant has provided the city, county, or city and county with all of the following:
+
+(A) A water supply assessment, as described in Part 2.10 (commencing with Section 10910) of Division 6 of the Water Code, for the construction or expansion.
+
+(B) Beginning January 1, 2028, a water scarcity plan, as defined in subdivision (a).
+
+(C) Projected water use and water efficiency measures.
+
+(D) Disclosures regarding estimated workforce needs associated with the project, including all of the following:
+
+(i) Workforce composition.
+
+(ii) Job classifications.
+
+(iii) Employment duration.
+
+(iv) Wage ranges and benefits.
+
+(v) The proportion of the workforce residing within the county in which the project is located.
+
+(vi) The proportion of the workforce residing within the state.
+
+(2) The applicant assumes responsibility for the full cost of any required water conveyance, treatment or storage, or distribution infrastructure improvements necessary to serve the project, as determined by the applicable water supplier.
+
+(3) Nothing in this section shall be construed to require a city, county, or city and county to approve a permit, entitlement, or other approval for the construction or expansion of a data center solely because the applicant has satisfied the requirements of this subdivision.
+
+(c) Paragraph (2) of subdivision (b) is severable. If paragraph (2) of subdivision (b) or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.
+
+*(Added by Stats. 2026, Ch. 436, Sec. 1.   (AB 2469)   Effective January 1, 2027.)*
+
+### CHAPTER 4.6. Mitigation Lands: Nonprofit Organizations [65965 - 65968.5]
 
 ##### § 65965.
 
@@ -16269,9 +17237,31 @@ For the purposes of this chapter, the following definitions apply:
 
 (k) A state or local agency shall not require, as a condition of obtaining any permit, clearance, agreement, or mitigation approval from the state or local agency, that a preferred or exclusively named entity by the state or local agency be named as the entity to hold, manage, invest, and disburse the funds in furtherance of the long-term stewardship of the property for which the funds were set aside.
 
-(l) This section shall remain in effect only until January 1, 2027, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2027, deletes or extends that date.
+*(Amended by Stats. 2026, Ch. 274, Sec. 1.   (AB 1802)   Effective January 1, 2027.)*
 
-*(Amended by Stats. 2021, Ch. 735, Sec. 3.   (SB 716)   Effective January 1, 2022.   Repealed as of January 1, 2027, by its own provisions.)*
+##### § 65968.5.
+
+(a) On or before July 1, 2030, and every five years thereafter, the Department of Fish and Wildlife shall post on its internet website a summary table providing information on the status of endowments held pursuant to this chapter for which either of the following is true:
+
+(1) The Department of Fish and Wildlife provides state oversight of the endowment.
+
+(2) The endowment is held pursuant to a Department of Fish and Wildlife permitting requirement.
+
+(b) The summary table shall include, but is not limited to, all of the following with respect to each endowment:
+
+(1) The name of the endowment holder.
+
+(2) The location of the endowment property by county.
+
+(3) The number of acres managed for that project.
+
+(4) Whether all applicable annual reports were submitted on time.
+
+(c) (1) The first summary table shall cover the duration from January 1, 2027, to December 31, 2029, inclusive, and subsequent summary tables shall each cover five-year durations.
+
+(2) The Department of Fish and Wildlife shall notify the appropriate legislative policy and fiscal committees of the availability of the summary tables on its internet website.
+
+*(Added by Stats. 2026, Ch. 274, Sec. 2.   (AB 1802)   Effective January 1, 2027.)*
 
 ### CHAPTER 4.7. School Facilities [65970 - 65981]
 
@@ -16749,7 +17739,13 @@ As used in this chapter, the following terms have the following meanings:
 
 (g) A fee shall not include the costs attributable to existing deficiencies in public facilities, but may include the costs attributable to the increased demand for public facilities reasonably related to the development project in order to (1) refurbish existing facilities to maintain the existing level of service or (2) achieve an adopted level of service that is consistent with the general plan.
 
-*(Amended by Stats. 2006, Ch. 194, Sec. 1.   Effective January 1, 2007.)*
+(h) If a development project demolishes or changes an existing use, the amount of a fee imposed on the development project shall be offset to account for the demolition or change so that the amount of the fee is attributable only to the development project’s incremental impact on public facilities or services.
+
+(1) For purposes of this subdivision, an offset amount that exceeds the fee amount shall not be refundable or used to offset any other fee.
+
+(2) For purposes of this subdivision, “changes an existing use” means that no demolition is proposed, but the use within an existing structure changes to a new use.
+
+*(Amended by Stats. 2026, Ch. 54, Sec. 1.   (SB 1036)   Effective January 1, 2027.)*
 
 ##### § 66002.
 
@@ -17057,15 +18053,15 @@ No fee may be applied by a local agency to the reconstruction of any residential
 
 ##### § 66012.
 
-(a)Notwithstanding any other provision of law which prescribes an amount or otherwise limits the amount of a fee or charge which may be levied by a city, county, or city and county, a city, county, or city and county shall have the authority to levy any fee or charge in connection with the operation of an aerial tramway within its jurisdiction.
+(a) Notwithstanding any other provision of law which prescribes an amount or otherwise limits the amount of a fee or charge which may be levied by a city, county, or city and county, a city, county, or city and county shall have the authority to levy any fee or charge in connection with the operation of an aerial tramway within its jurisdiction.
 
-(b)If any person disputes whether a fee or charge levied pursuant to subdivision (a) is reasonable, the auditor, or if there is no auditor, the fiscal officer, of the city, county, or city and county shall, upon request of the legislative body of the city, county, or city and county, conduct a study and determine whether the fee or charge is reasonable.
+(b) If any person disputes whether a fee or charge levied pursuant to subdivision (a) is reasonable, the auditor, or if there is no auditor, the fiscal officer, of the city, county, or city and county shall, upon request of the legislative body of the city, county, or city and county, conduct a study and determine whether the fee or charge is reasonable.
 
 *(Added by Stats. 1990, Ch. 1572, Sec. 19.)*
 
 ##### § 66013.
 
-(a) Notwithstanding any other provision of law, when a local agency imposes fees for water connections or sewer connections, or imposes capacity charges, those fees or charges shall not exceed the estimated reasonable cost of providing the service for which the fee or charge is imposed, unless a question regarding the amount of the fee or charge imposed in excess of the estimated reasonable cost of providing the services or materials is submitted to, and approved by, a popular vote of two-thirds of those electors voting on the issue.
+(a) Notwithstanding any other law, when a local agency imposes fees for water connections or sewer connections, or imposes capacity charges, those fees or charges shall not exceed the estimated reasonable cost of providing the service for which the fee or charge is imposed, unless a question regarding the amount of the fee or charge imposed in excess of the estimated reasonable cost of providing the services or materials is submitted to, and approved by, a popular vote of two-thirds of those electors voting on the issue.
 
 (b) As used in this section:
 
@@ -17117,7 +18113,9 @@ No fee may be applied by a local agency to the reconstruction of any residential
 
 (i) Subdivisions (c) and (d) only apply to capacity charges levied pursuant to this section.
 
-*(Amended by Stats. 2020, Ch. 370, Sec. 180.   (SB 1371)   Effective January 1, 2021.)*
+(j) When a change in the capacity of an existing water or sewer connection is proposed, the local agency, in calculating the estimated reasonable cost of a capacity charge, shall only calculate an amount attributable to the change in the capacity. For purposes of this subdivision, if the existing capacity exceeds the proposed capacity, no amount shall be refunded, credited, transferred, assigned, or otherwise applied to offset any other charge or fee.
+
+*(Amended by Stats. 2026, Ch. 54, Sec. 2.   (SB 1036)   Effective January 1, 2027.)*
 
 ##### § 66014.
 
@@ -17168,6 +18166,36 @@ No fee may be applied by a local agency to the reconstruction of any residential
 (j) This section shall remain in effect only until January 1, 2034, and as of that date is repealed.
 
 *(Amended by Stats. 2023, Ch. 357, Sec. 1.   (AB 1132)   Effective January 1, 2024.   Repealed as of January 1, 2034, by its own provisions.)*
+
+### CHAPTER 7.7. Fees for Electric Vehicle Charging Stations [66015.5 - 66015.5]
+
+##### § 66015.5.
+
+(a) (1) A city, county, city and county, or charter city shall not charge a permit fee for an electric vehicle charging station that exceeds the estimated reasonable cost of providing the service for which the fee is charged. Except as provided in paragraph (2), that fee shall not exceed five hundred dollars ($500) plus five dollars ($5) per kilowatt for each kilowatt between 51kW and 250kW, plus two dollars ($2) for every kilowatt above 250kW, for a level 2 electric vehicle charging station installed at a new or existing multifamily housing development.
+
+(2) Notwithstanding paragraph (1), a city, county, city and county, or charter city may charge a permit fee for an electric vehicle charging station that exceeds the fees specified in paragraph (1) if the city, county, city and county, or charter city, as part of a written finding and an adopted resolution or ordinance, provides substantial evidence of the reasonable cost to issue the permit.
+
+(b) A written finding adopted pursuant to paragraph (2) of subdivision (a) shall include all of the following:
+
+(1) A determination that the municipality has adopted appropriate ordinances, permit fees, and processes to streamline the submittal and approval of permits for electric vehicle charging stations pursuant to the practices and policies in state guidelines and model ordinances.
+
+(2) A calculation related to the administrative cost of issuing an electric vehicle charging station permit.
+
+(3) A description of how the higher fee will result in a quick and streamlined approval process.
+
+(c) For purposes of this section, the following definitions apply:
+
+(1) “Administrative costs” means the costs incurred in connection with the review, approval, and issuance of the permit, and the hourly site inspection and followup costs, and may also include an amortization of the costs incurred in connection with producing a written finding and adopting an ordinance or resolution pursuant to subdivision (a).
+
+(2) “Electric vehicle charging station” has the same meaning as defined in Section 65850.7.
+
+(3) “Permit fee” means the sum of all charges levied by a city, county, city and county, or charter city in connection with the application for an electric vehicle charging station that is installed on the property.
+
+(d) This section shall become operative on July 1, 2027, but for every city, county, city and county, or charter city with a population of fewer than 200,000 residents, this section shall apply beginning on January 1, 2028.
+
+(e) This chapter shall remain in effect only until January 1, 2036, and as of that date is repealed.
+
+*(Added by Stats. 2026, Ch. 348, Sec. 2.   (AB 1820)   Effective January 1, 2027.   Operative July 1, 2027, by its own provisions.   Repealed as of January 1, 2036, by its own provisions.   Repeal affects Ch. 7.7, commencing with Sec. 66015.5.)*
 
 ### CHAPTER 8. Procedures for Adopting Various Fees [66016 - 66019]
 
@@ -17261,11 +18289,11 @@ No fee may be applied by a local agency to the reconstruction of any residential
 
 ##### § 66018.
 
-(a)Prior to adopting an ordinance, resolution, or other legislative enactment adopting a new fee or approving an increase in an existing fee to which this section applies, a local agency shall hold a public hearing, at which oral or written presentations can be made, as part of a regularly scheduled meeting. Notice of the time and place of the meeting, including a general explanation of the matter to be considered, shall be published in accordance with Section 6062a.
+(a) Prior to adopting an ordinance, resolution, or other legislative enactment adopting a new fee or approving an increase in an existing fee to which this section applies, a local agency shall hold a public hearing, at which oral or written presentations can be made, as part of a regularly scheduled meeting. Notice of the time and place of the meeting, including a general explanation of the matter to be considered, shall be published in accordance with Section 6062a.
 
-(b)Any costs incurred by a local agency in conducting the hearing required pursuant to subdivision (a) may be recovered as part of the fees which were the subject of the hearing.
+(b) Any costs incurred by a local agency in conducting the hearing required pursuant to subdivision (a) may be recovered as part of the fees which were the subject of the hearing.
 
-(c)This section applies only to the adopting or increasing of fees to which a specific statutory notice requirement, other than Section 54954.2, does not apply.
+(c) This section applies only to the adopting or increasing of fees to which a specific statutory notice requirement, other than Section 54954.2, does not apply.
 
 (d) As used in this section, “fees” do not include rates or charges for water, sewer, or electrical service.
 
@@ -17353,7 +18381,7 @@ No fee may be applied by a local agency to the reconstruction of any residential
 
 If an ordinance, resolution, or motion provides for an automatic adjustment in a fee or service charge, and the automatic adjustment results in an increase in the amount of a fee or service charge, any action or proceeding to attack, review, set aside, void, or annul the increase shall be commenced within 120 days of the effective date of the increase.
 
-(b)Any action by a local agency or interested person under this section shall be brought pursuant to Chapter 9 (commencing with Section 860) of Title 10 of Part 2 of the Code of Civil Procedure.
+(b) Any action by a local agency or interested person under this section shall be brought pursuant to Chapter 9 (commencing with Section 860) of Title 10 of Part 2 of the Code of Civil Procedure.
 
 (c) This section shall apply only to fees, capacity charges, and service charges described in and subject to Sections 66013, 66014, and 66016.
 
@@ -17945,35 +18973,13 @@ If a city, county, or city and county reduces the density of sites within the di
 
 (C) Notwithstanding subparagraph (A), in the case of an initiative measure, “concurrently” means the action is included in the initiative in a manner that ensures the added residential capacity is effective at the same time as the reduction in residential capacity.
 
-(3) (A) (i) The City of San Jose may proactively change a zoning ordinance to a more intensive use and subsequently use the additional capacity to change a zoning ordinance applicable to an eligible parcel to a less intensive use as long as there is no net loss in residential capacity.
-
-(ii) A change to a zoning ordinance to a less intensive use under this paragraph shall occur within one year of the change to the zoning ordinance to a more intensive use.
-
-(iii) For purposes of this paragraph, “eligible parcel” means a parcel that meets all of the following criteria:
-
-(I) It is zoned for residential uses.
-
-(II) It does not have a multifamily housing general plan designation.
-
-(III) Its zoning is inconsistent with the general plan of the city in effect on January 1, 2018.
-
-(B) A change to a zoning ordinance to a less intensive use under this paragraph shall not be effective until the City of San Jose establishes zoning districts that implement mixed-use neighborhood, urban residential, transit residential, and urban village general plan land use designations.
-
-(C) The City of San Jose shall report each zoning ordinance amendment establishing a less intensive use pursuant to this paragraph in the following ways:
-
-(i) In its annual report submitted pursuant to paragraph (2) of subdivision (a) of Section 65400 and submit the annual report to the relevant policy committees of the Legislature each year that the City of San Jose adopts a zoning ordinance amendment pursuant to this paragraph.
-
-(ii) Electronically on an internet website accessible to the public by the time the zoning ordinance amendment is in effect.
-
-(D) This paragraph shall become inoperative upon the date that the City of San Jose’s housing element update for the sixth cycle is due pursuant to Section 65588.
-
-(4) This section does not prohibit an affected county or an affected city from changing a land use designation or zoning ordinance to a less intensive use on a site that is a mobilehome park, as defined in Section 18214 of the Health and Safety Code, as of the effective date of this section, and the no net loss requirement in paragraph (1) shall not apply.
+(3) This section does not prohibit an affected county or an affected city from changing a land use designation or zoning ordinance to a less intensive use on a site that is a mobilehome park, as defined in Section 18214 of the Health and Safety Code, as of the effective date of this section, and the no net loss requirement in paragraph (1) shall not apply.
 
 (i) Notwithstanding subdivisions (b) and (e), this section does not prohibit an affected city or an affected county from enacting a development policy, standard, or condition that is intended to preserve or facilitate the production of housing for lower income households, as defined in Section 50079.5 of the Health and Safety Code, or housing types that traditionally serve lower income households, including mobilehome parks, single-room occupancy units, or units subject to any form of rent or price control through a public entity’s valid exercise of its police power.
 
 (j) The amendments to subparagraph (A) of paragraph (1) of subdivision (b), and to paragraph (1) of subdivision (h) made by the act adding this subdivision do not constitute a change in, but are declaratory of, existing law.
 
-*(Amended by Stats. 2023, Ch. 754, Sec. 5.   (AB 1218)   Effective January 1, 2024.)*
+*(Amended by Stats. 2026, Ch. 322, Sec. 5.   (SB 1072)   Effective January 1, 2027.)*
 
 #### ARTICLE 2. Demolition of Housing Units [66300.5 - 66300.6.5]
 
@@ -18119,13 +19125,13 @@ For purposes of this article:
 
 (iii) (I) Subject to subclause (II), if the amount of rent charged for a replacement unit subject to this paragraph equals or exceeds the lesser of the following amounts, further annual rent increases for that replacement unit shall be limited based on increases to the area median income under the low-income housing tax credit program, as administered by the California Tax Credit Allocation Committee:
 
-(ia) Fifty percent of the displaced single-room occupancy unit occupant’s actual household income, as describe in clause (ii).
+(ia) Fifty percent of the displaced single-room occupancy unit occupant’s actual household income, as described in clause (ii).
 
 (ib) The amount of rent charged for the single-room occupancy unit at the time of the occupant’s displacement.
 
 (II) Notwithstanding subclause (I), no annual rent increase for a replacement unit shall result in the occupant paying more than 50 percent of their actual household income in rent, as provided in clause (ii).
 
-(iv) Nothing in this subparagraph shall preclude an owner, in consultation with the applicable regulating agency, from charging less than the maximum allowable rent. Nothing in this subparagraph shall require a reduction of rent below the amount charged for the single-room occupancy unit at the time of the occupant’s displacement.
+(iv) This subparagraph does not preclude an owner, in consultation with the applicable regulating agency, from charging less than the maximum allowable rent. This subparagraph does not require a reduction of rent below the amount charged for the single-room occupancy unit at the time of the occupant’s displacement.
 
 (7) The net loss of single-room occupancy units due to a rehabilitation or replacement in accordance with this section will not exceed 25 percent of the total single-room occupancy units in the development. Notwithstanding the preceding sentence, a project proponent may further reduce the number of units provided at the replacement project site if those additional units are replaced on a one-for-one basis, by either the project proponent or its designee. The offsite replacement housing shall meet all of the following conditions:
 
@@ -18183,7 +19189,7 @@ For purposes of this article:
 
 (c) A borrower may conduct a market study to support the unit sizes proposed in the replacement housing plan. If a market study is required by a regulating agency, it shall be conducted at the borrower’s expense and must conform to the market study guidelines adopted by the California Tax Credit Allocation Committee, including those for acquisition or rehabilitation projects pursuant to paragraph (10) of subdivision (h) of Section 10322 of Title 4 of the California Code of Regulations.
 
-*(Added by Stats. 2025, Ch. 511, Sec. 3.   (SB 21)   Effective January 1, 2026.)*
+*(Amended by Stats. 2026, Ch. 57, Sec. 65.   (SB 1433)   Effective January 1, 2027.)*
 
 ### CHAPTER 13. Accessory Dwelling Units [66310 - 66342]
 
@@ -18223,7 +19229,11 @@ It is the intent of the Legislature that an accessory dwelling unit or a junior 
 
 (b) An accessory dwelling unit or junior accessory dwelling unit shall not be considered by a local agency, special district, or water corporation to be a new residential use for purposes of calculating connection fees or capacity charges for utilities, including water and sewer service, unless the unit was constructed with a new single-family dwelling.
 
-(c) (1) A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less. Any impact fees charged for an accessory dwelling unit that has more than 750 square feet of interior livable space shall be charged proportionately in relation to the square footage of the primary dwelling unit.
+(c) (1) (A) A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.
+
+(B) For up to two accessory dwelling units on a lot, any impact fees charged for an accessory dwelling unit that has more than 750 square feet of interior livable space shall be charged proportionately in relation to the square footage of the primary dwelling unit, and only on the area in excess of 750 square feet of interior livable space.
+
+(C) For properties with more than two accessory dwelling units on a lot, any impact fees charged for an accessory dwelling unit that has more than 750 square feet of interior livable space shall be charged proportionately in relation to the square footage of the primary dwelling unit.
 
 (2) For purposes of this subdivision, “impact fee” has the same meaning as the term “fee” is defined in subdivision (b) of Section 66000, except that it also includes fees specified in Section 66477. “Impact fee” does not include any connection fee or capacity charge charged by a local agency, special district, or water corporation.
 
@@ -18233,7 +19243,7 @@ It is the intent of the Legislature that an accessory dwelling unit or a junior 
 
 (e) For an accessory dwelling unit that is not described in paragraph (1) of subdivision (a) of Section 66323, a local agency, special district, or water corporation may require a new or separate utility connection directly between the accessory dwelling unit and the utility. Consistent with Section 66013, the connection may be subject to a connection fee or capacity charge that shall be proportionate to the burden of the proposed accessory dwelling unit, based upon either its square feet or the number of its drainage fixture unit (DFU) values, as defined in the Uniform Plumbing Code adopted and published by the International Association of Plumbing and Mechanical Officials, upon the water or sewer system. This fee or charge shall not exceed the reasonable cost of providing this service.
 
-*(Added by renumbering Section 66324 by Stats. 2025, Ch. 520, Sec. 7.   (SB 543)   Effective January 1, 2026.)*
+*(Amended by Stats. 2026, Ch. 809, Sec. 1.   (SB 1117)   Effective January 1, 2027.)*
 
 ##### § 66311.7.
 
@@ -18471,7 +19481,7 @@ Notwithstanding any other law, and whether or not the local agency has adopted a
 
 ##### § 66323.
 
-(a) Notwithstanding Sections 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:
+(a) Notwithstanding Sections 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or, except as provided in subdivision (b), any combination of the following units:
 
 (1) One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling if all of the following apply:
 
@@ -18483,7 +19493,7 @@ Notwithstanding any other law, and whether or not the local agency has adopted a
 
 (D) The junior accessory dwelling unit complies with the requirements of Article 3 (commencing with Section 66333).
 
-(2) One detached, new construction, accessory dwelling unit that does not exceed four-foot side and rear yard setbacks for a lot with a proposed or existing single-family dwelling. A local agency may impose the following conditions on the accessory dwelling unit:
+(2) Two detached, new construction, accessory dwelling units that do not exceed four-foot side and rear yard setbacks for a lot with a proposed or existing single-family dwelling. A local agency may impose the following conditions on a detached, new construction, accessory dwelling unit:
 
 (A) A total floor area limitation of not more than 800 square feet of livable space.
 
@@ -18501,17 +19511,19 @@ Notwithstanding any other law, and whether or not the local agency has adopted a
 
 (B) If the existing multifamily dwelling has a rear or side setback of less than four feet, the local agency shall not require any modification of the existing multifamily dwelling as a condition of approving the application to construct an accessory dwelling unit that satisfies the requirements of this paragraph.
 
-(b) A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).
+(b) Notwithstanding subdivision (a), a local agency is not required to ministerially approve an application for a building permit to create a junior accessory dwelling unit on the same lot where two detached, new construction, accessory dwelling units have been constructed pursuant to paragraph (2) of subdivision (a).
 
-(c) A local agency shall not require, as a condition for ministerial approval of a permit application for the creation of an accessory dwelling unit or a junior accessory dwelling unit, the correction of nonconforming zoning conditions.
+(c) A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).
 
-(d) The installation of fire sprinklers shall not be required in an accessory dwelling unit or a junior accessory dwelling unit if sprinklers are not required for the primary residence. The construction of an accessory dwelling unit or a junior accessory dwelling unit shall not trigger a requirement for fire sprinklers to be installed in the existing multifamily dwelling.
+(d) A local agency shall not require, as a condition for ministerial approval of a permit application for the creation of an accessory dwelling unit or a junior accessory dwelling unit, the correction of nonconforming zoning conditions.
 
-(e) A local agency shall require that a rental of the accessory dwelling unit created pursuant to this section be for a term longer than 30 days.
+(e) The installation of fire sprinklers shall not be required in an accessory dwelling unit or a junior accessory dwelling unit if sprinklers are not required for the primary residence. The construction of an accessory dwelling unit or a junior accessory dwelling unit shall not trigger a requirement for fire sprinklers to be installed in the existing multifamily dwelling.
 
-(f) A local agency may require, as part of the application for a permit to create an accessory dwelling unit connected to an onsite wastewater treatment system, a percolation test completed within the last five years, or, if the percolation test has been recertified, within the last 10 years.
+(f) A local agency shall require that a rental of the accessory dwelling unit created pursuant to this section be for a term longer than 30 days.
 
-*(Amended by Stats. 2025, Ch. 520, Sec. 6.   (SB 543)   Effective January 1, 2026.)*
+(g) A local agency may require, as part of the application for a permit to create an accessory dwelling unit connected to an onsite wastewater treatment system, a percolation test completed within the last 5 years, or, if the percolation test has been recertified, within the last 10 years.
+
+*(Amended by Stats. 2026, Ch. 791, Sec. 3.   (AB 956)   Effective January 1, 2027.)*
 
 ##### § 66325.
 
@@ -18931,7 +19943,121 @@ This chapter does not prohibit a local building department from charging permit 
 
 *(Added by Stats. 2025, Ch. 470, Sec. 3.   (AB 671)   Effective January 1, 2026.)*
 
-## DIVISION 2. SUBDIVISIONS [66410 - 66499.41]
+### CHAPTER 15. Accelerated Retailer Building Plan Approval [66350 - 66350.6]
+
+##### § 66350.
+
+The Legislature finds and declares all of the following:
+
+(a) Retailers, particularly independent and family-owned retailers, are essential to California’s economic growth, support jobs for workers, and serve as real-world, in-person gathering points in communities.
+
+(b) Family-owned retailers serve as business, cultural, and economic anchors in their communities, preserving and sharing diverse offerings while also creating spaces for community gatherings and connections.
+
+(c) The retail industry is one of California’s largest small business employers, providing jobs, career advancement opportunities, and pathways to business ownership for new and immigrant entrepreneurs and historically underserved communities.
+
+(d) California’s retail sector is a vital component of the state’s economy and tourism industry, generating substantial economic activity in communities throughout the state.
+
+(e) The retail industry directly employs over 3,000,000 Californians across over 500,000 retail establishments, bolstering economies of local communities throughout the state.
+
+(f) Delays in building plan review processes can create significant economic hardship for employers in the retail sector.
+
+(g) Qualified licensed architects and engineers can supplement municipal plan review capacity while maintaining public safety standards.
+
+(h) The Legislature, by enactment of Chapter 470 of the Statutes of 2025, created an expedited review process for restaurants to open with less delay. An expedited review process for retail establishments will similarly promote economic development while ensuring compliance with all applicable health and safety requirements.
+
+*(Added by Stats. 2026, Ch. 827, Sec. 3.   (AB 1693)   Effective January 1, 2027.)*
+
+##### § 66350.1.
+
+For purposes of this chapter, all of the following definitions apply:
+
+(a) “Qualified professional certifier” means an architect licensed pursuant to Chapter 3 (commencing with Section 5500) of Division 3 of the Business and Professions Code, or a professional engineer licensed pursuant to Chapter 7 (commencing with Section 6700) of Division 3 of the Business and Professions Code, who meets both of the following conditions:
+
+(1) Has at least five years of experience in commercial building design or plan review.
+
+(2) Maintains professional liability insurance in an amount not less than two million dollars ($2,000,000) per occurrence.
+
+(b) “Retailer” means any person that is engaged in the business of making retail sales directly to the general public. “Retailer” does not include a retail food establishment that prepares, serves, and vends food directly to the consumer, or a fast food restaurant, as that term is defined in Section 1474 of the Labor Code.
+
+(c) “Tenant improvement” means a change to the interior of an existing building.
+
+*(Added by Stats. 2026, Ch. 827, Sec. 3.   (AB 1693)   Effective January 1, 2027.)*
+
+##### § 66350.2.
+
+(a) (1) Unless otherwise provided in Chapter 14 (commencing with Section 66345), a local building department shall allow, upon request from an applicant for a permit for a tenant improvement relating to a retailer, a qualified professional certifier to certify, at the applicant’s expense, compliance with all applicable building, health, and safety codes, including, but not limited to, building standards approved by the California Building Standards Commission and local building standards, for the tenant improvement.
+
+(2) A tenant improvement relating to a retailer certified pursuant to this chapter shall comply with all applicable building, health, and safety codes, including, but not limited to, building standards approved by the California Building Standards Commission and local building standards, in effect at the time the application for a permit is submitted.
+
+(b) (1) (A) A qualified professional certifier shall prepare an affidavit, under penalty of perjury, attesting that the tenant improvement plans and specifications comply with all applicable building, health, and safety codes, including, but not limited to, building standards approved by the California Building Standards Commission and local building standards.
+
+(B) A qualified professional certifier or the applicant shall prepare an affidavit, under penalty of perjury, attesting that the retailer for which the tenant improvement is constructed meets the requirements of subdivision (b) of Section 66350.1.
+
+(2) The local building department shall approve or deny the application within 20 business days of receiving a complete application, including the affidavits specified in paragraph (1).
+
+(3) If a complete application is denied within the 20-business-day period described in paragraph (2), the applicant may resubmit corrected plans addressing the deficiencies identified in the initial denial. The local building department’s review of each subsequent resubmission shall be limited to correcting the deficiencies identified in the initial denial. The local building department shall approve or deny each subsequent resubmission within 10 business days of receipt.
+
+(c) (1) Each local building department shall conduct a random audit of no less than 20 percent of all tenant improvements submitted per week for certification under this chapter.
+
+(2) Audits shall be initiated within five business days following permit issuance and shall include a review of the submitted plans for compliance with all applicable building, health, and safety codes, including, but not limited to, building standards approved by the California Building Standards Commission and local building standards.
+
+(3) If an audit reveals material noncompliance, the local building department shall provide a plan check correction notice within 10 business days of the audit’s initiation.
+
+(d) Certification under this chapter does not exempt a tenant improvement from other mandatory construction inspections, including, but not limited to, fire, health, and structural inspections conducted during or after construction.
+
+(e) Any false statement in a certification submission made under this chapter shall be grounds for disciplinary action by the California Architects Board, pursuant to Section 5586.5 of the Business and Professions Code, or the Board for Professional Engineers, Land Surveyors, and Geologists, pursuant to Section 6775 of the Business and Professions Code, as applicable.
+
+(f) A city or county may adopt, by ordinance, additional qualifications or requirements for a qualified professional certifier, including, but not limited to, any of the following:
+
+(1) A requirement to register with the city or county prior to certifying plans pursuant to this chapter.
+
+(2) Training requirements that must be completed prior to certifying plans pursuant to this chapter.
+
+(3) Payment of fees not to exceed the reasonable cost of implementing this chapter.
+
+(4) Penalties that may include decertification as a qualified professional certifier in that jurisdiction or reasonable administrative fines for either of the following:
+
+(A) Willful noncompliance with the requirements of this chapter.
+
+(B) Two or more instances in which the qualified professional certifier attested to certifying noncompliant plans pursuant to this chapter.
+
+(g) A city or county may adopt requirements that do either of the following, provided that the requirements do not prohibit or effectively prohibit the use of a qualified professional certifier pursuant to this section:
+
+(1) Limit the size of an eligible structure to no less than 10,000 square feet.
+
+(2) Specify the types of businesses or occupancies that are eligible.
+
+*(Added by Stats. 2026, Ch. 827, Sec. 3.   (AB 1693)   Effective January 1, 2027.)*
+
+##### § 66350.3.
+
+This chapter does not prohibit a local building department from charging permit fees for applications utilizing a qualified professional certifier.
+
+*(Added by Stats. 2026, Ch. 827, Sec. 3.   (AB 1693)   Effective January 1, 2027.)*
+
+##### § 66350.4.
+
+(a) Qualified professional certifiers shall be liable for any damages arising from negligent plan review pursuant to this chapter.
+
+(b) The applicant shall indemnify the local agency from any property damage or personal injury arising from construction permitted pursuant to this chapter.
+
+(c) Notwithstanding Section 815.6, a public entity or public employee is not liable for an injury caused by their discretionary or ministerial acts or omissions relating to the issuance or denial of any permit pursuant to this chapter.
+
+*(Added by Stats. 2026, Ch. 827, Sec. 3.   (AB 1693)   Effective January 1, 2027.)*
+
+##### § 66350.5.
+
+Nothing in this chapter shall be construed to authorize the displacement of public employees. Local agencies shall not reduce, eliminate, or fail to fill budgeted civil service positions within the building department as a result of the use of a qualified professional certifier pursuant to this section.
+
+*(Added by Stats. 2026, Ch. 827, Sec. 3.   (AB 1693)   Effective January 1, 2027.)*
+
+##### § 66350.6.
+
+If there is an excessive delay, as defined in paragraph (2) of subdivision (f) of Section 19837 of the Health and Safety Code, the use of a qualified professional certifier by a local agency shall be temporary and not exceed the time required to complete the review of a tenant improvement application.
+
+*(Added by Stats. 2026, Ch. 827, Sec. 3.   (AB 1693)   Effective January 1, 2027.)*
+
+## DIVISION 2. SUBDIVISIONS [66410 - 66499.47]
 
 ### CHAPTER 1. General Provisions and Definitions [66410 - 66424.6]
 
@@ -19021,6 +20147,8 @@ Regulation and control of the design and improvement of subdivisions are vested 
 
 (3) Notwithstanding Section 66411.1, a local agency shall not impose regulations that require dedications of rights-of-way or the construction of offsite improvements for the parcels being created as a condition of issuing a parcel map for an urban lot split pursuant to this section.
 
+(4) An application for a parcel map for an urban lot split shall be eligible for concurrent processing with an application for a proposed housing development submitted pursuant to Section 65852.21.
+
 (c) (1) Except as provided in paragraph (2), notwithstanding any local law, a local agency may impose objective zoning standards, objective subdivision standards, and objective design review standards that are related to the design or to improvements of a parcel, consistent with paragraph (3) of subdivision (b) and with subdivision (e), and are applicable to a parcel created by an urban lot split that do not conflict with this section.
 
 (2) A local agency shall not impose objective zoning standards, objective subdivision standards, and objective design review standards that would have the effect of physically precluding the construction of two units on either of the resulting parcels or that would result in a unit size of less than 800 square feet.
@@ -19061,17 +20189,19 @@ Regulation and control of the design and improvement of subdivisions are vested 
 
 (k) Notwithstanding paragraph (3) of subdivision (c), an application shall not be rejected solely because it proposes adjacent or connected structures provided that the structures meet building code safety standards and are sufficient to allow separate conveyance.
 
-(l) For purposes of this section, both of the following shall apply:
+(l) For purposes of this section, all of the following shall apply:
 
 (1) “Objective zoning standards,” “objective subdivision standards,” and “objective design review standards” mean standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable by both the development applicant or proponent and the public official prior to submittal. These standards may be embodied in alternative objective land use specifications adopted by a local agency, and may include, but are not limited to, housing overlay zones, specific plans, inclusionary zoning ordinances, and density bonus ordinances.
 
 (2) “Local agency” means a city, county, or city and county, whether general law or chartered.
 
+(3) “Parcel map” means a parcel map prepared in accordance with Article 3 (commencing with Section 66444) of Chapter 2 and may include a condominium plan if proposed by the subdivider in accordance with Section 4285 of the Civil Code and ultimately approved pursuant to Part 5 (commencing with Section 4000) of Division 4 of the Civil Code. If the urban lot split includes an existing residential unit at the time of subdivision approval, the subdivider shall complete a condominium conversion pursuant to state and local law to convey the unit separately.
+
 (m) A local agency may adopt an ordinance to implement the provisions of this section. An ordinance adopted to implement this section shall not be considered a project under Division 13 (commencing with Section 21000) of the Public Resources Code.
 
 (n) Nothing in this section shall be construed to supersede or in any way alter or lessen the effect or application of the California Coastal Act of 1976 (Division 20 (commencing with Section 30000) of the Public Resources Code), except that the local agency shall not be required to hold public hearings for coastal development permit applications for urban lot splits pursuant to this section.
 
-*(Amended by Stats. 2026, Ch. 56, Sec. 9.   (SB 1426)   Effective June 30, 2026.)*
+*(Amended (as amended by Stats. 2026, Ch. 56, Sec. 9) by Stats. 2026, Ch. 955, Sec. 4.   (AB 2601)   Effective January 1, 2027.)*
 
 ##### § 66412.
 
@@ -19417,21 +20547,21 @@ The necessity for tentative, final and parcel maps shall be governed by the prov
 
 ##### § 66426.
 
-A tentative and final map shall be required for all subdivisions creating five or more parcels, five or more condominiums as defined in Section 783 of the Civil Code, a community apartment project containing five or more parcels, or for the conversion of a dwelling to a stock cooperative containing five or more dwelling units, except where any one of the following occurs:
+(a) A tentative and final map shall be required for all subdivisions creating five or more parcels, five or more condominiums as defined in Section 783 of the Civil Code, a community apartment project containing five or more parcels, or for the conversion of a dwelling to a stock cooperative containing five or more dwelling units, except if any one of the following occurs:
 
-(a) The land before division contains less than five acres, each parcel created by the division abuts upon a maintained public street or highway, and no dedications or improvements are required by the legislative body.
+(1) The land before division contains less than five acres, each parcel created by the division abuts upon a maintained public street or highway, and no dedications or improvements are required by the legislative body.
 
-(b) Each parcel created by the division has a gross area of 20 acres or more and has an approved access to a maintained public street or highway.
+(2) Each parcel created by the division has a gross area of 20 acres or more and has an approved access to a maintained public street or highway.
 
-(c) The land consists of a parcel or parcels of land having approved access to a public street or highway, which comprises part of a tract of land zoned for industrial or commercial development, and which has the approval of the governing body as to street alignments and widths.
+(3) The land consists of a parcel or parcels of land having approved access to a public street or highway, which comprises part of a tract of land zoned for industrial, commercial, or mixed-use development, inclusive of mixed-use developments containing residential uses, and which has the approval of the governing body as to street alignments and widths.
 
-(d) Each parcel created by the division has a gross area of not less than 40 acres or is not less than a quarter of a quarter section.
+(4) Each parcel created by the division has a gross area of not less than 40 acres or is not less than a quarter of a quarter section.
 
-(e) The land being subdivided is solely for the creation of an environmental subdivision pursuant to Section 66418.2.
+(5) The land being subdivided is solely for the creation of an environmental subdivision pursuant to Section 66418.2.
 
-(f) A parcel map shall be required for those subdivisions described in subdivisions (a), (b), (c), (d), and (e).
+(b) A parcel map shall be required for those subdivisions described in paragraphs (1) to (5), inclusive, of subdivision (a).
 
-*(Amended by Stats. 2003, Ch. 76, Sec. 2.   Effective January 1, 2004.)*
+*(Amended by Stats. 2026, Ch. 43, Sec. 1.   (AB 1834)   Effective January 1, 2027.)*
 
 ##### § 66426.5.
 
@@ -19810,7 +20940,7 @@ This map was prepared by me or under my direction and is based upon a field surv
 | (Signed) | (Date Signed) _____ |
 | --- | --- |
 | L.S. or R.C.E. No. | (Seal) |
-| Recorder’s certificate or statement.Filed this ___ day of ____, 20__, at ____m. in Book ____ of ____, at page ____, at the request of ________. |
+| Recorder’s certificate or statement. Filed this ___ day of ____, 20__, at ____m. in Book ____ of ____, at page ____, at the request of ________. |
 | Signed |  |
 | _____ | County Recorder |
 
@@ -20341,7 +21471,7 @@ Any report or recommendation on a tentative map by the staff of the local agency
 
 (2) If the legislative body fails to act upon an appeal within the time limit specified in this chapter, the tentative map, insofar as it complies with applicable requirements of this division and any local ordinance, shall be deemed to be approved or conditionally approved as last approved or conditionally approved, and it shall be the duty of the clerk of the legislative body to certify or state that approval.
 
-(d) (1) Any interested person adversely affected by a decision of the advisory agency or appeal board may file an appeal with the legislative body concerning any decision of the advisory agency or appeal board. The appeal shall be filed with the clerk of the legislative body within 10 days after the action of the advisory agency or appeal board that is the subject of the appeal. Upon the filing of the appeal, the legislative body shall set the matter for hearing. The hearing shall be held within 45 days after the date of a request filed by the subdivider or the appellant. If there is no regular meeting of the legislative body within the next 45 days for which notice can be given pursuant to Section 66451.3, the appeal may be heard at the next regular meeting for which notice can be given, or within 60 days from the date of the receipt of the request, whichever period is shorter. The hearing may be a public hearing for which notice shall be given in the time and manner provided.
+(d) (1) Except as provided in Section 66452.8, any interested person adversely affected by a decision of the advisory agency or appeal board may file an appeal with the legislative body concerning any decision of the advisory agency or appeal board. The appeal shall be filed with the clerk of the legislative body within 10 days after the action of the advisory agency or appeal board that is the subject of the appeal. Upon the filing of the appeal, the legislative body shall set the matter for hearing. The hearing shall be held within 45 days after the date of a request filed by the subdivider or the appellant. If there is no regular meeting of the legislative body within the next 45 days for which notice can be given pursuant to Section 66451.3, the appeal may be heard at the next regular meeting for which notice can be given, or within 60 days from the date of the receipt of the request, whichever period is shorter. The hearing may be a public hearing for which notice shall be given in the time and manner provided.
 
 (2) Upon conclusion of the hearing, the legislative body shall, within 10 days, declare its findings based upon the testimony and documents produced before it or before the advisory board or the appeal board. The legislative body may sustain, modify, reject, or overrule any recommendations or rulings of the advisory board or the appeal board and may make any findings that are not inconsistent with the provisions of this chapter or any local ordinance adopted pursuant to this chapter.
 
@@ -20349,25 +21479,27 @@ Any report or recommendation on a tentative map by the staff of the local agency
 
 (f) Notice of each hearing provided for in this section shall be sent by United States mail to each tenant of the subject property, in the case of a conversion of residential real property to a condominium project, community apartment project, or stock cooperative project, at least three days prior to the hearing. The notice requirement of this subdivision shall be deemed satisfied if the notice complies with the legal requirements for service by mail. Pursuant to Section 66451.2, fees may be collected from the subdivider or from persons appealing or filing an appeal for expenses incurred under this section.
 
-*(Amended by Stats. 2021, Ch. 106, Sec. 4.   (SB 414)   Effective January 1, 2022.)*
+*(Amended by Stats. 2026, Ch. 974, Sec. 4.   (SB 677)   Effective January 1, 2027.)*
 
 ##### § 66452.6.
 
-(a) (1) An approved or conditionally approved tentative map shall expire 24 months after its approval or conditional approval, or after any additional period of time as may be prescribed by local ordinance, not to exceed an additional 24 months. However, if the subdivider is required to expend two hundred thirty-six thousand seven hundred ninety dollars ($236,790) or more to construct, improve, or finance the construction or improvement of public improvements outside the property boundaries of the tentative map, excluding improvements of public rights-of-way that abut the boundary of the property to be subdivided and that are reasonably related to the development of that property, each filing of a final map authorized by Section 66456.1 shall extend the expiration of the approved or conditionally approved tentative map by 48 months from the date of its expiration, as provided in this section, or the date of the previously filed final map, whichever is later. The extensions shall not extend the tentative map more than 10 years from its approval or conditional approval. However, a tentative map on property subject to a development agreement authorized by Article 2.5 (commencing with Section 65864) of Chapter 4 of Division 1 may be extended for the period of time provided for in the agreement, but not beyond the duration of the agreement. The number of phased final maps that may be filed shall be determined by the advisory agency at the time of the approval or conditional approval of the tentative map.
+(a) (1) (A) An approved or conditionally approved tentative map shall expire 48 months after its approval or conditional approval, or after any additional period of time as may be prescribed by local ordinance, not to exceed an additional 36 months. However, if the subdivider is required to expend two hundred thirty-six thousand seven hundred ninety dollars ($236,790) or more to construct, improve, or finance the construction or improvement of public improvements outside the property boundaries of the tentative map, excluding improvements of public rights-of-way that abut the boundary of the property to be subdivided and that are reasonably related to the development of that property, each filing of a final map authorized by Section 66456.1 shall extend the expiration of the approved or conditionally approved tentative map by 48 months from the date of its expiration, as provided in this section, or the date of the previously filed final map, whichever is later. The extensions shall not extend the tentative map more than 10 years from its approval or conditional approval. However, a tentative map on property subject to a development agreement authorized by Article 2.5 (commencing with Section 65864) of Chapter 4 of Division 1 may be extended for the period of time provided for in the agreement, but not beyond the duration of the agreement. The number of phased final maps that may be filed shall be determined by the advisory agency at the time of the approval or conditional approval of the tentative map.
+
+(B) The timelines in this paragraph shall apply to any approved or conditionally approved tentative map that is not expired as of December 31, 2026.
 
 (2) Commencing January 1, 2012, and each calendar year thereafter, the amount of two hundred thirty-six thousand seven hundred ninety dollars ($236,790) shall be annually increased by operation of law according to the adjustment for inflation set forth in the statewide cost index for class B construction, as determined by the State Allocation Board at its January meeting. The effective date of each annual adjustment shall be March 1. The adjusted amount shall apply to tentative and vesting tentative maps whose applications were received after the effective date of the adjustment.
 
 (3) “Public improvements,” as used in this subdivision, include traffic controls, streets, roads, highways, freeways, bridges, overcrossings, street interchanges, flood control or storm drain facilities, sewer facilities, water facilities, and lighting facilities.
 
-(b) (1) The period of time specified in subdivision (a), including any extension thereof granted pursuant to subdivision (e), shall not include any period of time during which a development moratorium, imposed after approval of the tentative map, is in existence. However, the length of the moratorium shall not exceed five years.
+(b) (1) The period of time specified in subdivision (a), including any extension granted pursuant to subdivision (e), shall not include any period of time during which a development moratorium, imposed after approval of the tentative map, is in existence. However, the length of the moratorium shall not exceed five years.
 
 (2) The length of time specified in paragraph (1) shall be extended for up to three years, but in no event beyond January 1, 1992, during the pendency of any lawsuit in which the subdivider asserts, and the local agency that approved or conditionally approved the tentative map denies, the existence or application of a development moratorium to the tentative map.
 
 (3) Once a development moratorium is terminated, the map shall be valid for the same period of time as was left to run on the map at the time that the moratorium was imposed. However, if the remaining time is less than 120 days, the map shall be valid for 120 days following the termination of the moratorium.
 
-(c) The period of time specified in subdivision (a), including any extension thereof granted pursuant to subdivision (e), shall not include the period of time during which a lawsuit involving the approval or conditional approval of the tentative map is or was pending in a court of competent jurisdiction, if the stay of the time period is approved by the local agency pursuant to this section. After service of the initial petition or complaint in the lawsuit upon the local agency, the subdivider may apply to the local agency for a stay pursuant to the local agency’s adopted procedures. Within 40 days after receiving the application, the local agency shall either stay the time period for up to five years or deny the requested stay. The local agency may, by ordinance, establish procedures for reviewing the requests, including, but not limited to, notice and hearing requirements, appeal procedures, and other administrative requirements.
+(c) The period of time specified in subdivision (a), including any extension granted pursuant to subdivision (e), shall not include the period of time during which a lawsuit involving the approval or conditional approval of the tentative map is or was pending in a court of competent jurisdiction, if the stay of the time period is approved by the local agency pursuant to this section. After service of the initial petition or complaint in the lawsuit upon the local agency, the subdivider may apply to the local agency for a stay pursuant to the local agency’s adopted procedures. Within 40 days after receiving the application, the local agency shall either stay the time period for up to five years or deny the requested stay. The local agency may, by ordinance, establish procedures for reviewing the requests, including, but not limited to, notice and hearing requirements, appeal procedures, and other administrative requirements.
 
-(d) The expiration of the approved or conditionally approved tentative map shall terminate all proceedings and no final map or parcel map of all or any portion of the real property included within the tentative map shall be filed with the legislative body without first processing a new tentative map. Once a timely filing is made, subsequent actions of the local agency, including, but not limited to, processing, approving, and recording, may lawfully occur after the date of expiration of the tentative map. Delivery to the county surveyor or city engineer shall be deemed a timely filing for purposes of this section.
+(d) The expiration of the approved or conditionally approved tentative map shall terminate all proceedings and a final map or parcel map of all or any portion of the real property included within the tentative map shall not be filed with the legislative body without first processing a new tentative map. Once a timely filing is made, subsequent actions of the local agency, including, but not limited to, processing, approving, and recording, may lawfully occur after the date of expiration of the tentative map. Delivery to the county surveyor or city engineer shall be deemed a timely filing for purposes of this section.
 
 (e) Upon application of the subdivider filed before the expiration of the approved or conditionally approved tentative map, the time at which the map expires pursuant to subdivision (a) may be extended by the legislative body or by an advisory agency authorized to approve or conditionally approve tentative maps for a period or periods not exceeding a total of six years. The period of extension specified in this subdivision shall be in addition to the period of time provided by subdivision (a). Before the expiration of an approved or conditionally approved tentative map, upon an application by the subdivider to extend that map, the map shall automatically be extended for 60 days or until the application for the extension is approved, conditionally approved, or denied, whichever occurs first. If the advisory agency denies a subdivider’s application for an extension, the subdivider may appeal to the legislative body within 15 days after the advisory agency has denied the extension.
 
@@ -20375,9 +21507,59 @@ Any report or recommendation on a tentative map by the staff of the local agency
 
 (1) The condition was one that, by its nature, necessitated action by the city or county, and the city or county either did not take the necessary action or by its own action or inaction was prevented or delayed in taking the necessary action before expiration of the tentative map.
 
-(2) The condition necessitates acquisition of real property or any interest in real property from a public agency, other than the city or county that approved or conditionally approved the tentative map, and that other public agency fails or refuses to convey the property interest necessary to satisfy the condition. However, nothing in this subdivision shall be construed to require any public agency to convey any interest in real property owned by it. A development moratorium specified in this paragraph shall be deemed to have been imposed either on the date of approval or conditional approval of the tentative map, if evidence was included in the public record that the public agency that owns or controls the real property or any interest therein may refuse to convey that property or interest, or on the date that the public agency that owns or controls the real property or any interest therein receives an offer by the subdivider to purchase that property or interest for fair market value, whichever is later. A development moratorium specified in this paragraph shall extend the tentative map up to the maximum period as set forth in subdivision (b), but not later than January 1, 1992, so long as the public agency that owns or controls the real property or any interest therein fails or refuses to convey the necessary property interest, regardless of the reason for the failure or refusal, except that the development moratorium shall be deemed to terminate 60 days after the public agency has officially made, and communicated to the subdivider, a written offer or commitment binding on the agency to convey the necessary property interest for a fair market value, paid in a reasonable time and manner.
+(2) The condition necessitates acquisition of real property or any interest in real property from a public agency, other than the city or county that approved or conditionally approved the tentative map, and that other public agency fails or refuses to convey the property interest necessary to satisfy the condition. However, nothing in this subdivision shall be construed to require any public agency to convey any interest in real property owned by it. A development moratorium specified in this paragraph shall be deemed to have been imposed either on the date of approval or conditional approval of the tentative map, if evidence was included in the public record that the public agency that owns or controls the real property or any interest in the real property may refuse to convey that property or interest, or on the date that the public agency that owns or controls the real property or any interest in the real property receives an offer by the subdivider to purchase that property or interest for fair market value, whichever is later. A development moratorium specified in this paragraph shall extend the tentative map up to the maximum period as set forth in subdivision (b), but not later than January 1, 1992, so long as the public agency that owns or controls the real property or any interest in the real property fails or refuses to convey the necessary property interest, regardless of the reason for the failure or refusal, except that the development moratorium shall be deemed to terminate 60 days after the public agency has officially made, and communicated to the subdivider, a written offer or commitment binding on the agency to convey the necessary property interest for a fair market value, paid in a reasonable time and manner.
 
-*(Amended by Stats. 2021, Ch. 162, Sec. 3.   (SB 9)   Effective January 1, 2022.)*
+*(Amended by Stats. 2026, Ch. 423, Sec. 1.   (SB 1169)   Effective January 1, 2027.)*
+
+##### § 66452.8.
+
+(a) An interested person may not file an appeal pursuant to Section 66452.5, 66458, 66462, or 66474.7, or pursuant to a local subdivision ordinance, if all of the following criteria are met:
+
+(1) The decision of the advisory agency, appeal board, or designated official relates to a map that is part of a housing development project, as defined in paragraph (2) of subdivision (h) of Section 65589.5.
+
+(2) The project site is located entirely within either of the following:
+
+(A) An incorporated city, the boundaries of which include some portion of an urban area.
+
+(B) An urban area in a county with a population greater than 250,000 based on the most recent United States Census Bureau data.
+
+(3) The project site meets the criteria set forth in paragraph (3) of subdivision (a) of Section 21080.66 of the Public Resources Code.
+
+(4) The project is not located on a site that is any of the following:
+
+(A) (i) An area of the coastal zone subject to paragraph (1) or (2) of subdivision (a) of Section 30603 of the Public Resources Code.
+
+(ii) An area of the coastal zone that is not subject to a certified local coastal program or a certified land use plan.
+
+(iii) An area of the coastal zone that is vulnerable to five feet of sea level rise, as determined by the National Oceanic and Atmospheric Administration, the Ocean Protection Council, the United States Geological Survey, the University of California, or a local government’s coastal hazards vulnerability assessment.
+
+(iv) In a parcel in the coastal zone and located on either of the following:
+
+(I) On, or within a 100-foot radius of, a wetland, as defined in Section 30121 of the Public Resources Code.
+
+(II) On prime agricultural land, as defined in Sections 30113 and 30241 of the Public Resources Code.
+
+(B) Either prime farmland or farmland of statewide importance, as defined pursuant to the United States Department of Agriculture land inventory and monitoring criteria, as modified for California, and designated on the maps prepared by the Farmland Mapping and Monitoring Program of the Department of Conservation, or land zoned or designated for agricultural protection or preservation by a local ballot measure that was approved by the voters of that jurisdiction.
+
+(C) Wetlands, as defined in the United States Fish and Wildlife Service Manual, Part 660 FW 2 (June 21, 1993).
+
+(D) Within a very high fire hazard severity zone, as determined by the Department of Forestry and Fire Protection pursuant to Section 51178, or within a very high fire hazard severity zone as indicated on maps adopted by the Department of Forestry and Fire Protection pursuant to Section 4202 of the Public Resources Code.
+
+(E) Within a delineated earthquake fault zone as determined by the State Geologist in any official maps published by the State Geologist, unless the development complies with applicable seismic protection building code standards adopted by the California Building Standards Commission under the California Building Standards Law (Part 2.5 (commencing with Section 18901) of Division 13 of the Health and Safety Code), and by any local building department under Chapter 12.2 (commencing with Section 8875) of Division 1 of Title 2.
+
+(F) Within a regulatory floodway as determined by the Federal Emergency Management Agency in any official maps published by the Federal Emergency Management Agency, unless the development has received a no-rise certification in accordance with Section 60.3(d)(3) of Title 44 of the Code of Federal Regulations. If a development proponent is able to satisfy all applicable federal qualifying criteria in order to provide that the site satisfies this subparagraph and is otherwise eligible for streamlined approval under this section, a local government shall not deny the application on the basis that the development proponent did not comply with any additional permit requirement, standard, or action adopted by that local government that is applicable to that site.
+
+(G) Lands under conservation easement.
+
+(5) Any parcels proposed to be created by the map to which the decision relates will be served by a public water system and a municipal sewer system.
+
+(b) This section shall not apply to an appeal filed by either of the following:
+
+(1) An applicant, subdivider, tenant in the case of residential conversion projects, or advisory agency otherwise authorized to file an appeal under applicable law.
+
+(2) A public agency or a public official acting within the course and scope of their employment.
+
+*(Added by Stats. 2026, Ch. 974, Sec. 5.   (SB 677)   Effective January 1, 2027.)*
 
 ##### § 66452.10.
 
@@ -20765,9 +21947,9 @@ A local agency may charge the subdivider fees in an amount necessary to defray c
 
 (c) The meeting at which the legislative body receives the map shall be the date on which the clerk of the legislative body receives the map.
 
-(d) The legislative body may provide, by ordinance, for the approval or disapproval of final maps by the city or county engineer, surveyor, or other designated official. The legislative body may also provide, by ordinance, that the official may accept, accept subject to improvement, or reject dedications and offers of dedications that are made by a statement on the map. Any ordinance adopted pursuant to this subdivision shall provide that (1) the designated official shall notify the legislative body at its next regular meeting after the official receives the map that the official is reviewing the map for final approval, (2) the designated official shall approve or disapprove the final map within 10 days following the meeting of the legislative body that was preceded by the notice in (4) below, (3) the designated official’s action may be appealed to the legislative body, (4) the clerk of the legislative body shall provide notice of any pending approval or disapproval by a designated official, which notice shall be attached and posted with the legislative body’s regular agenda and shall be mailed to interested parties who request notice, and (5) the legislative body shall periodically review the delegation of authority to the designated official. Except as specifically authorized by this subdivision, the processing of final maps shall conform to all procedural requirements of this division.
+(d) The legislative body may provide, by ordinance, for the approval or disapproval of final maps by the city or county engineer, surveyor, or other designated official. The legislative body may also provide, by ordinance, that the official may accept, accept subject to improvement, or reject dedications and offers of dedications that are made by a statement on the map. Any ordinance adopted pursuant to this subdivision shall provide that (1) the designated official shall notify the legislative body at its next regular meeting after the official receives the map that the official is reviewing the map for final approval, (2) the designated official shall approve or disapprove the final map within 10 days following the meeting of the legislative body that was preceded by the notice in (4) below, (3) the designated official’s action may be appealed to the legislative body, except as provided in Section 66452.8, (4) the clerk of the legislative body shall provide notice of any pending approval or disapproval by a designated official, which notice shall be attached and posted with the legislative body’s regular agenda and shall be mailed to interested parties who request notice, and (5) the legislative body shall periodically review the delegation of authority to the designated official. Except as specifically authorized by this subdivision, the processing of final maps shall conform to all procedural requirements of this division.
 
-*(Amended by Stats. 1999, Ch. 550, Sec. 21.   Effective September 28, 1999.   Operative January 1, 2000, by Sec. 33 of Ch. 550.)*
+*(Amended by Stats. 2026, Ch. 974, Sec. 6.   (SB 677)   Effective January 1, 2027.)*
 
 ##### § 66459.
 
@@ -20824,9 +22006,9 @@ THE UNIT YOU MAY RENT HAS BEEN APPROVED FOR SALE TO THE PUBLIC AS A CONDOMINIUM 
 
 (c) The local agency entering into any agreement pursuant to this section shall require that performance of the agreement be guaranteed by the security specified in Chapter 5 (commencing with Section 66499).
 
-(d) The legislative body may provide, by ordinance, that the agreement entered into pursuant to this section may be entered into by a designated official, in accordance with standards adopted by the local agency. The designated official’s action may be appealed to the legislative body for conformance with this chapter and any applicable local subdivision ordinance. Any ordinance adopted pursuant to this subdivision shall provide that the legislative body shall periodically review this delegation of authority to the designated official.
+(d) The legislative body may provide, by ordinance, that the agreement entered into pursuant to this section may be entered into by a designated official, in accordance with standards adopted by the local agency. Except as provided in Section 66452.8, the designated official’s action may be appealed to the legislative body for conformance with this chapter and any applicable local subdivision ordinance. Any ordinance adopted pursuant to this subdivision shall provide that the legislative body shall periodically review this delegation of authority to the designated official.
 
-*(Amended by Stats. 1998, Ch. 604, Sec. 2.   Effective January 1, 1999.)*
+*(Amended by Stats. 2026, Ch. 974, Sec. 7.   (SB 677)   Effective January 1, 2027.)*
 
 ##### § 66462.5.
 
@@ -21172,7 +22354,7 @@ Notwithstanding subdivision (e) of Section 66474, a local government may approve
 
 ##### § 66474.02.
 
-(a) Before approving a tentative map, or a parcel map for which a tentative map was not required, for an area located in a state responsibility area or a very high fire hazard severity zone, as both are defined in Section 51177, a legislative body of a county shall, except as provided in subdivision (b), make the following findings:
+(a) Before approving a tentative map, or a parcel map for which a tentative map was not required, for an area located in a state responsibility area or a very high fire hazard severity zone, as both are defined in Section 51177, a legislative body of a county shall, except as provided in subdivision (c), make the following findings:
 
 (1) A finding supported by substantial evidence in the record that the subdivision is consistent with regulations adopted by the State Board of Forestry and Fire Protection pursuant to Sections 4290 and 4291 of the Public Resources Code or consistent with local ordinances certified by the State Board of Forestry and Fire Protection as meeting or exceeding the state regulations.
 
@@ -21190,7 +22372,7 @@ Notwithstanding subdivision (e) of Section 66474, a local government may approve
 
 (d) This section does not supersede regulations established by the State Board of Forestry and Fire Protection or local ordinances that provide equivalent or more stringent minimum requirements than those contained within this section.
 
-*(Amended by Stats. 2018, Ch. 624, Sec. 5.   (SB 1260)   Effective January 1, 2019.)*
+*(Amended by Stats. 2026, Ch. 716, Sec. 19.   (SB 1439)   Effective January 1, 2027.)*
 
 ##### § 66474.1.
 
@@ -21306,9 +22488,9 @@ The governing body of any local agency shall determine whether the discharge of 
 
 ##### § 66474.7.
 
-The responsibilities of the governing body under the provisions of Sections 66473.5, 66474, 66474.1 and 66474.6 may be assigned to an advisory agency or appeal board provided the governing body adopts an ordinance which allows any interested person to appeal any decision of the advisory agency or the appeal board relative to such matters to the governing body. Such appellant shall be entitled to the same notice and rights regarding testimony as are accorded a subdivider under Section 66452.5.
+The responsibilities of the governing body under the provisions of Sections 66473.5, 66474, 66474.1, and 66474.6 may be assigned to an advisory agency or appeal board provided the governing body adopts an ordinance which allows any interested person to appeal any decision of the advisory agency or the appeal board relative to such matters to the governing body, except as provided in Section 66452.8. Such appellant shall be entitled to the same notice and rights regarding testimony as are accorded a subdivider under Section 66452.5.
 
-*(Added by Stats. 1974, Ch. 1536, Sec. 4.55.)*
+*(Amended by Stats. 2026, Ch. 974, Sec. 8.   (SB 677)   Effective January 1, 2027.)*
 
 ##### § 66474.8.
 
@@ -22588,7 +23770,7 @@ At the time a certified copy of the decree of court is recorded, a copy of the n
 
 *(Added by Stats. 1974, Ch. 1536.)*
 
-### CHAPTER 7. Enforcement and Judicial Review [66499.30 - 66499.38]
+### CHAPTER 7. Enforcement and Judicial Review [66499.30 - 66499.39]
 
 #### ARTICLE 1. Prohibition and Penalty [66499.30 - 66499.31]
 
@@ -22688,7 +23870,7 @@ The meeting shall take place no sooner than 30 days and no later than 60 days fr
 
 *(Amended by Stats. 1984, Ch. 864, Sec. 2.)*
 
-#### ARTICLE 3. Judicial Review [66499.37 - 66499.38]
+#### ARTICLE 3. Judicial Review [66499.37 - 66499.39]
 
 ##### § 66499.37.
 
@@ -22701,6 +23883,46 @@ Any action or proceeding to attack, review, set aside, void, or annul the decisi
 Any action brought in the superior court relating to this division may be subject to a mediation proceeding conducted pursuant to Chapter 9.3 (commencing with Section 66030) of Division 1.
 
 *(Added by Stats. 2010, Ch. 699, Sec. 25.   (SB 894)   Effective January 1, 2011.)*
+
+##### § 66499.39.
+
+(a) Any action or proceeding to enforce the Subdivision Map Act shall not be maintained if all of the following criteria exist:
+
+(1) The action or proceeding to enforce the Subdivision Map Act includes substantially similar claims or issues to claims or issues raised in an action or proceeding to enforce the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code).
+
+(2) The defendant in the action or proceeding to enforce the Subdivision Map Act was the defendant in the action or proceeding to enforce the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code).
+
+(3) The action or proceeding to enforce the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code), was commenced prior to January 1, 2019, and has been fully adjudicated.
+
+(4) The project that is the subject of the action or proceeding to enforce the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code) meets all of the following requirements:
+
+(A) The project proposes at least 400 units of mixed-income housing.
+
+(B) The project includes a project labor agreement.
+
+(C) The project is located within the unincorporated area of a county that has a population of at least 3,000,000 and no greater than 4,000,000 residents.
+
+(D) The project has been approved by the lead agency.
+
+(5) The plaintiffs, petitioners, or real parties in interest in the action or proceeding to enforce the Subdivision Map Act are the same or in privity with the plaintiffs, petitioners, or real parties in interest in the action or proceeding to enforce the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code).
+
+(b) This section shall not be construed to do any of the following:
+
+(1) Prohibit the filing of timely objections to an agency’s return to a writ seeking to enforce its specific mandates.
+
+(2) Prohibit the timely filing of a separate action relating to the same project.
+
+(3) Prohibit the timely filing of a Subdivision Map Act claim when necessary to enforce adherence to a mitigation measure identified in either of the following:
+
+(A) An approved environmental impact report.
+
+(B) A court order in, or an approved settlement of, an action or proceeding to enforce the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code).
+
+(4) Abrogate a local agency’s obligation to comply with a procedural requirement of the Subdivision Map Act.
+
+(c) This section shall remain in effect only until January 1, 2032, and as of that date is repealed.
+
+*(Added by Stats. 2026, Ch. 1024, Sec. 1.   (SB 1256)   Effective January 1, 2027.   Repealed as of January 1, 2032, by its own provisions.)*
 
 ### CHAPTER 8. The Starter Home Revitalization Act of 2021 [66499.40 - 66499.41]
 
@@ -23561,6 +24783,178 @@ Any action brought in the superior court relating to this division may be subjec
 (l) This section shall become operative on January 1, 2030.
 
 *(Added by Stats. 2026, Ch. 1006, Sec. 5.3.   (SB 1090)   Effective September 30, 2026.   Effective January 1, 2027, pursuant to Sec. 7 of Stats. 2026, Ch. 1006.   Operative January 1, 2030, by its own provisions.)*
+
+### CHAPTER 9. The Missing Middle Townhome Ownership Act [66499.45 - 66499.47]
+
+##### § 66499.45.
+
+For purposes of this chapter:
+
+(a) “Townhome” has the same meaning as defined in Section 65852.30.
+
+(b) “Townhome development project” has the same meaning as defined in Section 65852.30.
+
+*(Added by Stats. 2026, Ch. 781, Sec. 3.   (AB 1751)   Effective January 1, 2027.)*
+
+##### § 66499.46.
+
+A local agency shall ministerially consider, without discretionary review or a hearing, a tentative and final map for a townhome development project that meets all of the following requirements:
+
+(a) (1) The requirements of Section 65852.30.
+
+(2) The proposed subdivision meets all of the following requirements:
+
+(A) The subdivision site satisfies either of the following eligibility criteria:
+
+(i) Zoned to allow multifamily residential dwelling use.
+
+(ii) Underutilized and zoned exclusively for single-family residential development. For purposes of this clause, “underutilized” means having no permanent residential structure, unless the permanent residential structure is abandoned and uninhabitable. “Underutilized” does not include either of the following:
+
+(I) Housing that is subject to a recorded covenant, ordinance, or law that restricts rent or sales price to levels affordable to persons and families of low, very low, or extremely low income.
+
+(II) Housing that is subject to any form of rent or sales price control through a local public entity’s valid exercise of its police power.
+
+(B) The lot is not located on any site where a housing development would be an allowed use as a transit-oriented housing development pursuant to the applicable requirements of Section 65912.157.
+
+(C) The proposed subdivision is not located on a site where an existing parcel of land or site is governed under any of the following:
+
+(i) The Mobilehome Residency Law (Chapter 2.5 (commencing with Section 798) of Title 2 of Part 2 of Division 2 of the Civil Code).
+
+(ii) The Recreational Vehicle Park Occupancy Law (Chapter 2.6 (commencing with Section 799.20) of Title 2 of Part 2 of Division 2 of the Civil Code).
+
+(iii) The Mobilehome Parks Act (Part 2.1 (commencing with Section 18200) of Division 13 of the Health and Safety Code).
+
+(iv) The Special Occupancy Parks Act (Part 2.3 (commencing with Section 18860) of Division 13 of the Health and Safety Code).
+
+(D) If the lot is not located in an urban area, as defined by the United States Census Bureau, the lot is on an infill site. For purposes of this subparagraph:
+
+(i) “Infill site” means a site where at least three sides of the perimeter of the site adjoin parcels that are developed.
+
+(ii) Parcels that are only separated by a street, pedestrian path, or bicycle path shall be considered to be adjoined.
+
+(3) The newly created parcels are no smaller than 600 square feet.
+
+(4) The housing units in the proposed subdivision are one of the following:
+
+(A) Constructed on fee simple ownership lots.
+
+(B) Part of a common interest development.
+
+(C) Part of a limited-equity housing cooperative, as defined in Section 817 of the Civil Code.
+
+(D) Constructed on land owned by a nonprofit or community land trust, and the housing unit is sold to the resident in a shared equity transaction. For the purpose of this subparagraph, “community land trust” means a nonprofit corporation organized pursuant to Section 501(c)(3) of the Internal Revenue Code that satisfies all of the following:
+
+(i) Has as its primary purposes the creation and maintenance of permanently affordable single-family or multifamily residences.
+
+(ii) All dwellings and units located on the land owned by the nonprofit corporation are sold to qualified owners to be occupied as the qualified owner’s primary residence or rented to persons and families of low or moderate income. For the purpose of this clause, “qualified owner” means a person or family of low or moderate income, including a person or family of low or moderate income who owns a dwelling or unit collectively as a member occupant or resident shareholder of a limited-equity housing cooperative.
+
+(iii) The land owned by the nonprofit corporation or land trust, on which a dwelling or unit sold to a qualified owner is situated, is leased by the nonprofit corporation to the qualified owner for the convenient occupation and use of that dwelling or unit for a renewable term of 99 years, or is subject to an alternate form of shared equity transaction pursuant to which residents recoup all or most of the mortgage or similar payments paid to the nonprofit or land trust, and 10 percent of any increase in the value of the unit is allocated to the departing resident.
+
+(E) Part of a tenancy in common, as described in Section 685 of the Civil Code.
+
+(5) The proposed subdivision will not result in any existing dwelling unit being alienable separate from the title to any other existing dwelling unit on the lot.
+
+(6) The lot proposed to be subdivided is not identified to accommodate any portion of the jurisdiction’s share of the regional housing need for lower income households.
+
+(7) The development of a townhome development project in the proposed subdivision does not require the demolition or alteration of any of the following types of housing:
+
+(A) Housing that is subject to a recorded covenant, ordinance, or law that restricts rent to levels affordable to persons and families of low, very low, or extremely low income.
+
+(B) Housing that is subject to any form of rent or price control through a local public entity’s valid exercise of its police power.
+
+(C) Housing occupied by tenants and subject to rent or price control within the five years preceding the date of the application, including housing that has been demolished or that tenants have vacated prior to the submission of the application for a development permit.
+
+(8) The lot proposed to be subdivided is not a parcel that is either of the following:
+
+(A) A parcel on which an owner of residential real property has exercised the owner’s rights under Chapter 12.75 (commencing with Section 7060) of Division 7 of Title 1 to withdraw accommodations from rent or lease within 15 years before the date that the development proponent submits an application.
+
+(B) A parcel that contained five or more units within the five years preceding the date of the application.
+
+(9) The lot proposed to be subdivided is not located on a site that is any of the following:
+
+(A) Either prime farmland or farmland of statewide importance, as defined pursuant to United States Department of Agriculture land inventory and monitoring criteria, as modified for California, and designated on the maps prepared by the Farmland Mapping and Monitoring Program of the Department of Conservation, or land zoned or designated for agricultural protection or preservation by a local ballot measure that was approved by the voters of that jurisdiction.
+
+(B) Wetlands, as defined in the United States Fish and Wildlife Service Manual, Part 660 FW 2 (June 21, 1993).
+
+(C) Within a very high fire hazard severity zone, as determined by the Department of Forestry and Fire Protection pursuant to Section 51178, or within a high or very high fire hazard severity zone as indicated on maps adopted by the Department of Forestry and Fire Protection pursuant to Section 4202 of the Public Resources Code.
+
+(D) A hazardous waste site that is listed pursuant to Section 65962.5 or a hazardous waste site designated by the Department of Toxic Substances Control pursuant to former Section 25356 of the Health and Safety Code, unless either of the following applies:
+
+(i) The site is an underground storage tank site that received a uniform closure letter issued pursuant to subdivision (g) of Section 25296.10 of the Health and Safety Code based on closure criteria established by the State Water Resources Control Board for residential use or residential mixed uses. This section does not alter or change the conditions to remove a site from the list of hazardous waste sites listed pursuant to Section 65962.5.
+
+(ii) The State Department of Public Health, State Water Resources Control Board, Department of Toxic Substances Control, or a local agency making a determination pursuant to subdivision (c) of Section 25296.10 of the Health and Safety Code, has otherwise determined that the site is suitable for residential use or residential mixed uses.
+
+(E) Within a delineated earthquake fault zone as determined by the State Geologist in any official maps published by the State Geologist, unless the housing development project complies with applicable seismic protection building code standards adopted by the California Building Standards Commission under the California Building Standards Law (Part 2.5 (commencing with Section 18901) of Division 13 of the Health and Safety Code), and by any local building department under Chapter 12.2 (commencing with Section 8875) of Division 1 of Title 2.
+
+(F) Within a special flood hazard area subject to inundation by the 1-percent annual chance flood (100-year flood) as determined by the Federal Emergency Management Agency in any official maps published by the Federal Emergency Management Agency. If a development proponent is able to satisfy all applicable federal qualifying criteria in order to provide that the site satisfies this paragraph and is otherwise eligible for streamlined approval under this section, a local government shall not deny the application on the basis that the development proponent did not comply with any additional permit requirement, standard, or action adopted by that local government that is applicable to that site. A housing development project may be located on a site described in this subparagraph if either of the following is met:
+
+(i) The site has been subject to a Letter of Map Revision prepared by the Federal Emergency Management Agency and issued to the local jurisdiction.
+
+(ii) The site meets Federal Emergency Management Agency requirements necessary to meet minimum flood plain management criteria of the National Flood Insurance Program pursuant to Part 59 (commencing with Section 59.1) and Part 60 (commencing with Section 60.1) of Subchapter B of Chapter I of Title 44 of the Code of Federal Regulations.
+
+(G) Within a regulatory floodway as determined by the Federal Emergency Management Agency in any official maps published by the Federal Emergency Management Agency, unless the housing development project has received a no-rise certification in accordance with Section 60.3(d)(3) of Title 44 of the Code of Federal Regulations. If a development proponent is able to satisfy all applicable federal qualifying criteria in order to provide that the site satisfies this subparagraph and is otherwise eligible for streamlined approval under this section, a local government shall not deny the application on the basis that the development proponent did not comply with any additional permit requirement, standard, or action adopted by that local government that is applicable to that site.
+
+(H) Land identified for conservation in an adopted natural community conservation plan pursuant to the Natural Community Conservation Planning Act (Chapter 10 (commencing with Section 2800) of Division 3 of the Fish and Game Code), habitat conservation plan pursuant to the federal Endangered Species Act of 1973 (16 U.S.C. Sec. 1531 et seq.), or another adopted natural resource protection plan.
+
+(I) Habitat for protected species identified as candidate, sensitive, or species of special status by state or federal agencies, fully protected species, or species protected by the federal Endangered Species Act of 1973 (16 U.S.C. Sec. 1531 et seq.), the California Endangered Species Act (Chapter 1.5 (commencing with Section 2050) of Division 3 of the Fish and Game Code), or the Native Plant Protection Act (Chapter 10 (commencing with Section 1900) of Division 2 of the Fish and Game Code).
+
+(J) Land under conservation easement.
+
+(10) The development is not located in either of the following:
+
+(A) A contributing structure within a historic district included on the State Historic Resources Inventory, as defined in Section 5020.1 of the Public Resources Code, or a historic property or district pursuant to a city or county ordinance.
+
+(B) A parcel individually listed as a historical resource included in the State Historic Resources Inventory, as defined in Section 5020.1 of the Public Resources Code, or within a property individually designated or listed as a city or county landmark under a city or county ordinance.
+
+(11) The proposed subdivision conforms to all applicable objective requirements of this division, except as otherwise expressly provided in this section.
+
+(12) The proposed subdivision complies with all applicable standards established pursuant to Section 65852.30.
+
+(13) Any parcels proposed to be created pursuant to this section will be served by an existing community water system, as that term is defined in Section 116275 of the Health and Safety Code, that has a valid domestic water supply permit, and a municipal sewer system.
+
+(14) If the local zoning applicable to the parcel establishes a minimum residential density, the minimum residential density, including the lower end of an applicable residential density range, is no more than 50 units per acre.
+
+(b) A townhome development project on a proposed site to be subdivided pursuant to this section is not required to comply with either of the following requirements:
+
+(1) A minimum requirement on the size, width, depth, frontage, or dimensions of an individual parcel created by the housing development project beyond the minimum parcel size specified in, or established pursuant to, paragraph (3) of subdivision (a).
+
+(2) (A) The formation of a homeowners’ association, except as required by the Davis-Stirling Common Interest Development Act (Part 5 (commencing with Section 4000) of Division 4 of the Civil Code).
+
+(B) Subparagraph (A) shall not be construed to prohibit a local agency from requiring a mechanism for the maintenance of common space within the subdivision, including, but not limited to, a road maintenance agreement.
+
+(c) (1) Any townhome development project constructed on the lots proposed to be subdivided pursuant to this section shall comply with all applicable objective general plan standards, objective zoning standards, objective subdivision standards, and objective design standards as established by the local agency that are not inconsistent with this section and subdivision (a) of Section 65852.30.
+
+(2) In addition to any other requirements imposed in accordance with this section, a local agency may require the construction or dedication of any improvements, facilities, infrastructure, or rights-of-way necessary for the townhome development project to be consistent with the local agency’s general plan.
+
+(d) (1) (A) Except as provided in paragraph (2), a person shall not sell, lease, or finance any parcel or parcels of real property resulting from a subdivision under this section separately from any other such parcel or parcels, unless each parcel that is sold, leased, or financed meets one of the following criteria:
+
+(i) The parcel contains a residential structure completed in compliance with all applicable provisions of the California Building Standards Code (Title 24 of the California Code of Regulations) that includes at least one dwelling unit.
+
+(ii) The parcel already contains an existing legally permitted residential structure.
+
+(iii) The parcel is reserved for internal circulation, open space, or common area.
+
+(iv) The parcel is the only remaining parcel within the subdivision that is not developed with a residential structure that was completed in compliance with all applicable provisions of the California Building Standards Code (Title 24 of the California Code of Regulations).
+
+(B) A violation of this paragraph shall constitute the sale of real property that has been divided in violation of the provisions of this division and shall be subject to the penalties and remedies set forth in Chapter 7 (commencing with Section 66499.30).
+
+(2) A local agency may, by ordinance or map condition, authorize the sale, lease, or finance of any parcel or parcels of real property resulting from a subdivision under this section without compliance with the provisions of paragraph (1).
+
+(e) A local agency may deny the issuance of a tentative map or a final map for a townhome development project allowed under this section if it makes a written finding, based upon a preponderance of the evidence, that the proposed townhome development project would have a specific, adverse impact, as defined and determined in paragraph (2) of subdivision (d) of Section 65589.5, upon public health and safety and for which there is no feasible method to satisfactorily mitigate or avoid the specific, adverse impact.
+
+(f) A local agency’s approval of a townhome development project pursuant to this section shall not be considered a project under Division 13 (commencing with Section 21000) of the Public Resources Code.
+
+(g) Notwithstanding Section 66411.7 or 66499.41, a local agency is not required to permit an urban lot split on a parcel created through the exercise of the authority contained within this section.
+
+(h) A local agency may adopt an ordinance to implement the provisions of this section. An ordinance adopted to implement this section shall not be considered a project under Division 13 (commencing with Section 21000) of the Public Resources Code.
+
+*(Added by Stats. 2026, Ch. 781, Sec. 3.   (AB 1751)   Effective January 1, 2027.)*
+
+##### § 66499.47.
+
+This chapter shall not apply to the City and County of San Francisco.
+
+*(Added by Stats. 2026, Ch. 781, Sec. 3.   (AB 1751)   Effective January 1, 2027.)*
 
 ## DIVISION 3. OFFICIAL MAPS [66499.50 - 66499.58]
 
