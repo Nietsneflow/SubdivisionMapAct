@@ -21,10 +21,11 @@ def flatten(data):
             for s in a["sections"]}
 
 
-def words(text):
-    # Leading tabs are display indent inferred from subdivision labels, not
-    # statute text; a change there alone is not an amendment.
-    return re.sub(r"^\t+", "", text, flags=re.M)
+def comparable(text):
+    # Whitespace is presentation, not statute text: indent tabs are inferred
+    # from subdivision labels, and spacing follows how the source's typeset
+    # spaces are rendered. A change there alone is not an amendment.
+    return "".join(text.split())
 
 
 def num_key(num):
@@ -72,7 +73,7 @@ def main():
     added = sorted((k for k in n if k not in o), key=num_key)
     removed = sorted((k for k in o if k not in n), key=num_key)
     amended = sorted((k for k in n if k in o and
-                      (words(n[k]["text"]) != words(o[k]["text"]) or
+                      (comparable(n[k]["text"]) != comparable(o[k]["text"]) or
                        n[k]["history"] != o[k]["history"])), key=num_key)
 
     # Pair removals with additions whose text matches closely: those are

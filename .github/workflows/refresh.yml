@@ -30,6 +30,9 @@ jobs:
       - name: Install PDF builder (used by export.py for title7.pdf)
         run: pip install "fpdf2>=2.8,<3"
 
+      - name: Test the parser
+        run: python -m unittest -q test_scrape
+
       - name: Fetch current text from the Legislature's data export
         run: python scrape.py
 
@@ -45,9 +48,9 @@ jobs:
         # 2nd, so the retrieval date stays fresh without daily commit noise.
         run: |
           if ! git diff --quiet -- changelog.json; then
-            msg="Refresh from leginfo: statute changes (see changes.html)"
+            msg="Refresh from the Legislature's data: statute changes (see changes.html)"
           elif [ "$(date -u +%d)" = "02" ]; then
-            msg="Refresh from leginfo: no statute changes, retrieval date updated"
+            msg="Refresh from the Legislature's data: no statute changes, retrieval date updated"
           else
             echo "No statute changes; next date-only commit on the 2nd"
             exit 0

@@ -46,7 +46,7 @@ The text comes from the Legislature's official bulk data export
 which it rebuilds weekly. leginfo.legislature.ca.gov itself refuses
 automated requests (a Cloudflare bot challenge since October 2026), so the
 pages are not scraped. `scrape.py` reads only the parts of the ~1.2 GB zip
-that Title 7 needs, using HTTP Range requests (about 15 requests, ~30 MB).
+that Title 7 needs, using HTTP Range requests (about 20 requests, ~30 MB).
 
 A GitHub Action (`.github/workflows/refresh.yml`) checks the export daily,
 logs any statute changes to the change-log page (`changes.html`), and
@@ -56,6 +56,7 @@ manually anyway:
 
 ```
 pip install fpdf2    # one-time; build.py needs it for title7.pdf
+python -m unittest test_scrape   # parser tests (the Action runs them too)
 python scrape.py     # reads Title 7 from the weekly export -> title7.json
 python changelog.py  # diffs against the last committed data -> changelog.json
 python build.py      # builds index.html, changes.html, and the exports
@@ -73,6 +74,7 @@ rebuild).
 | File | Purpose |
 | --- | --- |
 | `scrape.py` | Builds `title7.json` from the Legislature's bulk data export |
+| `test_scrape.py` | Tests for the parser: indent inference, text rendering, the data reader |
 | `title7.json` | Extracted text (all sections, with history notes) |
 | `viewer_template.html` | The viewer app (search UI, TOC, reader) |
 | `build.py` | Embeds the JSON into the template, producing `index.html` |
